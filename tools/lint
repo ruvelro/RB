@@ -1,0 +1,194 @@
+#!/usr/bin/env ruby
+# Comprobaciones automáticas sobre src/. Sale con 1 si hay errores.
+# Uso: tools/lint [--strict]   (--strict convierte los avisos en errores)
+require 'open3'
+require 'tmpdir'
+require 'rbconfig'
+require_relative 'gamedata'
+require_relative 'rxdata'
+G = GameData
+
+errors = []
+warns = []
+strict = ARGV.include?('--strict')
+
+sysd = G.load('System')
+maps = G.maps
+infos = G.load('MapInfos')
+
+# --- 1. Referencias a recursos ------------------------------------------------
+refs = Hash.new { |h, k| h[k] = [] }
+ref = ->(folder, name, where) { refs[[folder, name]] << where unless name.nil? || name.to_s.empty? }
+audio = ->(kind, a, where) { ref.("Audio/#{kind}", a['name'], where) if a.is_a?(Hash) }
+route = lambda do |r, where, sw_set|
+  r['list'].each do |mc|
+    case mc['code']
+    when 41 then ref.('Graphics/Characters', mc['parameters'][0], where)
+    when 44 then audio.('SE', mc['parameters'][0], where)
+    when 27 then sw_set[mc['parameters'][0]] << where
+    end
+  end
+end
+
+sw_set = Hash.new { |h, k| h[k] = [] }
+sw_read = Hash.new { |h, k| h[k] = [] }
+transfers = Hash.new { |h, k| h[k] = [] }
+
+maps.each do |mid, m|
+  w = G.map_name(mid)
+  errors << "#{w}: no está en MapInfos" unless infos.key?(mid)
+  audio.('BGM', m['bgm'], w) if m['autoplay_bgm']
+  audio.('BGS', m['bgs'], w) if m['autoplay_bgs']
+  m['events'].each do |eid, ev|
+    ev['pages'].each_with_index do |pg, i|
+      where = format('%s/EV%03d/p%d', w, eid, i + 1)
+      c = pg['condition']
+      sw_read[c['switch1_id']] << where if c['switch1_valid']
+      sw_read[c['switch2_id']] << where if c['switch2_valid']
+      ref.('Graphics/Characters', pg['graphic']['character_name'], where)
+      route.(pg['move_route'], where, sw_set) if pg['move_type'] == 3
+    end
+  end
+end
+
+G.each_list(maps: maps) do |where, list, ctx|
+  codes = list.map { |c| c['code'] }
+  list.each do |c|
+    p = c['parameters']
+    case c['code']
+    when 111 then sw_read[p[1]] << where if p[0] == 0
+    when 121 then (p[0]..p[1]).each { |s| sw_set[s] << where }
+    when 201
+      next unless p[0] == 0
+      dest = maps[p[1]]
+      if dest.nil? then errors << "#{where}: teletransporte a un mapa que no existe (#{p[1]})"
+      elsif p[2] >= dest['width'] || p[3] >= dest['height'] || p[2] < 0 || p[3] < 0
+        errors << "#{where}: teletransporte fuera del mapa #{p[1]} (#{p[2]},#{p[3]})"
+      end
+      transfers[ctx[:map]] << p[1] if ctx[:map]
+    when 132, 241 then audio.('BGM', p[0], where)
+    when 245 then audio.('BGS', p[0], where)
+    when 133, 249 then audio.('ME', p[0], where)
+    when 250 then audio.('SE', p[0], where)
+    when 231 then ref.('Graphics/Pictures', p[1], where)
+    when 222 then ref.('Graphics/Transitions', p[0], where)
+    when 131 then ref.('Graphics/Windowskins', p[0], where)
+    when 204 then ref.(%w[Graphics/Panoramas Graphics/Fogs Graphics/Battlebacks][p[0]], p[1], where)
+    when 209 then route.(p[1], where, sw_set)
+    when 322 then ref.('Graphics/Characters', p[1], where); ref.('Graphics/Battlers', p[3], where)
+    end
+  end
+
+  next unless ctx[:page] && ctx[:map]
+  pg = ctx[:page]
+  # --- 2. Inicio automático sin salida --------------------------------------
+  if pg['trigger'] == 3 && list.size > 1 && (codes & [201, 116, 353, 354, 121, 122, 123]).empty?
+    errors << "#{where}: inicio automático sin salida (bloquea al jugador)"
+  end
+  if pg['trigger'] == 3 && list.size <= 1
+    warns << "#{where}: inicio automático con lista vacía (debería ser «Pulsar aceptar»)"
+  end
+  # --- 3. Combates que se repiten -------------------------------------------
+  if codes.include?(301) && codes.include?(116) && !codes.include?(123)
+    warns << "#{where}: combate cerrado con «Borrar evento»; el enemigo vuelve al recargar el mapa"
+  end
+end
+
+used_ts = maps.values.map { |m| m['tileset_id'] }.uniq
+G.load('Tilesets').compact.each do |t|
+  next unless used_ts.include?(t['id'])
+  w = "Tileset#{t['id']}"
+  ref.('Graphics/Tilesets', t['tileset_name'], w)
+  ref.('Graphics/Panoramas', t['panorama_name'], w)
+  ref.('Graphics/Fogs', t['fog_name'], w)
+  ref.('Graphics/Battlebacks', t['battleback_name'], w)
+  t['autotile_names'].each { |a| ref.('Graphics/Autotiles', a, w) }
+end
+G.load('Actors').compact.each do |a|
+  ref.('Graphics/Characters', a['character_name'], "Actor#{a['id']}")
+  ref.('Graphics/Battlers', a['battler_name'], "Actor#{a['id']}")
+end
+G.load('Enemies').compact.each { |e| ref.('Graphics/Battlers', e['battler_name'], "Enemy#{e['id']}") }
+%w[Skills Items Weapons Armors].each do |n|
+  G.load(n).compact.each do |o|
+    ref.('Graphics/Icons', o['icon_name'], "#{n}#{o['id']}")
+    audio.('SE', o['menu_se'], "#{n}#{o['id']}") if o['menu_se']
+  end
+end
+G.load('Animations').compact.each do |a|
+  ref.('Graphics/Animations', a['animation_name'], "Anim#{a['id']}")
+  a['timings'].each { |t| audio.('SE', t['se'], "Anim#{a['id']}") }
+end
+sysd.each do |k, v|
+  next unless v.is_a?(Hash) && v['__class'] == 'RPG::AudioFile'
+  audio.({ 'bgm' => 'BGM', 'me' => 'ME', 'se' => 'SE' }[k.split('_').last], v, "System.#{k}")
+end
+ref.('Graphics/Titles', sysd['title_name'], 'System')
+ref.('Graphics/Gameovers', sysd['gameover_name'], 'System')
+ref.('Graphics/Windowskins', sysd['windowskin_name'], 'System')
+ref.('Graphics/Transitions', sysd['battle_transition'], 'System')
+
+files = Hash.new { |h, k| h[k] = {} }
+Dir.glob('{Graphics,Audio}/**/*', base: G::ROOT).each do |rel|
+  next if File.directory?(File.join(G::ROOT, rel))
+  files[File.dirname(rel)][File.basename(rel, '.*')] = rel
+end
+used = Hash.new { |h, k| h[k] = [] }
+refs.sort.each do |(folder, name), where|
+  if files[folder].key?(name) then used[folder] << name
+  elsif (real = files[folder].keys.find { |k| k.downcase == name.downcase })
+    used[folder] << real
+    warns << "#{folder}/#{name}: en disco se llama «#{real}» (#{where.first}); falla en sistemas que distinguen mayúsculas"
+  else errors << "#{folder}/#{name}: recurso que no existe (#{where.first(3).join(', ')})"
+  end
+end
+
+scripts = G.scripts_text
+unused = 0
+files.each do |folder, fs|
+  fs.each do |base, rel|
+    next if used[folder].include?(base) || scripts.downcase.include?(base.downcase)
+    unused += File.size(File.join(G::ROOT, rel))
+  end
+end
+warns << format('%.1f MB de recursos sin ninguna referencia en datos ni scripts', unused / 1e6) if unused > 100_000
+
+# --- 4. Interruptores --------------------------------------------------------
+sw_read.keys.sort.each do |s|
+  next if sw_set.key?(s) || scripts =~ /\$game_switches\[#{s}\]\s*=/
+  errors << "Interruptor #{s} «#{sysd['switches'][s]}»: se lee y nunca se activa (#{sw_read[s].first})"
+end
+
+# --- 5. Mapas alcanzables -----------------------------------------------------
+seen = [sysd['start_map_id']]
+queue = seen.dup
+while (x = queue.pop)
+  transfers[x].uniq.each { |y| next if seen.include?(y); seen << y; queue << y }
+end
+(maps.keys - seen).each { |m| warns << "#{G.map_name(m)} «#{infos[m]['name']}»: no se puede llegar desde el inicio" }
+
+# --- 6. Scripts ----------------------------------------------------------------
+Dir[File.join(G::SRC, 'scripts', '*.rb')].sort.each do |f|
+  out, st = Open3.capture2e(RbConfig.ruby, '-c', '-Ku', f)
+  errors << "#{File.basename(f)}: error de sintaxis: #{out.lines.first.to_s.strip}" unless st.success?
+end
+index = YAML.safe_load(File.read(File.join(G::SRC, 'scripts', '_scripts.yaml')))
+index.each { |e| errors << "_scripts.yaml: falta #{e['file']}" unless File.exist?(File.join(G::SRC, 'scripts', e['file'])) }
+
+# --- 7. El YAML se puede empaquetar y vuelve igual ----------------------------
+Dir.mktmpdir do |tmp|
+  Dir[File.join(G::SRC, 'data', '*.yaml')].sort.each do |f|
+    text = File.read(f, encoding: 'UTF-8')
+    bin = File.join(tmp, 'x.rxdata')
+    File.binwrite(bin, Marshal.dump(RXData.from_yaml(text)))
+    errors << "#{File.basename(f)}: no sobrevive a la ida y vuelta por .rxdata" unless RXData.to_yaml(RXData.load_file(bin)) == text
+  rescue StandardError => e
+    errors << "#{File.basename(f)}: #{e.class}: #{e.message}"
+  end
+end
+
+errors.concat(warns) && warns.clear if strict
+warns.each { |w| puts "aviso  #{w}" }
+errors.each { |e| puts "ERROR  #{e}" }
+puts "#{errors.size} errores, #{warns.size} avisos"
+exit(errors.empty? ? 0 : 1)

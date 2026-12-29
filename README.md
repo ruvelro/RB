@@ -32,4 +32,10 @@ Si se edita el proyecto con el editor de RPG Maker XP, hay que volcar los cambio
 tools/unpack
 ```
 
+Antes de cada commit conviene pasar las comprobaciones (recursos que faltan, teletransportes rotos, interruptores que nunca se activan, eventos que bloquean, sintaxis de los scripts). GitHub Actions las ejecuta en cada cambio.
+
+```bash
+tools/lint
+```
+
 La auditoría del proyecto y el plan de trabajo están en `docs/`.

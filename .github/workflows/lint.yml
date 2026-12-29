@@ -1,0 +1,19 @@
+name: lint
+on:
+  push:
+    branches: [remaster]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - name: Comprobaciones
+        run: tools/lint
+      - name: Generar Data/*.rxdata
+        run: tools/pack
