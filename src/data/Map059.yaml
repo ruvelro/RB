@@ -2700,55 +2700,6 @@ events:
         indent: 0
         code: 121
       - __class: RPG::EventCommand
-        parameters:
-        - 6
-        - 6
-        - 0
-        indent: 0
-        code: 121
-      - __class: RPG::EventCommand
-        parameters:
-        - 7
-        - 7
-        - 0
-        indent: 0
-        code: 121
-      - __class: RPG::EventCommand
-        parameters:
-        - 8
-        - 8
-        - 0
-        indent: 0
-        code: 121
-      - __class: RPG::EventCommand
-        parameters:
-        - 9
-        - 9
-        - 0
-        indent: 0
-        code: 121
-      - __class: RPG::EventCommand
-        parameters:
-        - 10
-        - 10
-        - 0
-        indent: 0
-        code: 121
-      - __class: RPG::EventCommand
-        parameters:
-        - 11
-        - 11
-        - 0
-        indent: 0
-        code: 121
-      - __class: RPG::EventCommand
-        parameters:
-        - 12
-        - 12
-        - 0
-        indent: 0
-        code: 121
-      - __class: RPG::EventCommand
         parameters: []
         indent: 0
         code: 210

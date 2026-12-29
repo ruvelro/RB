@@ -1611,8 +1611,8 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 9
-        - 9
+        - 53
+        - 53
         - 0
         indent: 0
         code: 121

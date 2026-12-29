@@ -99,7 +99,7 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 24
+        switch1_id: 55
         switch1_valid: true
         variable_value: 0
         self_switch_valid: false
@@ -212,7 +212,7 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 24
+        switch1_id: 55
         switch1_valid: true
         variable_value: 0
         self_switch_valid: false
@@ -318,13 +318,6 @@ events:
         - 0
         indent: 0
         code: 201
-      - __class: RPG::EventCommand
-        parameters:
-        - 1
-        - 49
-        - 1
-        indent: 0
-        code: 121
       - __class: RPG::EventCommand
         parameters:
         - 1
@@ -482,7 +475,7 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 24
+        switch1_id: 55
         switch1_valid: true
         variable_value: 3
         self_switch_valid: false
@@ -641,13 +634,6 @@ events:
         - 0
         indent: 0
         code: 201
-      - __class: RPG::EventCommand
-        parameters:
-        - 1
-        - 25
-        - 1
-        indent: 0
-        code: 121
       - __class: RPG::EventCommand
         parameters:
         - 0

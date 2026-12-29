@@ -1486,44 +1486,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Quieres guardar?"
-        indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - - Sí
-          - 'No'
         - 2
         indent: 0
-        code: 102
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        - Sí
-        indent: 0
-        code: 402
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 352
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - __class: RPG::EventCommand
-        parameters:
-        - 1
-        - 'No'
-        indent: 0
-        code: 402
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 404
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0

@@ -330,7 +330,7 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 10
+        switch1_id: 54
         switch1_valid: true
         variable_value: 0
         self_switch_valid: false
@@ -563,7 +563,7 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 10
+        switch1_id: 54
         switch1_valid: true
         variable_value: 0
         self_switch_valid: false
@@ -795,7 +795,7 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 10
+        switch1_id: 54
         switch1_valid: true
         variable_value: 0
         self_switch_valid: false

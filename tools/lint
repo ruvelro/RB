@@ -57,7 +57,10 @@ G.each_list(maps: maps) do |where, list, ctx|
     p = c['parameters']
     case c['code']
     when 111 then sw_read[p[1]] << where if p[0] == 0
-    when 121 then (p[0]..p[1]).each { |s| sw_set[s] << where }
+    when 121
+      (p[0]..p[1]).each { |s| sw_set[s] << where }
+      errors << "#{where}: cambia interruptores en bloque (#{p[0]}..#{p[1]}); cada uno debe tener un solo significado" if p[0] != p[1]
+    when 116 then errors << "#{where}: «Borrar evento» solo dura hasta recargar el mapa; usa un interruptor local"
     when 201
       next unless p[0] == 0
       dest = maps[p[1]]
@@ -87,10 +90,6 @@ G.each_list(maps: maps) do |where, list, ctx|
   end
   if pg['trigger'] == 3 && list.size <= 1
     warns << "#{where}: inicio automático con lista vacía (debería ser «Pulsar aceptar»)"
-  end
-  # --- 3. Combates que se repiten -------------------------------------------
-  if codes.include?(301) && codes.include?(116) && !codes.include?(123)
-    warns << "#{where}: combate cerrado con «Borrar evento»; el enemigo vuelve al recargar el mapa"
   end
 end
 
@@ -154,6 +153,9 @@ end
 warns << format('%.1f MB de recursos sin ninguna referencia en datos ni scripts', unused / 1e6) if unused > 100_000
 
 # --- 4. Interruptores --------------------------------------------------------
+(sw_set.keys | sw_read.keys).sort.each do |s|
+  errors << "Interruptor #{s}: se usa y no tiene nombre en System" if sysd['switches'][s].to_s.empty?
+end
 sw_read.keys.sort.each do |s|
   next if sw_set.key?(s) || scripts =~ /\$game_switches\[#{s}\]\s*=/
   errors << "Interruptor #{s} «#{sysd['switches'][s]}»: se lee y nunca se activa (#{sw_read[s].first})"

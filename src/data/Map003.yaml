@@ -1227,8 +1227,8 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - 2
-        - 2
+        - 51
+        - 51
         - 0
         indent: 0
         code: 121
@@ -1285,7 +1285,7 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 2
+        switch1_id: 51
         switch1_valid: true
         variable_value: 0
         self_switch_valid: false
@@ -1582,7 +1582,7 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 2
+        switch1_id: 51
         switch1_valid: true
         variable_value: 0
         self_switch_valid: false
@@ -1635,7 +1635,7 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 9
+        switch1_id: 53
         switch1_valid: true
         variable_value: 0
         self_switch_valid: false

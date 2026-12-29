@@ -267,11 +267,10 @@ events:
         code: 126
       - __class: RPG::EventCommand
         parameters:
-        - 1
-        - 1
+        - A
         - 0
         indent: 0
-        code: 121
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -325,9 +324,9 @@ events:
         switch2_valid: false
         self_switch_ch: A
         switch1_id: 1
-        switch1_valid: true
+        switch1_valid: false
         variable_value: 0
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 1
         variable_valid: false
         switch2_id: 1

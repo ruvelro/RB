@@ -55,3 +55,24 @@ Las filas marcadas con ❓ en `CORRECCIONES_TEXTOS.md` no se han tocado:
 - **Nombre de quien habla en todos los cuadros:** hay que saber quién dice cada frase; no se puede deducir de los datos.
 - **Fuente libre y proporcional:** sigue Lucida Console (más Tahoma y Arial en menús). Cambiarla obliga a recolocar todos los diálogos, que están partidos a 30 caracteres.
 - **Módulo único de vocabulario para los scripts** y el «CRITICAL» que dibuja el motor.
+
+## Fase 5 — Estructura de eventos
+
+### Hecho (`tools/migrations/fase5_eventos.rb`, `fase5b_interruptores.rb`, `fase5c_intro.rb`)
+- **Interruptores locales:** 46 marcas privadas de un solo evento (cofres, barriles, diálogos de una vez) dejan de usar interruptores globales. Antes había uno en todo el juego.
+- **«Borrar evento»:** ya no queda ninguno; los 12 que faltaban usan interruptor local.
+- **Interruptores de historia:** quedan 21, cada uno con un solo significado y un nombre que lo dice («Reunión terminada», «Princesa rescatada», «Bicha de Fuego derrotada»…). Cinco usos que compartían número con otra cosa tienen ahora el suyo (51–55).
+- **Borrados en bloque:** eliminados los nueve. Existían para poder reutilizar los números.
+- **Eventos comunes:** «Cristal de guardado» (6 copias), «Curar por 500» (3), «Agua sagrada» (18), «Curar por 500 (playa)» (4) y «Monja dormida» (14).
+- **Restos:** 9 escrituras a interruptores que nadie leía y una página huérfana de la princesa.
+- **Lint:** ahora da error si aparece un «Borrar evento», un cambio de interruptores en bloque o un interruptor sin nombre.
+
+### Efectos que cambian respecto al original
+- Los cofres ya no se rellenan al cambiar de zona (antes el borrado en bloque los reabría).
+- El estado del palacio de Xon (rey, princesa, Yuffie, guardia del puente) ya no se reinicia al pasar la Cueva de Tierra. No se puede volver allí, así que no debería notarse.
+
+### No hecho
+- **Contador `Bichas`:** sigue siendo una variable. Ya no se puede inflar porque cada jefe cuenta una sola vez.
+- **Variables reutilizadas:** la torre sigue usando las variables 2 y 4 para otra cosa y se ponen a cero al entrar (`Map010/EV007`).
+- **Los 207 fuegos, las 56 antorchas y los eventos del final:** son gráficos que aparecen con un interruptor; en RPG Maker XP eso solo se puede hacer con un evento por casilla. Se quedan.
+- **Tiendas duplicadas y cristales con texto distinto:** siguen siendo eventos separados.

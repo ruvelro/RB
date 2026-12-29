@@ -306,13 +306,6 @@ events:
         indent: 1
         code: 201
       - __class: RPG::EventCommand
-        parameters:
-        - 21
-        - 23
-        - 1
-        indent: 1
-        code: 121
-      - __class: RPG::EventCommand
         parameters: []
         indent: 1
         code: 0

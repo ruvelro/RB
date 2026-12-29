@@ -100,31 +100,30 @@ words:
   guard: Defensa
 switches:
 -
-- Barril 0
-- En Marcha
-- Gilipollez
-- Barril 1
-- Barril 2
-- Barril 3
-- Barril 4
-- Barril 5
-- Empezar
-- Viaje
-- Cofre 01
-- Cofre 02
-- Cofre 03
-- Cofre 04
-- Cofre 05
-- Cofre 06
-- Cofre 07
-- Cofre 08
-- Cofre 09
-- Cofre 10
-- Decisión fin del mundo
-- Decisión salvar el mundo
-- Rescate
-- Fin bicha
-- Se une un@
+- Benito Camela en llamas
+- ''
+- ''
+- 'Torre P1: botón pulsado'
+- 'Final: escena 1'
+- ''
+- ''
+- ''
+- Reunión terminada
+- Chimenea lista
+- ''
+- ''
+- 'Torre P2: manguera (soporte)'
+- ''
+- Yuffie se queda en palacio
+- 'Torre P2: manguera (puerta)'
+- 'Torre P2: transformado en bicha'
+- ''
+- ''
+- 'Torre P4: corneja liberada'
+- 'Decisión: fin del mundo'
+- 'Decisión: salvar el mundo'
+- Princesa rescatada
+- Bicha de Tierra derrotada
 - ''
 - ''
 - ''
@@ -140,6 +139,7 @@ switches:
 - ''
 - ''
 - ''
+- 'Final: escena 2'
 - ''
 - ''
 - ''
@@ -150,6 +150,11 @@ switches:
 - ''
 - ''
 - Correr
+- 'Cobos: Tomoko reducida'
+- 'Torre PB: speed en el aire'
+- Benito Camela quemado
+- Princesa devuelta al rey
+- Bicha de Fuego derrotada
 decision_se:
   __class: RPG::AudioFile
   volume: 80

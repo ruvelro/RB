@@ -584,13 +584,6 @@ events:
         indent: 0
         code: 509
       - __class: RPG::EventCommand
-        parameters:
-        - 20
-        - 20
-        - 0
-        indent: 0
-        code: 121
-      - __class: RPG::EventCommand
         parameters: []
         indent: 0
         code: 0

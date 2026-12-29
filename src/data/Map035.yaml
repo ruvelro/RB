@@ -324,13 +324,6 @@ events:
         code: 134
       - __class: RPG::EventCommand
         parameters:
-        - 1
-        - 49
-        - 1
-        indent: 0
-        code: 121
-      - __class: RPG::EventCommand
-        parameters:
         - 24
         - 24
         - 0
@@ -387,90 +380,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Inserten 500 gil y les curaré.
+        - 3
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - - Sí
-          - 'No'
-        - 2
-        indent: 0
-        code: 102
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        - Sí
-        indent: 0
-        code: 402
-      - __class: RPG::EventCommand
-        parameters:
-        - 7
-        - 500
-        - 0
-        indent: 1
-        code: 111
-      - __class: RPG::EventCommand
-        parameters:
-        - 1
-        - 0
-        - 500
-        indent: 2
-        code: 125
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 2
-        code: 314
-      - __class: RPG::EventCommand
-        parameters:
-        - __color:
-          - 0
-          - 0
-          - 0
-          - 255
-        - 20
-        indent: 2
-        code: 224
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 2
-        code: 0
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 411
-      - __class: RPG::EventCommand
-        parameters:
-        - No tienes dinero.
-        indent: 2
-        code: 101
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 2
-        code: 0
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 412
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - __class: RPG::EventCommand
-        parameters:
-        - 1
-        - 'No'
-        indent: 0
-        code: 402
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 404
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -524,44 +436,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Quieres guardar?"
-        indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - - Sí
-          - 'No'
         - 2
         indent: 0
-        code: 102
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        - Sí
-        indent: 0
-        code: 402
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 352
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - __class: RPG::EventCommand
-        parameters:
-        - 1
-        - 'No'
-        indent: 0
-        code: 402
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 404
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0

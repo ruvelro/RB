@@ -20,3 +20,349 @@
   trigger: 0
   switch_id: 1
   id: 1
+- __class: RPG::CommonEvent
+  name: Cristal de guardado
+  list:
+  - __class: RPG::EventCommand
+    parameters:
+    - "¿Quieres guardar?"
+    indent: 0
+    code: 101
+  - __class: RPG::EventCommand
+    parameters:
+    - - Sí
+      - 'No'
+    - 2
+    indent: 0
+    code: 102
+  - __class: RPG::EventCommand
+    parameters:
+    - 0
+    - Sí
+    indent: 0
+    code: 402
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 352
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 0
+  - __class: RPG::EventCommand
+    parameters:
+    - 1
+    - 'No'
+    indent: 0
+    code: 402
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 0
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 404
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 0
+  trigger: 0
+  switch_id: 1
+  id: 2
+- __class: RPG::CommonEvent
+  name: Curar por 500
+  list:
+  - __class: RPG::EventCommand
+    parameters:
+    - Inserten 500 gil y les curaré.
+    indent: 0
+    code: 101
+  - __class: RPG::EventCommand
+    parameters:
+    - - Sí
+      - 'No'
+    - 2
+    indent: 0
+    code: 102
+  - __class: RPG::EventCommand
+    parameters:
+    - 0
+    - Sí
+    indent: 0
+    code: 402
+  - __class: RPG::EventCommand
+    parameters:
+    - 7
+    - 500
+    - 0
+    indent: 1
+    code: 111
+  - __class: RPG::EventCommand
+    parameters:
+    - 1
+    - 0
+    - 500
+    indent: 2
+    code: 125
+  - __class: RPG::EventCommand
+    parameters:
+    - 0
+    indent: 2
+    code: 314
+  - __class: RPG::EventCommand
+    parameters:
+    - __color:
+      - 0
+      - 0
+      - 0
+      - 255
+    - 20
+    indent: 2
+    code: 224
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 2
+    code: 0
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 411
+  - __class: RPG::EventCommand
+    parameters:
+    - No tienes dinero.
+    indent: 2
+    code: 101
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 2
+    code: 0
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 412
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 0
+  - __class: RPG::EventCommand
+    parameters:
+    - 1
+    - 'No'
+    indent: 0
+    code: 402
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 0
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 404
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 0
+  trigger: 0
+  switch_id: 1
+  id: 3
+- __class: RPG::CommonEvent
+  name: Agua sagrada
+  list:
+  - __class: RPG::EventCommand
+    parameters:
+    - Bebiste del agua sagrada.
+    indent: 0
+    code: 101
+  - __class: RPG::EventCommand
+    parameters:
+    - Vida recuperada.
+    indent: 0
+    code: 401
+  - __class: RPG::EventCommand
+    parameters:
+    - 0
+    indent: 0
+    code: 314
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 0
+  trigger: 0
+  switch_id: 1
+  id: 4
+- __class: RPG::CommonEvent
+  name: Curar por 500 (playa)
+  list:
+  - __class: RPG::EventCommand
+    parameters:
+    - "¿Quieres pasar un buen rato a"
+    indent: 0
+    code: 101
+  - __class: RPG::EventCommand
+    parameters:
+    - cambio de 500 gil?
+    indent: 0
+    code: 401
+  - __class: RPG::EventCommand
+    parameters:
+    - - Sí
+      - 'No'
+    - 2
+    indent: 0
+    code: 102
+  - __class: RPG::EventCommand
+    parameters:
+    - 0
+    - Sí
+    indent: 0
+    code: 402
+  - __class: RPG::EventCommand
+    parameters:
+    - 7
+    - 500
+    - 0
+    indent: 1
+    code: 111
+  - __class: RPG::EventCommand
+    parameters:
+    - 9
+    - 5
+    - 10
+    indent: 2
+    code: 225
+  - __class: RPG::EventCommand
+    parameters:
+    - __color:
+      - 0
+      - 0
+      - 0
+      - 255
+    - 20
+    indent: 2
+    code: 224
+  - __class: RPG::EventCommand
+    parameters:
+    - OHHHHH, sí. Qué bien. Espero
+    indent: 2
+    code: 101
+  - __class: RPG::EventCommand
+    parameters:
+    - verte pronto.
+    indent: 2
+    code: 401
+  - __class: RPG::EventCommand
+    parameters:
+    - 0
+    indent: 2
+    code: 314
+  - __class: RPG::EventCommand
+    parameters:
+    - 1
+    - 0
+    - 500
+    indent: 2
+    code: 125
+  - __class: RPG::EventCommand
+    parameters:
+    - Recuperaste toda la vida.
+    indent: 2
+    code: 101
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 2
+    code: 0
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 411
+  - __class: RPG::EventCommand
+    parameters:
+    - No tienes dinero.
+    indent: 2
+    code: 101
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 2
+    code: 0
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 412
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 0
+  - __class: RPG::EventCommand
+    parameters:
+    - 1
+    - 'No'
+    indent: 0
+    code: 402
+  - __class: RPG::EventCommand
+    parameters:
+    - Marcha de aquí o llamo al
+    indent: 1
+    code: 101
+  - __class: RPG::EventCommand
+    parameters:
+    - chulo.
+    indent: 1
+    code: 401
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 1
+    code: 0
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 404
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 0
+  trigger: 0
+  switch_id: 1
+  id: 5
+- __class: RPG::CommonEvent
+  name: Monja dormida
+  list:
+  - __class: RPG::EventCommand
+    parameters:
+    - "¡Hijo de puta, me has"
+    indent: 0
+    code: 101
+  - __class: RPG::EventCommand
+    parameters:
+    - despertado!
+    indent: 0
+    code: 401
+  - __class: RPG::EventCommand
+    parameters:
+    - 29
+    - false
+    - false
+    indent: 0
+    code: 301
+  - __class: RPG::EventCommand
+    parameters:
+    - 6
+    - 6
+    - 1
+    - 0
+    - 1
+    indent: 0
+    code: 122
+  - __class: RPG::EventCommand
+    parameters:
+    - A
+    - 0
+    indent: 0
+    code: 123
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 0
+  trigger: 0
+  switch_id: 1
+  id: 6

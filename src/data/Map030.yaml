@@ -90,11 +90,10 @@ events:
         code: 129
       - __class: RPG::EventCommand
         parameters:
-        - 25
-        - 25
+        - A
         - 0
         indent: 0
-        code: 121
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -148,10 +147,10 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 25
-        switch1_valid: true
+        switch1_id: 1
+        switch1_valid: false
         variable_value: 0
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 1
         variable_valid: false
         switch2_id: 1
@@ -191,19 +190,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -255,19 +244,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -320,19 +299,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -385,19 +354,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -510,19 +469,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -583,11 +532,10 @@ events:
         code: 301
       - __class: RPG::EventCommand
         parameters:
-        - 19
-        - 19
+        - A
         - 0
         indent: 0
-        code: 121
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -640,10 +588,10 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 19
-        switch1_valid: true
+        switch1_id: 1
+        switch1_valid: false
         variable_value: 0
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 1
         variable_valid: false
         switch2_id: 1
@@ -682,19 +630,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -747,19 +685,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -872,19 +800,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -964,11 +882,10 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 18
-        - 18
+        - A
         - 0
         indent: 0
-        code: 121
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1022,10 +939,10 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 18
-        switch1_valid: true
+        switch1_id: 1
+        switch1_valid: false
         variable_value: 0
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 1
         variable_valid: false
         switch2_id: 1
@@ -1064,19 +981,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1129,19 +1036,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1254,19 +1151,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1369,19 +1256,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1434,19 +1311,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1559,19 +1426,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1721,11 +1578,10 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 49
-        - 49
+        - A
         - 0
         indent: 2
-        code: 121
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 2
@@ -1817,10 +1673,10 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 49
-        switch1_valid: true
+        switch1_id: 1
+        switch1_valid: false
         variable_value: 0
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 1
         variable_valid: false
         switch2_id: 1
@@ -1859,19 +1715,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1924,19 +1770,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1989,19 +1825,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -2054,19 +1880,9 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bebiste del agua sagrada.
+        - 4
         indent: 0
-        code: 101
-      - __class: RPG::EventCommand
-        parameters:
-        - Vida recuperada.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 0
-        indent: 0
-        code: 314
+        code: 117
       - __class: RPG::EventCommand
         parameters: []
         indent: 0

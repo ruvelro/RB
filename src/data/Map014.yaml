@@ -126,11 +126,10 @@ events:
         code: 126
       - __class: RPG::EventCommand
         parameters:
-        - 11
-        - 11
+        - A
         - 0
         indent: 0
-        code: 121
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -184,10 +183,10 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 11
-        switch1_valid: true
+        switch1_id: 1
+        switch1_valid: false
         variable_value: 0
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 1
         variable_valid: false
         switch2_id: 1
@@ -566,11 +565,10 @@ events:
         code: 236
       - __class: RPG::EventCommand
         parameters:
-        - 45
-        - 45
+        - A
         - 0
         indent: 0
-        code: 121
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -623,10 +621,10 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 45
-        switch1_valid: true
+        switch1_id: 1
+        switch1_valid: false
         variable_value: 0
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 1
         variable_valid: false
         switch2_id: 1
@@ -1054,11 +1052,10 @@ events:
         code: 207
       - __class: RPG::EventCommand
         parameters:
-        - 3
-        - 3
+        - B
         - 0
         indent: 0
-        code: 121
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1180,11 +1177,10 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 2
-        - 2
+        - A
         - 0
         indent: 0
-        code: 121
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1194,11 +1190,11 @@ events:
       condition:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
-        self_switch_ch: A
-        switch1_id: 3
-        switch1_valid: true
+        self_switch_ch: B
+        switch1_id: 1
+        switch1_valid: false
         variable_value: 0
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 1
         variable_valid: false
         switch2_id: 1
@@ -1238,10 +1234,10 @@ events:
         __class: RPG::Event::Page::Condition
         switch2_valid: false
         self_switch_ch: A
-        switch1_id: 2
-        switch1_valid: true
+        switch1_id: 1
+        switch1_valid: false
         variable_value: 0
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 1
         variable_valid: false
         switch2_id: 1
