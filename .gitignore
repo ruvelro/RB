@@ -1,0 +1,8 @@
+# Generado por tools/pack a partir de src/
+Data/*.rxdata
+
+# Partidas guardadas
+Save*.rxdata
+
+.DS_Store
+Thumbs.db

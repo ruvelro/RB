@@ -1,0 +1,615 @@
+---
+-
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  name: Espada Bronce
+  minus_state_set: []
+  mdef: 0
+  icon_name: 001-Weapon01
+  agi_plus: 0
+  price: 500
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 112
+  animation2_id: 7
+  id: 1
+  str_plus: 0
+  description: Una espada hecha de bronce
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  icon_name: 001-Weapon01
+  mdef: 0
+  minus_state_set: []
+  name: Espada Hierro
+  price: 1200
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 140
+  element_set: []
+  animation2_id: 7
+  description: Una espada de Hierro
+  str_plus: 0
+  id: 2
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  icon_name: 001-Weapon01
+  mdef: 0
+  minus_state_set: []
+  name: Espada Acero
+  price: 3200
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 175
+  element_set: []
+  animation2_id: 7
+  description: Espada fabricada en acero
+  str_plus: 0
+  id: 3
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  icon_name: 001-Weapon01
+  mdef: 0
+  minus_state_set: []
+  name: Espada Caos
+  price: 7800
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 218
+  element_set: []
+  animation2_id: 7
+  description: La más poderosa de su clase
+  str_plus: 0
+  id: 4
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 002-Weapon02
+  name: Lanza Bronce
+  agi_plus: 0
+  price: 490
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 110
+  animation2_id: 8
+  str_plus: 0
+  description: Una lanza hecha en bronce
+  id: 5
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 002-Weapon02
+  name: Lanza Hierro
+  agi_plus: 0
+  price: 1200
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 137
+  animation2_id: 8
+  str_plus: 0
+  description: Lanza fabricada en hierro
+  id: 6
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 002-Weapon02
+  name: Lanza Acero
+  agi_plus: 0
+  price: 3000
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 171
+  animation2_id: 8
+  str_plus: 0
+  description: Una lanza hecha con el mejor acero
+  id: 7
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 002-Weapon02
+  name: Lanza Caos
+  agi_plus: 0
+  price: 7600
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 214
+  animation2_id: 8
+  str_plus: 0
+  description: La más poderosa de su clase
+  id: 8
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 003-Weapon03
+  name: Hacha Bronce
+  agi_plus: 0
+  price: 520
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 114
+  animation2_id: 9
+  str_plus: 0
+  description: Un hacha de bronce
+  id: 9
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Hacha Hierro
+  icon_name: 003-Weapon03
+  mdef: 0
+  minus_state_set: []
+  price: 1300
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 142
+  element_set: []
+  animation2_id: 9
+  id: 10
+  description: Hacha fabricado en hierro
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Hacha Acero
+  icon_name: 003-Weapon03
+  mdef: 0
+  minus_state_set: []
+  price: 3200
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 178
+  element_set: []
+  animation2_id: 9
+  id: 11
+  description: Hacha fabricado con el mejor acero
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Hacha Caos
+  icon_name: 003-Weapon03
+  mdef: 0
+  minus_state_set: []
+  price: 8000
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 222
+  element_set: []
+  animation2_id: 9
+  id: 12
+  description: El hacha más poderoso
+  str_plus: 0
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 004-Weapon04
+  name: Daga Bronce
+  agi_plus: 0
+  price: 400
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 108
+  animation2_id: 10
+  str_plus: 0
+  description: Daga fabricada con bronce
+  id: 13
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Daga Hierro
+  icon_name: 004-Weapon04
+  mdef: 0
+  minus_state_set: []
+  price: 1000
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 135
+  element_set: []
+  animation2_id: 10
+  id: 14
+  description: Una daga fabricada en hierro
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Daga Acero
+  icon_name: 004-Weapon04
+  mdef: 0
+  minus_state_set: []
+  price: 4500
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 168
+  element_set: []
+  animation2_id: 10
+  id: 15
+  description: Daga creada con el mejor acero
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Daga Caos
+  icon_name: 004-Weapon04
+  mdef: 0
+  minus_state_set: []
+  price: 6200
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 210
+  element_set: []
+  animation2_id: 10
+  id: 16
+  description: La daga más poderosa
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Arco Bronce
+  icon_name: 005-Weapon05
+  mdef: 0
+  minus_state_set: []
+  price: 470
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 111
+  element_set: []
+  animation2_id: 11
+  id: 17
+  description: Fuerte arco fabricado en bronce
+  str_plus: 0
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 005-Weapon05
+  name: Arco Hierro
+  agi_plus: 0
+  price: 1200
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 138
+  animation2_id: 11
+  str_plus: 0
+  description: Un arco de hierro
+  id: 18
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 005-Weapon05
+  name: Arco Acero
+  agi_plus: 0
+  price: 2900
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 173
+  animation2_id: 11
+  str_plus: 0
+  description: Arco fabricado con el mejor acero
+  id: 19
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 005-Weapon05
+  name: Arco Caos
+  agi_plus: 0
+  price: 7300
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 216
+  animation2_id: 11
+  str_plus: 0
+  description: El más poderoso y resistente de los arcos
+  id: 20
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 006-Weapon06
+  name: Revólver
+  agi_plus: 0
+  price: 550
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 115
+  animation2_id: 12
+  str_plus: 0
+  description: Buen arma de largo alcance
+  id: 21
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Rifle
+  icon_name: 006-Weapon06
+  mdef: 0
+  minus_state_set: []
+  price: 1300
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 143
+  element_set: []
+  animation2_id: 12
+  id: 22
+  description: Poderosa arma de largo alcance
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Escopeta
+  icon_name: 006-Weapon06
+  mdef: 0
+  minus_state_set: []
+  price: 3400
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 179
+  element_set: []
+  animation2_id: 12
+  id: 23
+  description: Uno de los mejores y más poderosos armas
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Revolver Caos
+  icon_name: 006-Weapon06
+  mdef: 0
+  minus_state_set: []
+  price: 8500
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 224
+  element_set: []
+  animation2_id: 12
+  id: 24
+  description: El mejor arma de largo alcance
+  str_plus: 0
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: 007-Weapon07
+  name: Mazo Bronce
+  agi_plus: 0
+  price: 440
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 109
+  animation2_id: 13
+  str_plus: 0
+  description: Un mazo hecho de bronce
+  id: 25
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Mazo Hierro
+  icon_name: 007-Weapon07
+  mdef: 0
+  minus_state_set: []
+  price: 1100
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 136
+  element_set: []
+  animation2_id: 13
+  id: 26
+  description: Un mazo fabricado en hierro
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Mazo Acero
+  icon_name: 007-Weapon07
+  mdef: 0
+  minus_state_set: []
+  price: 2700
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 170
+  element_set: []
+  animation2_id: 13
+  id: 27
+  description: Un fuerte mazo hecho del mejor acero
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Mazo Caos
+  icon_name: 007-Weapon07
+  mdef: 0
+  minus_state_set: []
+  price: 6800
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 212
+  element_set: []
+  animation2_id: 13
+  id: 28
+  description: El más poderoso de los mazos
+  str_plus: 0
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 0
+  name: Bastón Bronce
+  icon_name: '008-Weapon08'
+  mdef: 0
+  minus_state_set: []
+  price: 420
+  agi_plus: 0
+  pdef: 0
+  plus_state_set: []
+  dex_plus: 0
+  atk: 107
+  element_set: []
+  animation2_id: 14
+  id: 29
+  description: Un bastón hecho en bronce
+  str_plus: 0
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: '008-Weapon08'
+  name: Bastón Hierro
+  agi_plus: 0
+  price: 1000
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 133
+  animation2_id: 14
+  str_plus: 0
+  description: Un bastón fabricado con material de hierro
+  id: 30
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: '008-Weapon08'
+  name: Bastón Acero
+  agi_plus: 0
+  price: 2600
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 167
+  animation2_id: 14
+  str_plus: 0
+  description: Bastón hecho con el mejor acero
+  id: 31
+- __class: RPG::Weapon
+  int_plus: 0
+  animation1_id: 0
+  minus_state_set: []
+  mdef: 0
+  icon_name: '008-Weapon08'
+  name: Bastón Caos
+  agi_plus: 0
+  price: 6500
+  plus_state_set: []
+  pdef: 0
+  dex_plus: 0
+  element_set: []
+  atk: 208
+  animation2_id: 14
+  str_plus: 0
+  description: El más poderoso de su clase
+  id: 32
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 999
+  name: Speed
+  icon_name: 001-Weapon01
+  mdef: 999
+  minus_state_set: []
+  price: 0
+  agi_plus: 999
+  pdef: 999
+  plus_state_set: []
+  dex_plus: 999
+  atk: 999
+  element_set: []
+  animation2_id: 7
+  id: 33
+  description: Espada para probar el juego
+  str_plus: 999
+- __class: RPG::Weapon
+  animation1_id: 0
+  int_plus: 20
+  name: Espada Cobos
+  icon_name: 001-Weapon01
+  mdef: 20
+  minus_state_set: []
+  price: 0
+  agi_plus: 20
+  pdef: 20
+  plus_state_set: []
+  dex_plus: 20
+  atk: 300
+  element_set:
+  - 7
+  animation2_id: 0
+  id: 34
+  description: La espada escondida de la alberca de Cobos. Poder sagrado
+  str_plus: 20

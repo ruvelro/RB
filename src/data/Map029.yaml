@@ -1,0 +1,1215 @@
+---
+__class: RPG::Map
+bgm:
+  __class: RPG::AudioFile
+  volume: 100
+  name: golden_sun_overworld
+  pitch: 100
+events:
+  5:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 421
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 37
+        - 0
+        - 45
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters:
+        - 24
+        - 24
+        - 1
+        indent: 0
+        code: 121
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 24
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV005
+    "y": 11
+    x: 29
+    id: 5
+  11:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 1
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 3
+      step_anime: false
+      move_frequency: 6
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 165-Small07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: true
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV011
+    "y": 13
+    x: 22
+    id: 11
+  6:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 421
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 37
+        - 0
+        - 45
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters:
+        - 24
+        - 24
+        - 1
+        indent: 0
+        code: 121
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 24
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV006
+    "y": 9
+    x: 29
+    id: 6
+  12:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 1
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 3
+      step_anime: false
+      move_frequency: 6
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 168-Small10
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV012
+    "y": 16
+    x: 14
+    id: 12
+  1:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 16
+        - 18
+        - 12
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 24
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 421
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV001
+    "y": 10
+    x: 0
+    id: 1
+  7:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - Aqui yace Federico Branigans.
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Se ruega que no se saque de '
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - aquí esta tumba.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: true
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 24
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 186-Bulletin01
+        pattern: 3
+        tile_id: 0
+        direction: 8
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV007
+    "y": 13
+    x: 12
+    id: 7
+  13:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 1
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 3
+      step_anime: false
+      move_frequency: 6
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 168-Small10
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV013
+    "y": 2
+    x: 5
+    id: 13
+  2:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 422
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 37
+        - 0
+        - 45
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters:
+        - 24
+        - 24
+        - 1
+        indent: 0
+        code: 121
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 24
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV002
+    "y": 10
+    x: 29
+    id: 2
+  8:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 16
+        - 18
+        - 12
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 24
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 422
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV008
+    "y": 9
+    x: 0
+    id: 8
+  3:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 30
+        - 11
+        - 0
+        - 2
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        indent: 0
+        code: 134
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 352
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 24
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV003
+    "y": 8
+    x: 12
+    id: 3
+  9:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 16
+        - 18
+        - 12
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 24
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 422
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV009
+    "y": 11
+    x: 0
+    id: 9
+  4:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 30
+        - 11
+        - 0
+        - 2
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        indent: 0
+        code: 134
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 352
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 24
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV004
+    "y": 8
+    x: 13
+    id: 4
+  10:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 1
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 3
+      step_anime: false
+      move_frequency: 6
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 165-Small07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: true
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV010
+    "y": 14
+    x: 5
+    id: 10
+tileset_id: 2
+bgs:
+  __class: RPG::AudioFile
+  volume: 80
+  name: ''
+  pitch: 100
+autoplay_bgm: true
+data:
+  __table:
+  - 3
+  - 30
+  - 20
+  - 3
+  data:
+  - - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+  - - 0 0 0 0 0 0 0 0 474 504 505 506 507 508 509 510 511 0 474 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 482 512 513 514 515 516 517 518 519 0 482 0 0 0 0 0 0 0 0 0 0 0
+    - 0 422 0 0 0 0 0 0 490 520 521 522 523 524 525 526 527 0 490 0 0 0 0 0 422 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 528 529 530 531 532 533 534 535 0 0 0 0 422 0 0 0 0 0 422 0 0
+    - 0 0 0 0 0 0 0 0 0 536 537 538 539 540 541 542 543 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 422 0 0 0 0 0 0 0 544 545 546 547 548 549 550 551 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 421 0 0 0 0 552 553 554 555 556 557 558 559 0 422 422 0 0 0 0 0 421 0 0 422 0
+    - 415 0 0 0 0 0 0 0 0 560 561 562 491 492 565 566 567 0 0 0 0 0 421 0 0 0 0 0 0 415
+    - 423 0 421 0 0 0 0 0 0 568 569 570 499 500 573 574 575 0 0 0 0 0 0 0 0 0 0 0 0 423
+    - 504 0 0 0 422 0 0 0 474 576 577 578 579 580 581 582 583 0 474 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 482 0 0 0 0 0 0 0 0 0 482 0 0 0 421 0 0 422 0 0 0 0
+    - 0 0 0 0 0 0 0 0 490 0 0 0 0 0 0 0 0 0 490 0 0 0 0 0 0 0 0 421 0 0
+    - 415 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 415
+    - 423 0 0 0 0 0 0 0 422 0 0 0 0 422 0 0 0 0 0 0 0 0 0 0 0 0 422 0 0 423
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 504 0 0 421 0 0 0 0 0 0 0 0 0 0 0 0 0 0 421 0 0 0 0 421 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 421 0
+    - 0 0 0 0 0 0 0 0 0 0 421 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 421 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  - - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 430 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 430 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 430 0 0 429 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+autoplay_bgs: false
+height: 20
+encounter_step: 30
+width: 30
+encounter_list: []

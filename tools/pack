@@ -1,0 +1,17 @@
+#!/usr/bin/env ruby
+# src/data/*.yaml  y  src/scripts/*.rb  ->  Data/*.rxdata
+# Uso: tools/pack [carpeta_src] [carpeta_Data]
+require 'fileutils'
+require_relative 'rxdata'
+root = File.expand_path('..', __dir__)
+src  = ARGV[0] || File.join(root, 'src')
+data = ARGV[1] || File.join(root, 'Data')
+FileUtils.mkdir_p(data)
+files = Dir[File.join(src, 'data', '*.yaml')].sort
+abort "No hay .yaml en #{src}/data" if files.empty?
+files.each do |f|
+  obj = RXData.from_yaml(File.read(f, encoding: 'UTF-8'))
+  File.binwrite(File.join(data, File.basename(f, '.yaml') + '.rxdata'), Marshal.dump(obj))
+end
+n = RXData.pack_scripts(File.join(src, 'scripts'), File.join(data, 'Scripts.rxdata'))
+puts "#{files.size} ficheros de datos y #{n} scripts -> #{data}"

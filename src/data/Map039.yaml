@@ -1,0 +1,915 @@
+---
+__class: RPG::Map
+bgm:
+  __class: RPG::AudioFile
+  volume: 100
+  name: gs_Tolbi
+  pitch: 100
+tileset_id: 12
+events:
+  5:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 3
+        - 4
+        - 19
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV005
+    "y": 21
+    x: 13
+    id: 5
+  1:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 3
+        - 4
+        - 19
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV001
+    "y": 21
+    x: 12
+    id: 1
+  7:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - Recibes 10000 gil
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 0
+        - 10000
+        indent: 0
+        code: 125
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 1
+        - 0
+        indent: 0
+        code: 121
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 174-Chest01
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - Está vacío.
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: true
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 174-Chest01
+        pattern: 0
+        tile_id: 0
+        direction: 8
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV007
+    "y": 2
+    x: 14
+    id: 7
+  2:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Gracias a ti nuestro hijo '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 'está salvado. Te voy a '
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'regalar una habilidad. '
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Pero ten en cuenta que en el '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 'momento en que la uses, '
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'destruirás el mundo, así que '
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - ten cuidado.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 0
+        - 81
+        indent: 0
+        code: 318
+      - __class: RPG::EventCommand
+        parameters:
+        - Aprendes Apocalipsis.
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 3
+        - 0
+        indent: 0
+        code: 121
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 127-Noble02
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Qué deseas?"
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Armas
+          - Armaduras
+          - Objetos
+          - Nada
+        - 4
+        indent: 0
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Armas
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 3
+        indent: 1
+        code: 302
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 7
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 11
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 15
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 19
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 27
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 31
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - Armaduras
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 3
+        indent: 1
+        code: 302
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 7
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 11
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 15
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 19
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 23
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 25
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 26
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 27
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 28
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 29
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 30
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 31
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 32
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - Objetos
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 1
+        indent: 1
+        code: 302
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 2
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 3
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 4
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 5
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 9
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 11
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 12
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 13
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 14
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 15
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 16
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 17
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 18
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 19
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 20
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 21
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 22
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - Nada
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 3
+        switch1_valid: true
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 127-Noble02
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV002
+    "y": 7
+    x: 10
+    id: 2
+  3:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Gracias por salvar a nuestro '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo. Te curaré de tus '
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - pesares.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        indent: 0
+        code: 314
+      - __class: RPG::EventCommand
+        parameters:
+        - -1
+        - 17
+        indent: 0
+        code: 207
+      - __class: RPG::EventCommand
+        parameters:
+        - 25
+        indent: 0
+        code: 106
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 119-Civilian19
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV003
+    "y": 7
+    x: 14
+    id: 3
+  4:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - "¡Jo, tío! Tengo frío. Ese "
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - bicho me ha pegado la fiebre
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - aviar. ¡QUE CABRÓN!
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: true
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 126-Noble01
+        pattern: 0
+        tile_id: 0
+        direction: 8
+        blend_type: 0
+        character_hue: 160
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV004
+    "y": 2
+    x: 12
+    id: 4
+bgs:
+  __class: RPG::AudioFile
+  volume: 80
+  name: ''
+  pitch: 100
+autoplay_bgm: true
+data:
+  __table:
+  - 3
+  - 26
+  - 22
+  - 3
+  data:
+  - - 400 401 401 401 401 402 400 401 401 401 401 402 400 401 401 401 401 402 400 401 401 401 401 402 400 401
+    - 408 409 409 409 409 410 408 409 409 409 409 410 408 409 409 409 409 410 408 409 409 409 409 410 408 409
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 130 132 388 388 388 388 388 388 388 388 388 388 388 388
+    - 388 388 388 388 388 388 388 388 388 388 388 388 112 120 388 388 388 388 388 388 388 388 388 388 388 388
+  - - 400 401 401 401 401 402 400 401 401 401 401 419 420 421 401 401 401 402 400 401 401 401 401 402 400 401
+    - 408 409 409 409 409 410 408 409 409 409 409 427 428 429 409 409 409 410 408 409 409 409 409 410 408 409
+    - 0 0 0 0 0 0 0 0 0 0 0 435 436 437 0 0 378 186 234 282 330 378 186 234 282 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 368 176 224 272 320 368 176 224 284 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 368 176 224 272 320 368 176 236 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 380 188 236 284 332 380 188 0 0 455
+    - 0 0 0 0 286 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 463
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 471
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 274 276 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 274 241 264 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 280 248 264 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 256 242 276 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 258 268 278 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 283 279 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  - - 533 0 532 423 0 475 0 448 449 0 529 530 0 529 530 450 451 0 0 495 0 532 0 423 0 533
+    - 539 0 0 431 536 537 538 456 457 0 0 0 0 0 0 458 459 0 0 503 0 0 0 431 0 540
+    - 547 0 0 0 544 545 546 464 465 0 0 0 0 0 0 466 467 0 0 438 502 502 502 0 0 548
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 510 510 510 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 502 494 494 494 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 502 502 502 502 502 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 502 510 510 510 510 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 502 502 494 494 494 494 494 0 0
+    - 0 0 513 514 514 514 515 0 0 0 0 0 0 0 0 0 0 0 0 502 502 502 502 502 0 0
+    - 0 0 521 522 522 522 523 0 0 0 0 0 0 0 0 0 0 0 0 510 510 510 510 510 0 0
+    - 0 512 416 417 417 417 418 512 0 0 0 0 0 0 0 0 0 0 0 494 494 494 0 0 0 0
+    - 0 520 424 425 425 425 426 520 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 520 424 425 425 425 426 520 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 520 424 425 425 425 426 520 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 520 424 425 425 425 426 520 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 528 432 433 433 433 434 528 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 513 514 514 514 515 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 521 522 522 522 523 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+autoplay_bgs: false
+height: 22
+encounter_step: 30
+width: 26
+encounter_list: []

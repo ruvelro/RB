@@ -1,0 +1,2242 @@
+---
+-
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 45
+  str: 45
+  weapon_id: 0
+  gold: 500
+  mdef: 45
+  name: Mimo
+  int: 45
+  treasure_prob: 25
+  maxsp: 45
+  exp: 70
+  pdef: 45
+  agi: 45
+  armor_id: 0
+  maxhp: 45
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 45
+  battler_hue: 0
+  animation2_id: 0
+  dex: 45
+  item_id: 8
+  id: 1
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '093-Monster07'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 5
+  str: 100
+  weapon_id: 0
+  gold: 250
+  mdef: 100
+  name: Hecho
+  int: 35
+  treasure_prob: 25
+  maxsp: 150
+  exp: 20
+  pdef: 100
+  agi: 100
+  armor_id: 0
+  maxhp: 750
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 100
+  item_id: 2
+  id: 2
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 16
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 6 5 3 1 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '059-Aquatic01'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 100
+  weapon_id: 0
+  gold: 250
+  mdef: 100
+  name: Lagarto
+  int: 35
+  treasure_prob: 100
+  maxsp: 150
+  exp: 20
+  pdef: 100
+  agi: 100
+  armor_id: 0
+  maxhp: 850
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 100
+  item_id: 0
+  id: 3
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 16
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 1 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 060-Aquatic02
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 100
+  weapon_id: 0
+  gold: 249
+  mdef: 100
+  name: Contra-hecho
+  int: 35
+  treasure_prob: 100
+  maxsp: 150
+  exp: 25
+  pdef: 100
+  agi: 100
+  armor_id: 0
+  maxhp: 800
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 210
+  animation2_id: 0
+  dex: 100
+  item_id: 0
+  id: 4
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 16
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '059-Aquatic01'
+- __class: RPG::Enemy
+  str: 100
+  eva: 0
+  animation1_id: 0
+  name: Pulpo
+  mdef: 100
+  gold: 300
+  weapon_id: 0
+  int: 50
+  maxsp: 150
+  treasure_prob: 100
+  pdef: 100
+  exp: 100
+  agi: 100
+  maxhp: 1250
+  armor_id: 0
+  battler_hue: 0
+  atk: 100
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  dex: 100
+  animation2_id: 0
+  id: 5
+  item_id: 0
+  battler_name: 061-Aquatic03
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 1
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 16
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 30
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 30
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 17
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 5000
+  mdef: 100
+  name: Bicha Agua
+  int: 100
+  treasure_prob: 100
+  maxsp: 500
+  exp: 400
+  pdef: 150
+  agi: 200
+  armor_id: 0
+  maxhp: 5000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 150
+  item_id: 33
+  id: 6
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 16
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 25
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 1
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 10
+    rating: 3
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 18
+  - __class: RPG::Enemy::Action
+    basic: 1
+    condition_hp: 50
+    rating: 3
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 67
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 75
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 4
+    condition_level: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '084-Elemental02'
+- __class: RPG::Enemy
+  str: 100
+  eva: 20
+  animation1_id: 0
+  name: Mimo2
+  mdef: 150
+  gold: 500
+  weapon_id: 0
+  int: 100
+  maxsp: 500
+  treasure_prob: 20
+  pdef: 150
+  exp: 100
+  agi: 100
+  maxhp: 2500
+  armor_id: 0
+  battler_hue: 0
+  atk: 150
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  dex: 100
+  animation2_id: 0
+  id: 7
+  item_id: 7
+  battler_name: '093-Monster07'
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 1
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 50
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 11
+    condition_level: 1
+- __class: RPG::Enemy
+  str: 125
+  eva: 0
+  animation1_id: 0
+  name: Zingo
+  mdef: 125
+  gold: 175
+  weapon_id: 0
+  int: 125
+  maxsp: 500
+  treasure_prob: 100
+  pdef: 125
+  exp: 69
+  agi: 125
+  maxhp: 2500
+  armor_id: 0
+  battler_hue: 210
+  atk: 125
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  dex: 125
+  animation2_id: 0
+  id: 8
+  item_id: 0
+  battler_name: '092-Monster06'
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 1
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 3
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 69
+    condition_level: 1
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 100
+  weapon_id: 0
+  gold: 250
+  mdef: 100
+  name: Setup
+  int: 100
+  treasure_prob: 100
+  maxsp: 500
+  exp: 120
+  pdef: 100
+  agi: 100
+  armor_id: 0
+  maxhp: 1000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 100
+  item_id: 0
+  id: 9
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '090-Monster04'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 110
+  weapon_id: 0
+  gold: 250
+  mdef: 110
+  name: Arbol
+  int: 110
+  treasure_prob: 100
+  maxsp: 500
+  exp: 150
+  pdef: 110
+  agi: 110
+  armor_id: 0
+  maxhp: 1500
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 110
+  battler_hue: 0
+  animation2_id: 0
+  dex: 110
+  item_id: 0
+  id: 10
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '095-Monster09'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 125
+  weapon_id: 0
+  gold: 250
+  mdef: 125
+  name: Livelula
+  int: 125
+  treasure_prob: 100
+  maxsp: 500
+  exp: 150
+  pdef: 125
+  agi: 125
+  armor_id: 0
+  maxhp: 2000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 125
+  battler_hue: 0
+  animation2_id: 0
+  dex: 125
+  item_id: 0
+  id: 11
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '096-Monster10'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 10
+  str: 150
+  weapon_id: 0
+  gold: 250
+  mdef: 150
+  name: Torre de Babel
+  int: 150
+  treasure_prob: 100
+  maxsp: 500
+  exp: 175
+  pdef: 150
+  agi: 100
+  armor_id: 0
+  maxhp: 2500
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 12
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 20
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 30
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 21
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '098-Monster12'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 1200
+  mdef: 175
+  name: Bicha tierra
+  int: 125
+  treasure_prob: 100
+  maxsp: 500
+  exp: 500
+  pdef: 128
+  agi: 150
+  armor_id: 0
+  maxhp: 6500
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 1 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 125
+  battler_hue: 0
+  animation2_id: 0
+  dex: 125
+  item_id: 34
+  id: 13
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 4
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 20
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 10
+    rating: 4
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 21
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 20
+    rating: 4
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 2
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 75
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 4
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 2 6 1 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '085-Elemental03'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 20
+  str: 100
+  weapon_id: 0
+  gold: 500
+  mdef: 150
+  name: Mimo3
+  int: 100
+  treasure_prob: 35
+  maxsp: 500
+  exp: 150
+  pdef: 150
+  agi: 100
+  armor_id: 0
+  maxhp: 4500
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 100
+  item_id: 7
+  id: 14
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 50
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 11
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 17
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 20
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '093-Monster07'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 100
+  weapon_id: 0
+  gold: 50
+  mdef: 100
+  name: Ghosto
+  int: 100
+  treasure_prob: 100
+  maxsp: 500
+  exp: 20
+  pdef: 100
+  agi: 100
+  armor_id: 0
+  maxhp: 500
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 100
+  item_id: 0
+  id: 15
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 051-Undead01
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 100
+  weapon_id: 0
+  gold: 50
+  mdef: 100
+  name: Calandraca
+  int: 100
+  treasure_prob: 100
+  maxsp: 500
+  exp: 20
+  pdef: 100
+  agi: 100
+  armor_id: 0
+  maxhp: 750
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 100
+  item_id: 0
+  id: 16
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 055-Snake01
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 100
+  weapon_id: 0
+  gold: 50
+  mdef: 100
+  name: Lamia
+  int: 100
+  treasure_prob: 100
+  maxsp: 500
+  exp: 20
+  pdef: 100
+  agi: 100
+  armor_id: 0
+  maxhp: 850
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 100
+  item_id: 0
+  id: 17
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 056-Snake02
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 100
+  weapon_id: 0
+  gold: 50
+  mdef: 100
+  name: Zombi
+  int: 100
+  treasure_prob: 100
+  maxsp: 500
+  exp: 20
+  pdef: 100
+  agi: 100
+  armor_id: 0
+  maxhp: 950
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 100
+  item_id: 0
+  id: 18
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 052-Undead02
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 350
+  mdef: 100
+  name: 'Skeleton '
+  int: 60
+  treasure_prob: 30
+  maxsp: 500
+  exp: 100
+  pdef: 100
+  agi: 60
+  armor_id: 0
+  maxhp: 1500
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 60
+  item_id: 2
+  id: 19
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 053-Undead03
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 100
+  mdef: 100
+  name: Esqueleto
+  int: 100
+  treasure_prob: 100
+  maxsp: 45
+  exp: 25
+  pdef: 100
+  agi: 100
+  armor_id: 0
+  maxhp: 800
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 100
+  item_id: 0
+  id: 20
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 053-Undead03
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 10
+  str: 45
+  weapon_id: 0
+  gold: 100
+  mdef: 45
+  name: Pavo
+  int: 45
+  treasure_prob: 100
+  maxsp: 45
+  exp: 25
+  pdef: 50
+  agi: 45
+  armor_id: 0
+  maxhp: 30
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 90
+  battler_hue: 0
+  animation2_id: 0
+  dex: 70
+  item_id: 0
+  id: 21
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 071-Bird01
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 50
+  weapon_id: 0
+  gold: 150
+  mdef: 100
+  name: Abejo
+  int: 50
+  treasure_prob: 100
+  maxsp: 500
+  exp: 20
+  pdef: 100
+  agi: 50
+  armor_id: 0
+  maxhp: 500
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 50
+  item_id: 0
+  id: 22
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '087-Monster01'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 80
+  weapon_id: 0
+  gold: 150
+  mdef: 100
+  name: Batmon
+  int: 50
+  treasure_prob: 100
+  maxsp: 500
+  exp: 20
+  pdef: 100
+  agi: 50
+  armor_id: 0
+  maxhp: 550
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 50
+  item_id: 0
+  id: 23
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '088-Monster02'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 80
+  weapon_id: 0
+  gold: 150
+  mdef: 100
+  name: Muñeca hinchable
+  int: 80
+  treasure_prob: 100
+  maxsp: 500
+  exp: 20
+  pdef: 100
+  agi: 80
+  armor_id: 0
+  maxhp: 700
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 100
+  battler_hue: 0
+  animation2_id: 0
+  dex: 80
+  item_id: 0
+  id: 24
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 1
+    condition_level: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '089-Monster03'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 180
+  weapon_id: 0
+  gold: 4000
+  mdef: 150
+  name: Ghas
+  int: 180
+  treasure_prob: 100
+  maxsp: 500
+  exp: 1000
+  pdef: 180
+  agi: 200
+  armor_id: 0
+  maxhp: 15000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 180
+  battler_hue: 20
+  animation2_id: 0
+  dex: 181
+  item_id: 0
+  id: 25
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 2
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 3
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 17
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 50
+    rating: 3
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 17
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 50
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 69
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 6 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 062-Aquatic04
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 999
+  mdef: 175
+  name: Bicha fuego
+  int: 125
+  treasure_prob: 100
+  maxsp: 500
+  exp: 1000
+  pdef: 125
+  agi: 150
+  armor_id: 0
+  maxhp: 15000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 125
+  battler_hue: 0
+  animation2_id: 0
+  dex: 128
+  item_id: 0
+  id: 26
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 8
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 50
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 9
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 25
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 3
+    condition_level: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '083-Elemental01'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 20
+  str: 150
+  weapon_id: 0
+  gold: 2000
+  mdef: 150
+  name: Sombra
+  int: 150
+  treasure_prob: 100
+  maxsp: 500
+  exp: 1000
+  pdef: 150
+  agi: 150
+  armor_id: 0
+  maxhp: 10000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 27
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: sombra
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 2000
+  mdef: 150
+  name: Burns
+  int: 150
+  treasure_prob: 100
+  maxsp: 500
+  exp: 1000
+  pdef: 150
+  agi: 400
+  armor_id: 0
+  maxhp: 10000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 28
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: BICHA DE BURNS 02
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 2000
+  mdef: 150
+  name: Neng
+  int: 150
+  treasure_prob: 100
+  maxsp: 150
+  exp: 1000
+  pdef: 150
+  agi: 600
+  armor_id: 0
+  maxhp: 10000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 29
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: neng RPG maker
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 0
+  mdef: 150
+  name: Bicha del speed
+  int: 150
+  treasure_prob: 100
+  maxsp: 500
+  exp: 0
+  pdef: 150
+  agi: 300
+  armor_id: 0
+  maxhp: 20000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 30
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 1
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 22
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 50
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 23
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 50
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 2
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 25
+    rating: 5
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 31
+    condition_level: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: '086-Elemental04'
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 2000
+  mdef: 150
+  name: Monja
+  int: 150
+  treasure_prob: 100
+  maxsp: 500
+  exp: 1000
+  pdef: 150
+  agi: 200
+  armor_id: 0
+  maxhp: 5000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 150
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 31
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 031-Cleric07
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 2000
+  mdef: 150
+  name: Cura
+  int: 150
+  treasure_prob: 100
+  maxsp: 500
+  exp: 1000
+  pdef: 150
+  agi: 200
+  armor_id: 0
+  maxhp: 5000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 150
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 32
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 026-Cleric02
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 2000
+  mdef: 150
+  name: Gargola
+  int: 150
+  treasure_prob: 100
+  maxsp: 500
+  exp: 1000
+  pdef: 150
+  agi: 200
+  armor_id: 0
+  maxhp: 5000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 33
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 076-Devil02
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 2222
+  mdef: 150
+  name: Zombie
+  int: 150
+  treasure_prob: 100
+  maxsp: 500
+  exp: 1000
+  pdef: 150
+  agi: 200
+  armor_id: 0
+  maxhp: 5000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 34
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: 052-Undead02
+- __class: RPG::Enemy
+  animation1_id: 0
+  eva: 0
+  str: 150
+  weapon_id: 0
+  gold: 6969
+  mdef: 150
+  name: Super ZP
+  int: 150
+  treasure_prob: 100
+  maxsp: 500
+  exp: 1069
+  pdef: 150
+  agi: 200
+  armor_id: 0
+  maxhp: 15000
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  atk: 150
+  battler_hue: 0
+  animation2_id: 0
+  dex: 150
+  item_id: 0
+  id: 35
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    condition_level: 1
+    skill_id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  battler_name: super ZP
+- __class: RPG::Enemy
+  str: 120
+  eva: 0
+  animation1_id: 0
+  name: goblin
+  mdef: 120
+  gold: 2000
+  weapon_id: 0
+  int: 120
+  maxsp: 500
+  treasure_prob: 100
+  pdef: 120
+  exp: 1000
+  agi: 120
+  maxhp: 2000
+  armor_id: 0
+  battler_hue: 0
+  atk: 120
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  dex: 120
+  animation2_id: 0
+  id: 36
+  item_id: 0
+  battler_name: '069-Goblin03'
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 1
+    condition_level: 1
+- __class: RPG::Enemy
+  str: 120
+  eva: 0
+  animation1_id: 0
+  name: perro tricabazo
+  mdef: 120
+  gold: 2000
+  weapon_id: 0
+  int: 120
+  maxsp: 500
+  treasure_prob: 100
+  pdef: 120
+  exp: 1000
+  agi: 120
+  maxhp: 2000
+  armor_id: 0
+  battler_hue: 0
+  atk: 120
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  dex: 120
+  animation2_id: 0
+  id: 37
+  item_id: 0
+  battler_name: 064-Beast02
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 1
+    condition_level: 1
+- __class: RPG::Enemy
+  str: 130
+  eva: 0
+  animation1_id: 0
+  name: Dragon
+  mdef: 130
+  gold: 2000
+  weapon_id: 0
+  int: 130
+  maxsp: 500
+  treasure_prob: 100
+  pdef: 130
+  exp: 1000
+  agi: 130
+  maxhp: 4000
+  armor_id: 0
+  battler_hue: 0
+  atk: 130
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  dex: 130
+  animation2_id: 0
+  id: 38
+  item_id: 0
+  battler_name: '099-Monster13'
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  actions:
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 5
+    condition_turn_b: 1
+    kind: 0
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 1
+    condition_level: 1

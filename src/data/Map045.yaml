@@ -1,0 +1,2406 @@
+---
+__class: RPG::Map
+bgm:
+  __class: RPG::AudioFile
+  volume: 100
+  name: 053-Negative02
+  pitch: 100
+events:
+  5:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV005
+    "y": 5
+    x: 2
+    id: 5
+  16:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV016
+    "y": 11
+    x: 9
+    id: 16
+  22:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Yo no soy una monja y te lo '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 'demostraré haciendo algo '
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - especial para tí
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 210
+      - __class: RPG::EventCommand
+        parameters:
+        - -1
+        - __class: RPG::MoveRoute
+          list:
+          - &1
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 19
+          - &2
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &3
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &4
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &5
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &6
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &7
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &8
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &9
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &10
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &11
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &12
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &13
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &14
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &15
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &16
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &17
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &18
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &19
+            __class: RPG::MoveCommand
+            parameters:
+            - -1
+            - 0
+            code: 14
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: true
+          repeat: false
+        indent: 0
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *1
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *2
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *3
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *4
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *5
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *6
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *7
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *8
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *9
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *10
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *11
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *12
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *13
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *14
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *15
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *16
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *17
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *18
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *19
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 210
+      - __class: RPG::EventCommand
+        parameters:
+        - Me he quedado de puta madre
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        indent: 0
+        code: 314
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters:
+        - Desapareció la muy puta
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 137-BunnyGirl01
+        pattern: 2
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: true
+    name: EV022
+    "y": 7
+    x: 9
+    id: 22
+  11:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV011
+    "y": 7
+    x: 19
+    id: 11
+  6:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV006
+    "y": 5
+    x: 4
+    id: 6
+  17:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV017
+    "y": 3
+    x: 11
+    id: 17
+  1:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 9
+        - 200
+        indent: 0
+        code: 236
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 005-Sandstorm01
+        - 0
+        - 50
+        - 2
+        - 200
+        - 1
+        - 1
+        indent: 0
+        code: 204
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 4
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV001
+    "y": 0
+    x: 27
+    id: 1
+  23:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - Has visto a mis amigas,
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 'teníamos que hacer una '
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - fiesta.... no me contestas,
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - te haré hablar
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 210
+      - __class: RPG::EventCommand
+        parameters:
+        - -1
+        - __class: RPG::MoveRoute
+          list:
+          - &20
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 19
+          - &21
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &22
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &23
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &24
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &25
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &26
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &27
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &28
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &29
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &30
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &31
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &32
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &33
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &34
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &35
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &36
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &37
+            __class: RPG::MoveCommand
+            parameters:
+            - 0
+            - 0
+            code: 14
+          - &38
+            __class: RPG::MoveCommand
+            parameters:
+            - -1
+            - 0
+            code: 14
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: true
+          repeat: false
+        indent: 0
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *20
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *21
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *22
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *23
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *24
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *25
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *26
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *27
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *28
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *29
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *30
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *31
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *32
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *33
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *34
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *35
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *36
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *37
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *38
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 210
+      - __class: RPG::EventCommand
+        parameters:
+        - Me he quedado de puta madre
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        indent: 0
+        code: 314
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Estas son las cornejas que '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - más me ponen
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 137-BunnyGirl01
+        pattern: 2
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: false
+      move_speed: 3
+      through: true
+    name: EV023
+    "y": 11
+    x: 25
+    id: 23
+  12:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV012
+    "y": 11
+    x: 15
+    id: 12
+  7:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV007
+    "y": 7
+    x: 7
+    id: 7
+  18:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV018
+    "y": 3
+    x: 13
+    id: 18
+  2:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 46
+        - 24
+        - 11
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV002
+    "y": 2
+    x: 24
+    id: 2
+  13:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Por qué todas decís lo "
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - mismo?
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV013
+    "y": 7
+    x: 13
+    id: 13
+  8:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV008
+    "y": 7
+    x: 11
+    id: 8
+  19:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV019
+    "y": 3
+    x: 15
+    id: 19
+  3:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - la habitación de las monjas..
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 2
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV003
+    "y": 10
+    x: 3
+    id: 3
+  14:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV014
+    "y": 11
+    x: 13
+    id: 14
+  20:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'A que lo adivino:'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Hijo de puta me has '
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Hijo de puta, estaba '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despierta con el dedillo
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - dentro
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - Venga, no me jodas
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV020
+    "y": 11
+    x: 17
+    id: 20
+  9:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV009
+    "y": 7
+    x: 15
+    id: 9
+  4:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'cerrado, alguna monja tendrá '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - la llave
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 173-Door04
+        pattern: 2
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 21
+        switch1_valid: false
+        variable_value: 17
+        self_switch_valid: false
+        variable_id: 6
+        variable_valid: true
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 4
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 173-Door04
+        pattern: 2
+        tile_id: 0
+        direction: 8
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: true
+    name: EV004
+    "y": 5
+    x: 24
+    id: 4
+  15:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV015
+    "y": 11
+    x: 11
+    id: 15
+  21:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - Pero tu no eres una monja
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Que no?"
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 026-Cleric02
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV021
+    "y": 11
+    x: 23
+    id: 21
+  10:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'hijo de puta me has '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - despertado
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 6
+        - 1
+        - 0
+        - 1
+        indent: 0
+        code: 122
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: false
+      move_speed: 3
+      through: false
+    name: EV010
+    "y": 7
+    x: 17
+    id: 10
+tileset_id: 40
+bgs:
+  __class: RPG::AudioFile
+  volume: 80
+  name: '018-Darkness01'
+  pitch: 100
+autoplay_bgm: true
+data:
+  __table:
+  - 3
+  - 28
+  - 17
+  - 3
+  data:
+  - - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+    - 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387 387
+  - - 409 409 409 409 409 409 409 409 409 458 459 424 425 426 424 425 426 456 457 409 409 409 409 409 409 409 409 409
+    - 409 409 409 409 409 409 409 409 409 466 467 432 433 434 432 433 434 464 465 409 409 409 409 409 409 409 409 409
+    - 458 459 424 425 426 456 457 458 459 474 475 535 384 535 384 535 384 472 473 456 457 458 459 424 425 426 456 457
+    - 466 467 432 433 434 464 465 466 467 482 483 543 384 543 384 543 384 480 481 464 465 466 467 432 433 434 464 465
+    - 474 475 535 384 535 472 473 474 475 384 384 551 384 551 384 551 384 384 384 472 473 474 475 384 384 384 472 473
+    - 482 483 543 384 543 480 481 482 483 384 384 384 384 384 384 384 384 384 384 480 481 482 483 384 384 384 480 481
+    - 384 384 551 384 551 384 384 535 384 535 384 535 384 535 384 535 384 535 384 535 384 384 384 384 384 384 384 384
+    - 384 384 384 384 384 384 384 543 384 543 384 543 384 543 384 543 384 543 384 543 384 384 384 585 586 587 384 384
+    - 384 384 384 384 384 384 384 551 384 551 384 551 384 551 384 551 384 551 384 551 384 384 384 593 594 595 384 384
+    - 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 384 396 384
+    - 384 384 384 384 384 384 384 384 384 535 384 535 384 535 384 535 384 535 384 384 384 384 384 535 384 535 384 384
+    - 398 384 384 384 384 396 397 398 384 543 384 543 384 543 384 543 384 543 384 396 397 398 384 543 384 543 396 397
+    - 406 407 384 384 384 404 405 406 407 551 384 551 384 551 384 551 384 551 384 404 405 406 407 551 384 551 404 405
+    - 406 406 432 433 434 405 405 406 406 398 384 384 384 384 384 384 384 396 397 405 405 406 406 432 433 434 405 405
+    - 406 406 432 433 434 405 405 406 406 406 407 384 384 384 384 384 384 404 405 405 405 406 406 432 433 434 405 405
+    - 406 406 432 433 434 405 405 406 406 406 406 432 433 434 432 433 434 405 405 405 405 406 406 432 433 434 405 405
+    - 406 406 432 433 434 405 405 406 406 406 406 432 433 434 432 433 434 405 405 405 405 406 406 432 433 434 405 405
+  - - 0 0 0 0 0 0 0 0 0 0 0 604 460 601 602 460 603 444 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 603 468 558 559 468 604 452 0 0 0 0 0 0 0 0 0 0
+    - 0 0 601 602 603 444 0 0 445 0 0 0 0 0 0 0 0 0 0 444 0 0 0 0 0 0 444 0
+    - 445 0 603 601 602 452 0 0 453 0 0 527 0 527 0 527 0 0 0 452 0 0 0 570 571 572 452 0
+    - 453 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 607 0 0 507 507 507 508 507 507 507
+    - 0 0 527 0 527 0 0 0 0 0 0 0 0 0 0 0 0 0 0 607 0 515 515 515 516 515 515 515
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 613
+    - 0 0 0 0 0 0 0 527 0 527 0 527 0 527 0 527 0 527 0 527 0 0 0 0 599 606 0 613
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 621
+    - 507 507 507 508 507 507 507 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 515 515 515 516 515 515 515 0 0 0 0 0 0 0 0 0 0 0 0 0 607 0 0 0 0 0 0 607
+    - 0 0 573 574 575 0 0 0 0 527 0 527 0 527 0 527 0 527 0 0 0 0 607 527 0 527 0 0
+    - 0 0 581 582 583 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 444 0 0 0 0 0 0
+    - 444 0 0 0 0 0 0 0 0 0 607 0 0 0 607 0 0 0 0 0 0 452 0 0 0 0 0 0
+    - 452 0 0 0 0 0 0 0 444 0 0 607 607 607 607 0 0 0 445 0 445 0 0 0 460 0 0 445
+    - 0 0 0 0 0 445 0 0 452 444 0 0 460 0 0 460 0 0 453 0 453 0 0 0 468 0 0 453
+    - 0 0 0 0 0 453 0 0 0 452 0 0 468 0 0 468 0 0 0 0 0 0 0 0 0 0 0 0
+autoplay_bgs: true
+height: 17
+encounter_step: 40
+width: 28
+encounter_list: []

@@ -1,0 +1,273 @@
+---
+__class: RPG::Map
+bgm:
+  __class: RPG::AudioFile
+  volume: 100
+  name: 053-Negative02
+  pitch: 100
+events:
+  1:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 9
+        - 200
+        indent: 0
+        code: 236
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 005-Sandstorm01
+        - 0
+        - 50
+        - 2
+        - 200
+        - 1
+        - 1
+        indent: 0
+        code: 204
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 4
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV001
+    "y": 0
+    x: 19
+    id: 1
+  2:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 49
+        - 8
+        - 13
+        - 0
+        - 0
+        indent: 0
+        code: 201
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 1
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV002
+    "y": 0
+    x: 8
+    id: 2
+  3:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - De aquí no pasas
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 29
+        - false
+        - false
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 116
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 031-Cleric07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 150
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV003
+    "y": 1
+    x: 8
+    id: 3
+tileset_id: 40
+bgs:
+  __class: RPG::AudioFile
+  volume: 80
+  name: '018-Darkness01'
+  pitch: 100
+autoplay_bgm: true
+data:
+  __table:
+  - 3
+  - 20
+  - 17
+  - 3
+  data:
+  - - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+    - 0 0 0 387 387 387 387 387 387 387 387 387 387 387 387 387 387 0 0 0
+  - - 409 409 409 409 409 458 459 424 425 426 424 425 426 456 457 409 409 409 409 409
+    - 409 409 409 409 409 466 467 432 433 434 432 433 434 464 465 409 409 409 409 409
+    - 409 409 409 458 459 474 475 384 384 384 384 384 384 472 473 456 457 409 409 409
+    - 409 409 409 466 467 482 483 384 384 384 384 384 384 480 481 464 465 409 409 409
+    - 409 409 409 474 475 384 384 384 384 384 384 384 384 384 384 472 473 409 409 409
+    - 409 409 409 482 483 384 384 384 384 384 384 384 384 384 384 480 481 409 409 409
+    - 409 409 409 384 384 384 384 384 384 384 384 384 384 384 384 384 384 409 409 409
+    - 409 409 409 384 384 384 384 384 384 384 384 384 384 384 384 384 384 409 409 409
+    - 409 409 409 384 384 384 384 384 384 384 384 384 384 384 384 384 384 409 409 409
+    - 409 409 409 384 384 384 384 384 384 384 384 384 384 384 384 384 384 409 409 409
+    - 409 409 409 384 384 384 384 384 384 384 384 384 384 384 384 384 384 409 409 409
+    - 409 409 409 398 384 384 384 384 384 384 384 384 384 384 384 396 397 409 409 409
+    - 409 409 409 406 407 384 384 384 384 384 384 384 384 384 384 404 405 409 409 409
+    - 409 409 409 406 406 398 384 384 384 384 384 384 384 396 397 405 405 409 409 409
+    - 409 409 409 406 406 406 407 384 384 384 384 384 384 404 405 405 405 409 409 409
+    - 409 409 409 406 406 406 406 432 433 434 432 433 434 405 405 405 405 409 409 409
+    - 409 409 409 406 406 406 406 432 433 434 432 433 434 405 405 405 405 409 409 409
+  - - 0 0 0 0 0 0 0 0 0 0 0 460 0 444 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 570 571 572 0 468 0 452 0 0 0 0 0 0
+    - 0 0 0 0 445 0 0 578 579 580 0 0 0 0 0 444 0 0 0 0
+    - 0 0 0 0 453 0 0 0 0 0 0 0 0 0 0 452 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 573 574 575 0 0 0 0 0 0 0
+    - 0 0 0 0 444 0 0 0 0 0 581 582 583 0 445 0 445 0 0 0
+    - 0 0 0 0 452 444 0 0 460 0 0 460 0 0 453 0 453 0 0 0
+    - 0 0 0 0 0 452 0 0 468 0 0 468 0 0 0 0 0 0 0 0
+autoplay_bgs: true
+height: 17
+encounter_step: 40
+width: 20
+encounter_list: []

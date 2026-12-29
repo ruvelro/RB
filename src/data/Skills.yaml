@@ -1,0 +1,2521 @@
+---
+-
+- __class: RPG::Skill
+  int_f: 50
+  animation1_id: 2
+  name: Cura
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 045-Skill02
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 0
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: 105-Heal01
+    pitch: 100
+  dex_f: 0
+  scope: 3
+  element_set: []
+  power: -150
+  animation2_id: 15
+  hit: 100
+  id: 1
+  str_f: 0
+  description: Recupera una pequeña cantidad de PV a un aliado
+  variance: 15
+  sp_cost: 80
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 50
+  icon_name: 045-Skill02
+  eva_f: 0
+  minus_state_set: []
+  name: Cura +
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 0
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: 106-Heal02
+    pitch: 100
+  pdef_f: 0
+  scope: 3
+  dex_f: 0
+  power: -300
+  element_set: []
+  hit: 100
+  animation2_id: 16
+  description: Recupera PV a un aliado
+  str_f: 0
+  id: 2
+  sp_cost: 160
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 50
+  icon_name: 045-Skill02
+  eva_f: 0
+  minus_state_set: []
+  name: Cura ++
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 0
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: 107-Heal03
+    pitch: 100
+  pdef_f: 0
+  scope: 4
+  dex_f: 0
+  power: -300
+  element_set: []
+  hit: 100
+  animation2_id: 17
+  description: Recupera una gran cantidad de PV a todo el grupo
+  str_f: 0
+  id: 3
+  sp_cost: 320
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Remedio
+  minus_state_set:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  eva_f: 0
+  icon_name: 045-Skill02
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 0
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: 113-Remedy01
+    pitch: 100
+  dex_f: 0
+  scope: 3
+  element_set: []
+  power: 0
+  animation2_id: 24
+  hit: 100
+  id: 4
+  str_f: 0
+  description: Recupera todos los estados alterados a un aliado
+  variance: 15
+  sp_cost: 60
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 045-Skill02
+  eva_f: 0
+  minus_state_set:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  name: Remedio +
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 0
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: 114-Remedy02
+    pitch: 100
+  pdef_f: 0
+  scope: 4
+  dex_f: 0
+  power: 0
+  element_set: []
+  hit: 100
+  animation2_id: 24
+  description: Recupera los estados alterados del grupo
+  str_f: 0
+  id: 5
+  sp_cost: 120
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Vida
+  icon_name: 045-Skill02
+  eva_f: 0
+  minus_state_set:
+  - 1
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 0
+  agi_f: 0
+  atk_f: 0
+  plus_state_set: []
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: 116-Raise02
+    pitch: 100
+  pdef_f: 0
+  scope: 5
+  dex_f: 0
+  power: -50
+  element_set: []
+  animation2_id: 26
+  hit: 100
+  id: 6
+  description: Resucita a un aliado caído
+  str_f: 0
+  sp_cost: 240
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Fuego
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 1
+  power: 140
+  animation2_id: 27
+  hit: 100
+  id: 7
+  str_f: 0
+  description: Daña a un enemigo con el poder del fuego
+  variance: 15
+  sp_cost: 75
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Fuego +
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 180
+  element_set:
+  - 1
+  hit: 100
+  animation2_id: 28
+  description: Daña a un enemigo con el poder del fuego
+  str_f: 0
+  id: 8
+  sp_cost: 150
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Fuego ++
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 2
+  dex_f: 0
+  power: 180
+  element_set:
+  - 1
+  hit: 100
+  animation2_id: 29
+  description: Daña a todos los enemigos con el poder del fuego
+  str_f: 0
+  id: 9
+  sp_cost: 300
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Hielo
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 140
+  element_set:
+  - 2
+  hit: 100
+  animation2_id: 30
+  description: Daña a un enemigo con el poder del hielo
+  str_f: 0
+  id: 10
+  sp_cost: 75
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Hielo +
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 2
+  power: 180
+  animation2_id: 31
+  hit: 100
+  id: 11
+  str_f: 0
+  description: Daña a un enemigo con el poder del hielo
+  variance: 15
+  sp_cost: 150
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Hielo ++
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set:
+  - 2
+  power: 180
+  animation2_id: 32
+  hit: 100
+  id: 12
+  str_f: 0
+  description: Daña a todos los enemigos con el poder del hielo
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Trueno
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 3
+  power: 140
+  animation2_id: 33
+  hit: 100
+  id: 13
+  str_f: 0
+  description: Daña a un enemigo con el poder del trueno
+  variance: 15
+  sp_cost: 75
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Trueno +
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 180
+  element_set:
+  - 3
+  hit: 100
+  animation2_id: 34
+  description: Daña a un enemigo con el poder del trueno
+  str_f: 0
+  id: 14
+  sp_cost: 150
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Trueno ++
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 2
+  dex_f: 0
+  power: 180
+  element_set:
+  - 3
+  hit: 100
+  animation2_id: 35
+  description: Daña a todos los enemigos con el poder del trueno
+  str_f: 0
+  id: 15
+  sp_cost: 300
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Agua
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 140
+  element_set:
+  - 4
+  hit: 100
+  animation2_id: 36
+  description: Causa daño elemental de agua a un enemigo
+  str_f: 0
+  id: 16
+  sp_cost: 75
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Agua +
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 4
+  power: 180
+  animation2_id: 37
+  hit: 100
+  id: 17
+  str_f: 0
+  description: Causa daño elemental de agua a un enemigo
+  variance: 15
+  sp_cost: 150
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Agua ++
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set:
+  - 4
+  power: 180
+  animation2_id: 38
+  hit: 100
+  id: 18
+  str_f: 0
+  description: Causa daño elemental de agua a todos los enemigos
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Tierra
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 140
+  element_set:
+  - 5
+  hit: 100
+  animation2_id: 39
+  description: Causa daño elemental de tierra a un enemigo
+  str_f: 0
+  id: 19
+  sp_cost: 75
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Tierra +
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 5
+  power: 180
+  animation2_id: 40
+  hit: 100
+  id: 20
+  str_f: 0
+  description: Causa daño elemental de tierra a un enemigo
+  variance: 15
+  sp_cost: 150
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Tierra ++
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set:
+  - 5
+  power: 180
+  animation2_id: 41
+  hit: 100
+  id: 21
+  str_f: 0
+  description: Causa daño elemental de tierra a todos los enemigos
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Viento
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 140
+  element_set:
+  - 6
+  hit: 100
+  animation2_id: 42
+  description: Daña a un enemigo con el poder del viento
+  str_f: 0
+  id: 22
+  sp_cost: 75
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Viento +
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 6
+  power: 180
+  animation2_id: 43
+  hit: 100
+  id: 23
+  str_f: 0
+  description: Daña a un enemigo con el poder del viento
+  variance: 15
+  sp_cost: 150
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Viento ++
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set:
+  - 6
+  power: 180
+  animation2_id: 44
+  hit: 100
+  id: 24
+  str_f: 0
+  description: Daña a todos los enemigos con el poder del viento
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Sagrado
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 7
+  power: 160
+  animation2_id: 45
+  hit: 100
+  id: 25
+  str_f: 0
+  description: Provoca daños en un enemigo mediante el poder de la luz
+  variance: 15
+  sp_cost: 80
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Sagrado +
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 200
+  element_set:
+  - 7
+  hit: 100
+  animation2_id: 46
+  description: Provoca daños en un enemigo mediante el poder de la luz
+  str_f: 0
+  id: 26
+  sp_cost: 160
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Sagrado ++
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 2
+  dex_f: 0
+  power: 200
+  element_set:
+  - 7
+  hit: 100
+  animation2_id: 47
+  description: Provoca daños en todos los enemigos mediante el poder de la luz
+  str_f: 0
+  id: 27
+  sp_cost: 320
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  icon_name: 044-Skill01
+  eva_f: 0
+  minus_state_set: []
+  name: Oscuridad
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 160
+  element_set:
+  - 8
+  hit: 100
+  animation2_id: 48
+  description: Causa daño elemento oscuro a un enemigo
+  str_f: 0
+  id: 28
+  sp_cost: 80
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Oscuridad +
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 8
+  power: 200
+  animation2_id: 49
+  hit: 100
+  id: 29
+  str_f: 0
+  description: Daño de oscuridad a un enemigo.
+  variance: 15
+  sp_cost: 160
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Oscuridad ++
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set:
+  - 8
+  power: 200
+  animation2_id: 50
+  hit: 100
+  id: 30
+  str_f: 0
+  description: Causa daño elemento oscuro a todos los enemigos
+  variance: 15
+  sp_cost: 320
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  name: Fulgor
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 0
+  plus_state_set: []
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 180
+  animation2_id: 51
+  hit: 100
+  id: 31
+  str_f: 0
+  description: Causa daño no elemental al enemigo
+  variance: 15
+  sp_cost: 200
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 044-Skill01
+  name: Última
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set: []
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set: []
+  power: 220
+  hit: 100
+  animation2_id: 52
+  str_f: 0
+  description: Daño no elemental a todo el grupo enemigo
+  id: 32
+  variance: 15
+  sp_cost: 400
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Veneno
+  icon_name: 046-Skill03
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 3
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 53
+  hit: 100
+  id: 33
+  description: Envenena a un enemigo
+  str_f: 0
+  sp_cost: 30
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 046-Skill03
+  name: Veneno ++
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 3
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 53
+  str_f: 0
+  description: Envenena a todo el grupo enemigo
+  id: 34
+  variance: 15
+  sp_cost: 60
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 046-Skill03
+  name: Ceguera
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 4
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 54
+  str_f: 0
+  description: Provoca el estado de ceguera a un enemigo
+  id: 35
+  variance: 15
+  sp_cost: 35
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Ceguera ++
+  icon_name: 046-Skill03
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 4
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 2
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 54
+  hit: 100
+  id: 36
+  description: Provoca el estado de ceguera a todos los enemigos
+  str_f: 0
+  sp_cost: 70
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Silencio
+  icon_name: 046-Skill03
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 5
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 54
+  hit: 100
+  id: 37
+  description: Silencia a un enemigo
+  str_f: 0
+  sp_cost: 40
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 046-Skill03
+  name: Silencio ++
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 5
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 54
+  str_f: 0
+  description: Silencia a todos los enemigos
+  id: 38
+  variance: 15
+  sp_cost: 80
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 046-Skill03
+  name: Confusión
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 6
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 56
+  str_f: 0
+  description: Provoca el estado de confusión en un enemigo
+  id: 39
+  variance: 15
+  sp_cost: 45
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Confusión ++
+  icon_name: 046-Skill03
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 6
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 2
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 56
+  hit: 100
+  id: 40
+  description: Provoca el estado de confusión en todos los enemigos
+  str_f: 0
+  sp_cost: 90
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Morfeo
+  icon_name: 046-Skill03
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 7
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 57
+  hit: 100
+  id: 41
+  description: Provoca que un enemigo se duerma
+  str_f: 0
+  sp_cost: 50
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 046-Skill03
+  name: Morfeo ++
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 7
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 57
+  str_f: 0
+  description: Hace que se duerma el grupo enemigo
+  id: 42
+  variance: 15
+  sp_cost: 100
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Paralizar
+  icon_name: 046-Skill03
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 8
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 58
+  hit: 100
+  id: 43
+  description: Provoca parálisis en un enemigo
+  str_f: 0
+  sp_cost: 55
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 046-Skill03
+  name: Paralizar ++
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 8
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 58
+  str_f: 0
+  description: Provoca parálisis en todo los enemigos
+  id: 44
+  variance: 15
+  sp_cost: 110
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 047-Skill04
+  name: Debilidad
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 9
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 59
+  str_f: 0
+  description: La fuerza física de un oponente se reduce
+  id: 45
+  variance: 15
+  sp_cost: 30
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Debilidad ++
+  icon_name: 047-Skill04
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 9
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 2
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 59
+  hit: 100
+  id: 46
+  description: Disminuye la fuerza física de todos los oponentes
+  str_f: 0
+  sp_cost: 65
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Maldición
+  icon_name: 047-Skill04
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 10
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 60
+  hit: 100
+  id: 47
+  description: Disminuye la destreza de un enemigo
+  str_f: 0
+  sp_cost: 30
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 047-Skill04
+  name: Maldición ++
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 10
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 60
+  str_f: 0
+  description: Disminuye la destreza del grupo enemigo
+  id: 48
+  variance: 15
+  sp_cost: 65
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Freno
+  icon_name: 047-Skill04
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 11
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 61
+  hit: 100
+  id: 49
+  description: La velocidad de un enemigo disminuye
+  str_f: 0
+  sp_cost: 30
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 047-Skill04
+  name: Freno ++
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 11
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 61
+  str_f: 0
+  description: Disminuye lavelocidad de todos los enemigos
+  id: 50
+  variance: 15
+  sp_cost: 65
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Reducción
+  icon_name: 047-Skill04
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 12
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 1
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 62
+  hit: 100
+  id: 51
+  description: Disminuye el poder mágico de un enemigo
+  str_f: 0
+  sp_cost: 30
+  variance: 15
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: 047-Skill04
+  name: Reducción ++
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 12
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 2
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 62
+  str_f: 0
+  description: Disminuye el poder mágico de todos los enemigos
+  id: 52
+  variance: 15
+  sp_cost: 65
+- __class: RPG::Skill
+  int_f: 100
+  animation1_id: 2
+  minus_state_set: []
+  eva_f: 0
+  icon_name: '048-Skill05'
+  name: Furia
+  mdef_f: 100
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  plus_state_set:
+  - 13
+  atk_f: 0
+  pdef_f: 0
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 3
+  element_set: []
+  power: 0
+  hit: 100
+  animation2_id: 63
+  str_f: 0
+  description: Aumenta la fuerza de un aliado
+  id: 53
+  variance: 15
+  sp_cost: 180
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Barrera
+  icon_name: '048-Skill05'
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 14
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 3
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 64
+  hit: 100
+  id: 54
+  description: Aumenta la defensa física de un aliado
+  str_f: 0
+  sp_cost: 170
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Escudo
+  icon_name: '048-Skill05'
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 15
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 3
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 65
+  hit: 100
+  id: 55
+  description: Aumenta la defensa mágica de un aliado
+  str_f: 0
+  sp_cost: 160
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 2
+  int_f: 100
+  name: Blink
+  icon_name: '048-Skill05'
+  eva_f: 0
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 100
+  occasion: 1
+  agi_f: 0
+  atk_f: 0
+  plus_state_set:
+  - 16
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 0
+  scope: 3
+  dex_f: 0
+  power: 0
+  element_set: []
+  animation2_id: 66
+  hit: 100
+  id: 56
+  description: Aumenta la evasión de un aliado
+  str_f: 0
+  sp_cost: 150
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 1
+  int_f: 0
+  name: Poder de Jesucristo
+  icon_name: 050-Skill07
+  eva_f: 100
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 0
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 100
+  scope: 1
+  dex_f: 0
+  power: 20
+  element_set:
+  - 9
+  hit: 100
+  animation2_id: 67
+  id: 57
+  description: " Ataque más efectivo en los No Creyentes"
+  str_f: 100
+  sp_cost: 100
+  variance: 15
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Patada en el culo
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set:
+  - 2
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 40
+  animation2_id: 68
+  hit: 100
+  str_f: 100
+  description: Provoca el estado de Aturdimiento
+  id: 58
+  variance: 15
+  sp_cost: 150
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Golpe Cipote
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 6
+  power: 60
+  animation2_id: 69
+  hit: 100
+  str_f: 100
+  description: Causa daño de elemento Viento
+  id: 59
+  variance: 15
+  sp_cost: 200
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Ataque Espiral
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 120
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 80
+  animation2_id: 70
+  hit: 100
+  str_f: 100
+  description: Inflinge una gran cantidad de daño
+  id: 60
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Barrido Regu
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set:
+  - 2
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 20
+  animation2_id: 71
+  hit: 100
+  str_f: 100
+  description: Provoca estado de aturdimiento en el enemigo
+  id: 61
+  variance: 15
+  sp_cost: 100
+- __class: RPG::Skill
+  animation1_id: 1
+  int_f: 0
+  name: Manta de ostias
+  icon_name: 050-Skill07
+  eva_f: 100
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 0
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 100
+  scope: 1
+  dex_f: 0
+  power: 40
+  element_set:
+  - 12
+  hit: 100
+  animation2_id: 72
+  id: 62
+  description: Ataque más efectivo contra los monstruos de tipo Bestia
+  str_f: 100
+  sp_cost: 150
+  variance: 15
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Pendiente Sanda
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 3
+  power: 60
+  animation2_id: 73
+  hit: 100
+  str_f: 100
+  description: Golpe con el poder del trueno
+  id: 63
+  variance: 15
+  sp_cost: 200
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Empujón Espiral
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 120
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 80
+  animation2_id: 74
+  hit: 100
+  str_f: 100
+  description: Inflinge gran cantidad de daño
+  id: 64
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  animation1_id: 1
+  int_f: 0
+  name: Rompe Brazo
+  icon_name: 050-Skill07
+  eva_f: 100
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 0
+  occasion: 1
+  agi_f: 0
+  plus_state_set:
+  - 9
+  atk_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 100
+  scope: 1
+  dex_f: 0
+  power: 20
+  element_set: []
+  hit: 100
+  animation2_id: 75
+  id: 65
+  description: Disminuye la fuerza física de aquel que recibe el golpe
+  str_f: 100
+  sp_cost: 100
+  variance: 15
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Rompe Mentes
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set:
+  - 12
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 40
+  animation2_id: 76
+  hit: 100
+  str_f: 100
+  description: Disminuye el poder mágico
+  id: 66
+  variance: 15
+  sp_cost: 150
+- __class: RPG::Skill
+  animation1_id: 1
+  int_f: 0
+  name: Puño Baboso
+  icon_name: 050-Skill07
+  eva_f: 100
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 0
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 100
+  scope: 1
+  dex_f: 0
+  power: 60
+  element_set:
+  - 11
+  hit: 100
+  animation2_id: 77
+  id: 67
+  description: Causa mayor daño a Monstruos de tipo máquina
+  str_f: 100
+  sp_cost: 200
+  variance: 15
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Akusu Rodante
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 120
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 80
+  animation2_id: 78
+  hit: 100
+  str_f: 100
+  description: Causa una gran cantidad de daño
+  id: 68
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Moco Rebenido
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set:
+  - 3
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 20
+  animation2_id: 79
+  hit: 100
+  str_f: 100
+  description: Provoca daños con efecto Veneno
+  id: 69
+  variance: 15
+  sp_cost: 100
+- __class: RPG::Skill
+  animation1_id: 1
+  int_f: 0
+  name: Cangrejo Ruso
+  icon_name: 050-Skill07
+  eva_f: 100
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 0
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 100
+  scope: 1
+  dex_f: 0
+  power: 40
+  element_set:
+  - 10
+  hit: 100
+  animation2_id: 80
+  id: 70
+  description: Inflinge mayor cantidad de daño a los reptiles
+  str_f: 100
+  sp_cost: 150
+  variance: 15
+- __class: RPG::Skill
+  animation1_id: 1
+  int_f: 0
+  name: Ilusión
+  icon_name: 050-Skill07
+  eva_f: 100
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 0
+  occasion: 1
+  agi_f: 0
+  plus_state_set:
+  - 4
+  atk_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 100
+  scope: 1
+  dex_f: 0
+  power: 60
+  element_set: []
+  hit: 100
+  animation2_id: 81
+  id: 71
+  description: Deslumbra al oponente
+  str_f: 100
+  sp_cost: 200
+  variance: 15
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Baile del Dedillo
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 120
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 80
+  animation2_id: 82
+  hit: 100
+  str_f: 100
+  description: Provoca una gran cantidad de daño
+  id: 72
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  animation1_id: 1
+  int_f: 0
+  name: Asesino Aves
+  icon_name: 050-Skill07
+  eva_f: 100
+  minus_state_set: []
+  common_event_id: 0
+  mdef_f: 0
+  occasion: 1
+  agi_f: 0
+  plus_state_set: []
+  atk_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  pdef_f: 100
+  scope: 1
+  dex_f: 0
+  power: 20
+  element_set:
+  - 14
+  hit: 100
+  animation2_id: 83
+  id: 73
+  description: Causa mayor daño a los monstruos voladores
+  str_f: 100
+  sp_cost: 100
+  variance: 15
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Flecha Myuto
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set:
+  - 5
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 40
+  animation2_id: 83
+  hit: 100
+  str_f: 100
+  description: Provoca daños con efecto Silencio
+  id: 74
+  variance: 15
+  sp_cost: 150
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Flecha Paralizadora
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set:
+  - 8
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 60
+  animation2_id: 83
+  hit: 100
+  str_f: 100
+  description: Provoca daños con efecto Parálisis
+  id: 75
+  variance: 15
+  sp_cost: 200
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Sidewinder
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 120
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 80
+  animation2_id: 86
+  hit: 100
+  str_f: 100
+  description: Inflinge una gran cantidad de daño
+  id: 76
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Oro del moro
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 13
+  power: 20
+  animation2_id: 87
+  hit: 100
+  str_f: 100
+  description: Causa mayor daño a los monstruos de tipo demonio
+  id: 77
+  variance: 15
+  sp_cost: 100
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Disparo Ningu
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 1
+  power: 40
+  animation2_id: 88
+  hit: 100
+  str_f: 100
+  description: Provoca daño de elemento fuego
+  id: 78
+  variance: 15
+  sp_cost: 150
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Tiro Esperma
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 100
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set:
+  - 2
+  power: 60
+  animation2_id: 89
+  hit: 100
+  str_f: 100
+  description: Provoca daño de elemento hielo
+  id: 79
+  variance: 15
+  sp_cost: 200
+- __class: RPG::Skill
+  int_f: 0
+  animation1_id: 1
+  minus_state_set: []
+  eva_f: 100
+  icon_name: 050-Skill07
+  name: Fuerza Kuresento
+  mdef_f: 0
+  common_event_id: 0
+  agi_f: 0
+  occasion: 1
+  atk_f: 120
+  plus_state_set: []
+  pdef_f: 100
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 80
+    name: ''
+    pitch: 100
+  dex_f: 0
+  scope: 1
+  element_set: []
+  power: 80
+  animation2_id: 90
+  hit: 100
+  str_f: 100
+  description: Inflinge una gran cantidad de daño
+  id: 80
+  variance: 15
+  sp_cost: 300
+- __class: RPG::Skill
+  animation1_id: 52
+  int_f: 100
+  name: Apocalipsis
+  icon_name: 050-Skill07
+  eva_f: 100
+  minus_state_set: []
+  common_event_id: 1
+  mdef_f: 100
+  occasion: 0
+  agi_f: 100
+  atk_f: 200
+  plus_state_set: []
+  menu_se:
+    __class: RPG::AudioFile
+    volume: 100
+    name: 125-Thunder03
+    pitch: 80
+  pdef_f: 100
+  scope: 0
+  dex_f: 100
+  power: 9999
+  element_set: []
+  animation2_id: 51
+  hit: 100
+  id: 81
+  description: Destruye el mundo y todo lo que esto supone.
+  str_f: 100
+  sp_cost: 0
+  variance: 100

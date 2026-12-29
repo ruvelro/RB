@@ -1,0 +1,275 @@
+---
+__class: RPG::System
+variables:
+-
+- Alberca
+- Bichas
+- Interruptor bicha fuego
+- Bichas especiales
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+cancel_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 003-System03
+  pitch: 100
+magic_number: 72393690
+escape_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 010-System10
+  pitch: 100
+battle_end_me:
+  __class: RPG::AudioFile
+  volume: 100
+  name: FF III - Victory
+  pitch: 100
+_: 7829367
+start_map_id: 1
+shop_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 006-System06
+  pitch: 100
+gameover_name: Game over
+words:
+  __class: RPG::System::Words
+  str: Fuerza
+  armor3: Cuerpo
+  mdef: Def. Mágica
+  gold: Ansia
+  sp: PM
+  skill: Habilidad
+  int: Magia
+  armor2: Cabeza
+  equip: Equipo
+  hp: PV
+  pdef: 'Def. Física  '
+  attack: Ataque
+  agi: Agilidad
+  armor1: Escudo
+  atk: Ataque
+  item: Objeto
+  dex: Destreza
+  armor4: Accesorio
+  weapon: Armas
+  guard: Defensa
+switches:
+-
+- Barril 0
+- En Marcha
+- Gilipollez
+- Barril 1
+- Barril 2
+- Barril 3
+- Barril 4
+- Barril 5
+- Empezar
+- Viaje
+- Cofre 01
+- Cofre 02
+- Cofre 03
+- Cofre 04
+- Cofre 05
+- Cofre 06
+- Cofre 07
+- Cofre 08
+- Cofre 09
+- Cofre 10
+- Decision fin del mundo
+- Decisión salvar el mundo
+- Rescate
+- Fin bicha
+- Se une un@
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- Correr
+decision_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 002-System02
+  pitch: 100
+edit_map_id: 38
+battle_start_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: '009-System09'
+  pitch: 100
+battle_bgm:
+  __class: RPG::AudioFile
+  volume: 100
+  name: Battle
+  pitch: 100
+test_troop_id: 37
+equip_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 005-System05
+  pitch: 100
+title_name: Principal
+enemy_collapse_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 012-System12
+  pitch: 100
+cursor_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 001-System01
+  pitch: 100
+elements:
+- ''
+- Fuego
+- Hielo
+- Trueno
+- Agua
+- Tierra
+- Viento
+- Sagrado
+- Oscuridad
+- No Muerto
+- Reptil
+- Máquina
+- Bestia
+- Demonio
+- Volador
+- 'Espíritu Maligno   '
+- Ángel
+start_y: 13
+battler_hue: 0
+load_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: '008-System08'
+  pitch: 100
+title_bgm:
+  __class: RPG::AudioFile
+  volume: 100
+  name: menu
+  pitch: 100
+buzzer_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 004-System04
+  pitch: 100
+windowskin_name: windowskin verde 1
+test_battlers:
+- __class: RPG::System::TestBattler
+  armor4_id: 25
+  actor_id: 1
+  weapon_id: 1
+  level: 13
+  armor3_id: 13
+  armor2_id: 5
+  armor1_id: 1
+- __class: RPG::System::TestBattler
+  armor4_id: 0
+  actor_id: 2
+  weapon_id: 5
+  level: 13
+  armor3_id: 13
+  armor2_id: 5
+  armor1_id: 1
+- __class: RPG::System::TestBattler
+  armor4_id: 0
+  actor_id: 7
+  weapon_id: 25
+  level: 13
+  armor3_id: 21
+  armor2_id: 9
+  armor1_id: 0
+- __class: RPG::System::TestBattler
+  armor4_id: 0
+  actor_id: 8
+  weapon_id: 29
+  level: 13
+  armor3_id: 21
+  armor2_id: 9
+  armor1_id: 0
+battleback_name: 012-PortTown02
+party_members:
+- 1
+actor_collapse_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 011-System11
+  pitch: 100
+gameover_me:
+  __class: RPG::AudioFile
+  volume: 100
+  name: 005-Defeat01
+  pitch: 100
+battler_name: 001-Fighter01
+save_se:
+  __class: RPG::AudioFile
+  volume: 80
+  name: 007-System07
+  pitch: 100
+battle_transition: 012-Random04
+start_x: 11

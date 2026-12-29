@@ -1,0 +1,601 @@
+---
+-
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Escudo bronce
+  mdef: 47
+  icon_name: '009-Shield01'
+  agi_plus: 0
+  price: 390
+  auto_state_id: 0
+  pdef: 53
+  guard_state_set: []
+  dex_plus: 0
+  kind: 0
+  guard_element_set: []
+  id: 1
+  str_plus: 0
+  description: Da Speed
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: '009-Shield01'
+  mdef: 25
+  name: Escudo Hierro
+  auto_state_id: 0
+  price: 970
+  agi_plus: 0
+  pdef: 27
+  guard_state_set: []
+  kind: 0
+  dex_plus: 0
+  guard_element_set: []
+  description: Escudo fabricado con hierro
+  str_plus: 0
+  id: 2
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: '009-Shield01'
+  mdef: 31
+  name: Escudo Acero
+  auto_state_id: 0
+  price: 2400
+  agi_plus: 0
+  pdef: 34
+  guard_state_set: []
+  kind: 0
+  dex_plus: 0
+  guard_element_set: []
+  description: Escudo fabricado con el mejor acero
+  str_plus: 0
+  id: 3
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: '009-Shield01'
+  mdef: 39
+  name: Escud Caos
+  auto_state_id: 0
+  price: 6000
+  agi_plus: 0
+  pdef: 42
+  guard_state_set: []
+  kind: 0
+  dex_plus: 0
+  guard_element_set: []
+  description: El mejor escudo de su clase
+  str_plus: 0
+  id: 4
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 010-Head01
+  mdef: 47
+  name: Yelmo Bronce
+  auto_state_id: 0
+  price: 320
+  agi_plus: 0
+  pdef: 53
+  guard_state_set: []
+  kind: 1
+  dex_plus: 0
+  guard_element_set: []
+  description: Un yelmo de bronce
+  str_plus: 0
+  id: 5
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Yelmo Hierro
+  mdef: 58
+  icon_name: 010-Head01
+  agi_plus: 0
+  price: 800
+  auto_state_id: 0
+  pdef: 66
+  guard_state_set: []
+  dex_plus: 0
+  kind: 1
+  guard_element_set: []
+  id: 6
+  str_plus: 0
+  description: Un yelmo fabricado en hierro
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Yelmo Acero
+  mdef: 73
+  icon_name: 010-Head01
+  agi_plus: 0
+  price: 2000
+  auto_state_id: 0
+  pdef: 82
+  guard_state_set: []
+  dex_plus: 0
+  kind: 1
+  guard_element_set: []
+  id: 7
+  str_plus: 0
+  description: Yelmo fabricado con el mejor acero
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Yelmo Caos
+  mdef: 91
+  icon_name: 010-Head01
+  agi_plus: 0
+  price: 5000
+  auto_state_id: 0
+  pdef: 103
+  guard_state_set: []
+  dex_plus: 0
+  kind: 1
+  guard_element_set: []
+  id: 8
+  str_plus: 0
+  description: Yelmo con un gran poder defensivo
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Sombrero Algodón
+  mdef: 50
+  icon_name: 011-Head02
+  agi_plus: 0
+  price: 250
+  auto_state_id: 0
+  pdef: 46
+  guard_state_set: []
+  dex_plus: 0
+  kind: 1
+  guard_element_set: []
+  id: 9
+  str_plus: 0
+  description: Sombrero de algodón, no protege demasiado...
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 011-Head02
+  mdef: 62
+  name: Sombrero Tela
+  auto_state_id: 0
+  price: 620
+  agi_plus: 0
+  pdef: 57
+  guard_state_set: []
+  kind: 1
+  dex_plus: 0
+  guard_element_set: []
+  description: Fuerte sombrero que ofrece protección media
+  str_plus: 0
+  id: 10
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 011-Head02
+  mdef: 78
+  name: Sombrero Mago
+  auto_state_id: 0
+  price: 1500
+  agi_plus: 0
+  pdef: 71
+  guard_state_set: []
+  kind: 1
+  dex_plus: 0
+  guard_element_set: []
+  description: El sombrero de un mago, ofrece gran protección contra hechizos
+  str_plus: 0
+  id: 11
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 011-Head02
+  mdef: 97
+  name: Sombrero Seinto
+  auto_state_id: 0
+  price: 3900
+  agi_plus: 0
+  pdef: 89
+  guard_state_set: []
+  kind: 1
+  dex_plus: 0
+  guard_element_set: []
+  description: Fabricado por un gran artesano.
+  str_plus: 0
+  id: 12
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Armadura Bronce
+  mdef: 71
+  icon_name: 013-Body01
+  agi_plus: 0
+  price: 550
+  auto_state_id: 0
+  pdef: 78
+  guard_state_set: []
+  dex_plus: 0
+  kind: 2
+  guard_element_set: []
+  id: 13
+  str_plus: 0
+  description: Una armadura de bronce
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 013-Body01
+  mdef: 88
+  name: Armadura Hierro
+  auto_state_id: 0
+  price: 1300
+  agi_plus: 0
+  pdef: 97
+  guard_state_set: []
+  kind: 2
+  dex_plus: 0
+  guard_element_set: []
+  description: Armadura fabricada en hierro
+  str_plus: 0
+  id: 14
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 013-Body01
+  mdef: 110
+  name: Armadura Acero
+  auto_state_id: 0
+  price: 3400
+  agi_plus: 0
+  pdef: 121
+  guard_state_set: []
+  kind: 2
+  dex_plus: 0
+  guard_element_set: []
+  description: Armadurada fabricada con el mejor acero
+  str_plus: 0
+  id: 15
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 013-Body01
+  mdef: 138
+  name: Armadura Caos
+  auto_state_id: 0
+  price: 8500
+  agi_plus: 0
+  pdef: 152
+  guard_state_set: []
+  kind: 2
+  dex_plus: 0
+  guard_element_set: []
+  description: Tiene un intenso poder defensivo
+  str_plus: 0
+  id: 16
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 014-Body02
+  mdef: 69
+  name: Peto Bronce
+  auto_state_id: 0
+  price: 470
+  agi_plus: 0
+  pdef: 74
+  guard_state_set: []
+  kind: 2
+  dex_plus: 0
+  guard_element_set: []
+  description: Fuerte peto fabricado en bronce
+  str_plus: 0
+  id: 17
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Peto Hierro
+  mdef: 86
+  icon_name: 014-Body02
+  agi_plus: 0
+  price: 1100
+  auto_state_id: 0
+  pdef: 92
+  guard_state_set: []
+  dex_plus: 0
+  kind: 2
+  guard_element_set: []
+  id: 18
+  str_plus: 0
+  description: Un peto hecho con hierro
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Peto Acero
+  mdef: 107
+  icon_name: 014-Body02
+  agi_plus: 0
+  price: 2900
+  auto_state_id: 0
+  pdef: 115
+  guard_state_set: []
+  dex_plus: 0
+  kind: 2
+  guard_element_set: []
+  id: 19
+  str_plus: 0
+  description: Peto fabricado con el mejor acero
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Peto Caos
+  mdef: 134
+  icon_name: 014-Body02
+  agi_plus: 0
+  price: 7300
+  auto_state_id: 0
+  pdef: 144
+  guard_state_set: []
+  dex_plus: 0
+  kind: 2
+  guard_element_set: []
+  id: 20
+  str_plus: 0
+  description: Peto con un intenso poder defensivo
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Túnica Algodón
+  mdef: 74
+  icon_name: 015-Body03
+  agi_plus: 0
+  price: 440
+  auto_state_id: 0
+  pdef: 70
+  guard_state_set: []
+  dex_plus: 0
+  kind: 2
+  guard_element_set: []
+  id: 21
+  str_plus: 0
+  description: Una túnica de algodón
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 015-Body03
+  mdef: 92
+  name: Túnica Tela
+  auto_state_id: 0
+  price: 1100
+  agi_plus: 0
+  pdef: 87
+  guard_state_set: []
+  kind: 2
+  dex_plus: 0
+  guard_element_set: []
+  description: 'Ofrece buena protección contra los golpes '
+  str_plus: 0
+  id: 22
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 015-Body03
+  mdef: 115
+  name: Túnica Mago
+  auto_state_id: 0
+  price: 2700
+  agi_plus: 0
+  pdef: 109
+  guard_state_set: []
+  kind: 2
+  dex_plus: 0
+  guard_element_set: []
+  description: Anteriormente perteneció a un poderoso mago
+  str_plus: 0
+  id: 23
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 015-Body03
+  mdef: 144
+  name: Túnica Seinto
+  auto_state_id: 0
+  price: 6800
+  agi_plus: 0
+  pdef: 136
+  guard_state_set: []
+  kind: 2
+  dex_plus: 0
+  guard_element_set: []
+  description: Túnica que ofrece un gran poder defensivo
+  str_plus: 0
+  id: 24
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Anillo Poder
+  mdef: 0
+  icon_name: 016-Accessory01
+  agi_plus: 0
+  price: 2000
+  auto_state_id: 0
+  pdef: 0
+  guard_state_set: []
+  dex_plus: 0
+  kind: 3
+  guard_element_set: []
+  id: 25
+  str_plus: 15
+  description: Aumenta la fuerza física
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 016-Accessory01
+  mdef: 0
+  name: Anillo Destreza
+  auto_state_id: 0
+  price: 2000
+  agi_plus: 0
+  pdef: 0
+  guard_state_set: []
+  kind: 3
+  dex_plus: 15
+  guard_element_set: []
+  description: Aumenta considerablemente la destreza
+  str_plus: 0
+  id: 26
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 016-Accessory01
+  mdef: 0
+  name: Anillo Agilidad
+  auto_state_id: 0
+  price: 2000
+  agi_plus: 15
+  pdef: 0
+  guard_state_set: []
+  kind: 3
+  dex_plus: 0
+  guard_element_set: []
+  description: Aumenta en gran modo la agilidad
+  str_plus: 0
+  id: 27
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 15
+  icon_name: 016-Accessory01
+  mdef: 0
+  name: Anillo Mágico
+  auto_state_id: 0
+  price: 2000
+  agi_plus: 0
+  pdef: 0
+  guard_state_set: []
+  kind: 3
+  dex_plus: 0
+  guard_element_set: []
+  description: Aumenta el poder mágico
+  str_plus: 0
+  id: 28
+- __class: RPG::Armor
+  int_plus: 0
+  eva: 0
+  name: Anillo Fuego
+  mdef: 0
+  icon_name: 016-Accessory01
+  agi_plus: 0
+  price: 3000
+  auto_state_id: 0
+  pdef: 0
+  guard_state_set: []
+  dex_plus: 0
+  kind: 3
+  guard_element_set:
+  - 1
+  id: 29
+  str_plus: 0
+  description: Este anillo protege el cuerpo de los ataques de las llamas
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 016-Accessory01
+  mdef: 0
+  name: Anillo Hielo
+  auto_state_id: 0
+  price: 3000
+  agi_plus: 0
+  pdef: 0
+  guard_state_set: []
+  kind: 3
+  dex_plus: 0
+  guard_element_set:
+  - 2
+  description: Protege el cuerpo contra el frío
+  str_plus: 0
+  id: 30
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 016-Accessory01
+  mdef: 0
+  name: Anillo Electro
+  auto_state_id: 0
+  price: 3000
+  agi_plus: 0
+  pdef: 0
+  guard_state_set: []
+  kind: 3
+  dex_plus: 0
+  guard_element_set:
+  - 3
+  description: Protege el cuerpo contra la electricidad
+  str_plus: 0
+  id: 31
+- __class: RPG::Armor
+  eva: 0
+  int_plus: 0
+  icon_name: 016-Accessory01
+  mdef: 0
+  name: Anillo Agua
+  auto_state_id: 0
+  price: 3000
+  agi_plus: 0
+  pdef: 0
+  guard_state_set: []
+  kind: 3
+  dex_plus: 0
+  guard_element_set:
+  - 4
+  description: Protege el cuerpo contra la humedad
+  str_plus: 0
+  id: 32
+- __class: RPG::Armor
+  eva: 100
+  int_plus: 999
+  icon_name: '009-Shield01'
+  mdef: 999
+  name: Speed
+  auto_state_id: 0
+  price: 390
+  agi_plus: 999
+  pdef: 999
+  guard_state_set: []
+  kind: 2
+  dex_plus: 999
+  guard_element_set: []
+  description: Da Speed
+  str_plus: 999
+  id: 33
+- __class: RPG::Armor
+  int_plus: 999
+  eva: 100
+  name: Speed
+  mdef: 999
+  icon_name: '009-Shield01'
+  agi_plus: 999
+  price: 390
+  auto_state_id: 0
+  pdef: 999
+  guard_state_set: []
+  dex_plus: 999
+  kind: 1
+  guard_element_set: []
+  id: 34
+  str_plus: 999
+  description: Da Speed
+- __class: RPG::Armor
+  int_plus: 999
+  eva: 100
+  name: Speed
+  mdef: 999
+  icon_name: '009-Shield01'
+  agi_plus: 999
+  price: 390
+  auto_state_id: 0
+  pdef: 999
+  guard_state_set: []
+  dex_plus: 999
+  kind: 3
+  guard_element_set: []
+  id: 35
+  str_plus: 999
+  description: Da Speed

@@ -1,0 +1,497 @@
+---
+60:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: Casa Dios
+  expanded: false
+  order: 62
+  scroll_y: 320
+  parent_id: 38
+49:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P9
+  expanded: false
+  order: 51
+  scroll_y: 272
+  parent_id: 38
+38:
+  __class: RPG::MapInfo
+  scroll_x: 630
+  name: 'Torre de speed '
+  expanded: false
+  order: 41
+  scroll_y: 924
+  parent_id: 0
+5:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: 'Ciudad '
+  expanded: false
+  order: 5
+  scroll_y: 604
+  parent_id: 0
+16:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: 'Fuerte exterior '
+  expanded: false
+  order: 10
+  scroll_y: 240
+  parent_id: 14
+27:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: " Cueva bicha fuego final"
+  expanded: false
+  order: 38
+  scroll_y: 240
+  parent_id: 19
+55:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P15
+  expanded: false
+  order: 57
+  scroll_y: 272
+  parent_id: 38
+44:
+  __class: RPG::MapInfo
+  scroll_x: 462
+  name: P4
+  expanded: false
+  order: 46
+  scroll_y: 272
+  parent_id: 38
+22:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: Cueva bicha agua B1
+  expanded: true
+  order: 15
+  scroll_y: 444
+  parent_id: 21
+33:
+  __class: RPG::MapInfo
+  scroll_x: 854
+  name: Cueva bicha tierra B2
+  expanded: true
+  order: 24
+  scroll_y: 356
+  parent_id: 32
+11:
+  __class: RPG::MapInfo
+  scroll_x: 534
+  name: Cueva bicha fuego
+  expanded: true
+  order: 34
+  scroll_y: 604
+  parent_id: 10
+61:
+  __class: RPG::MapInfo
+  scroll_x: 400
+  name: Casino
+  expanded: false
+  order: 32
+  scroll_y: 320
+  parent_id: 3
+50:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P10
+  expanded: false
+  order: 52
+  scroll_y: 272
+  parent_id: 38
+28:
+  __class: RPG::MapInfo
+  scroll_x: 526
+  name: Bichas especiales
+  expanded: false
+  order: 39
+  scroll_y: 320
+  parent_id: 10
+39:
+  __class: RPG::MapInfo
+  scroll_x: 416
+  name: Casa playera
+  expanded: false
+  order: 28
+  scroll_y: 352
+  parent_id: 37
+6:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: Tienda
+  expanded: false
+  order: 6
+  scroll_y: 240
+  parent_id: 5
+17:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: Fuerte interior
+  expanded: true
+  order: 11
+  scroll_y: 240
+  parent_id: 14
+56:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P16
+  expanded: false
+  order: 58
+  scroll_y: 272
+  parent_id: 38
+45:
+  __class: RPG::MapInfo
+  scroll_x: 448
+  name: P5
+  expanded: false
+  order: 47
+  scroll_y: 272
+  parent_id: 38
+1:
+  __class: RPG::MapInfo
+  scroll_x: 400
+  name: 'Rio '
+  expanded: false
+  order: 1
+  scroll_y: 320
+  parent_id: 0
+23:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: Cueva bicha agua B2
+  expanded: true
+  order: 16
+  scroll_y: 444
+  parent_id: 22
+34:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: Cueva bicha tierra B3
+  expanded: true
+  order: 25
+  scroll_y: 1235
+  parent_id: 33
+12:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: Cueva bicha fuego P2
+  expanded: true
+  order: 35
+  scroll_y: 356
+  parent_id: 11
+62:
+  __class: RPG::MapInfo
+  scroll_x: 400
+  name: 'Rio '
+  expanded: false
+  order: 4
+  scroll_y: 320
+  parent_id: 4
+51:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P11
+  expanded: false
+  order: 53
+  scroll_y: 272
+  parent_id: 38
+40:
+  __class: RPG::MapInfo
+  scroll_x: 462
+  name: PB
+  expanded: false
+  order: 42
+  scroll_y: 272
+  parent_id: 38
+7:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: Reunion
+  expanded: false
+  order: 7
+  scroll_y: 240
+  parent_id: 5
+18:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: Habitación
+  expanded: false
+  order: 12
+  scroll_y: 240
+  parent_id: 17
+29:
+  __class: RPG::MapInfo
+  scroll_x: 526
+  name: 'Entrada Bicha tierra '
+  expanded: false
+  order: 20
+  scroll_y: 320
+  parent_id: 0
+57:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P17
+  expanded: false
+  order: 59
+  scroll_y: 272
+  parent_id: 38
+46:
+  __class: RPG::MapInfo
+  scroll_x: 462
+  name: P6
+  expanded: false
+  order: 48
+  scroll_y: 272
+  parent_id: 38
+2:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: Choza
+  expanded: false
+  order: 2
+  scroll_y: 240
+  parent_id: 1
+24:
+  __class: RPG::MapInfo
+  scroll_x: 534
+  name: Cueva bicha agua B3
+  expanded: true
+  order: 17
+  scroll_y: 444
+  parent_id: 23
+35:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: " Cueva bicha agua final"
+  expanded: false
+  order: 26
+  scroll_y: 240
+  parent_id: 34
+13:
+  __class: RPG::MapInfo
+  scroll_x: 432
+  name: Cueva bicha fuego P3
+  expanded: true
+  order: 36
+  scroll_y: 352
+  parent_id: 12
+52:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P12
+  expanded: false
+  order: 54
+  scroll_y: 272
+  parent_id: 38
+41:
+  __class: RPG::MapInfo
+  scroll_x: 462
+  name: P1
+  expanded: false
+  order: 43
+  scroll_y: 272
+  parent_id: 38
+30:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: Cueva bicha tierra Pb
+  expanded: true
+  order: 21
+  scroll_y: 356
+  parent_id: 29
+8:
+  __class: RPG::MapInfo
+  scroll_x: 758
+  name: '"Benito Camela" '
+  expanded: false
+  order: 30
+  scroll_y: 357
+  parent_id: 3
+19:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: Cueva bicha fuego P3
+  expanded: true
+  order: 37
+  scroll_y: 240
+  parent_id: 13
+58:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P FINAL
+  expanded: false
+  order: 60
+  scroll_y: 272
+  parent_id: 38
+47:
+  __class: RPG::MapInfo
+  scroll_x: 448
+  name: P7
+  expanded: false
+  order: 49
+  scroll_y: 272
+  parent_id: 38
+36:
+  __class: RPG::MapInfo
+  scroll_x: 686
+  name: Bichas especiales final
+  expanded: false
+  order: 40
+  scroll_y: 240
+  parent_id: 28
+14:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: " viaje a XON "
+  expanded: false
+  order: 8
+  scroll_y: 356
+  parent_id: 0
+25:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: Cueva bicha agua B4
+  expanded: true
+  order: 18
+  scroll_y: 764
+  parent_id: 24
+3:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: 'Pueblo Cobos '
+  expanded: false
+  order: 29
+  scroll_y: 764
+  parent_id: 37
+53:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P13
+  expanded: false
+  order: 55
+  scroll_y: 272
+  parent_id: 38
+42:
+  __class: RPG::MapInfo
+  scroll_x: 462
+  name: P2
+  expanded: false
+  order: 44
+  scroll_y: 272
+  parent_id: 38
+9:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: 'Alberca '
+  expanded: false
+  order: 31
+  scroll_y: 240
+  parent_id: 3
+20:
+  __class: RPG::MapInfo
+  scroll_x: 480
+  name: 'A por la bicha '
+  expanded: false
+  order: 13
+  scroll_y: 320
+  parent_id: 0
+31:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: Cueva bicha tierra B1
+  expanded: true
+  order: 22
+  scroll_y: 356
+  parent_id: 30
+59:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: 'Torre de speed '
+  expanded: false
+  order: 61
+  scroll_y: 1020
+  parent_id: 38
+48:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P8
+  expanded: false
+  order: 50
+  scroll_y: 272
+  parent_id: 38
+37:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: 'Hacia la playa '
+  expanded: false
+  order: 27
+  scroll_y: 1114
+  parent_id: 0
+4:
+  __class: RPG::MapInfo
+  scroll_x: 400
+  name: 'Rio '
+  expanded: true
+  order: 3
+  scroll_y: 320
+  parent_id: 1
+15:
+  __class: RPG::MapInfo
+  scroll_x: 1174
+  name: 'Cienaga '
+  expanded: false
+  order: 9
+  scroll_y: 924
+  parent_id: 14
+26:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: " Cueva bicha agua final"
+  expanded: false
+  order: 19
+  scroll_y: 240
+  parent_id: 25
+54:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: P14
+  expanded: false
+  order: 56
+  scroll_y: 272
+  parent_id: 38
+43:
+  __class: RPG::MapInfo
+  scroll_x: 462
+  name: P3
+  expanded: false
+  order: 45
+  scroll_y: 272
+  parent_id: 38
+21:
+  __class: RPG::MapInfo
+  scroll_x: 425
+  name: Cueva bicha agua Pb
+  expanded: true
+  order: 14
+  scroll_y: 356
+  parent_id: 20
+32:
+  __class: RPG::MapInfo
+  scroll_x: 320
+  name: Tienda
+  expanded: true
+  order: 23
+  scroll_y: 240
+  parent_id: 31
+10:
+  __class: RPG::MapInfo
+  scroll_x: 854
+  name: Zona Misteriosa
+  expanded: false
+  order: 33
+  scroll_y: 579
+  parent_id: 37

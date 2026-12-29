@@ -10,3 +10,26 @@ Enter the world of Xon under the identity of Isaac and test your warrior and lan
 The game dates from 2006-2007 and it is probably the first project carried out by RW Labs. After 8 years on the net, we will finally publish all the game source code to run in Game Maker XP.
 
 Main Page: http://rvdeveloper.com/ - http://www.lunaticgeek.com
+
+## Desarrollo (rama `remaster`)
+
+El juego original de 2007 está congelado en la etiqueta `v1.0-2007`.
+
+En esta rama los datos del juego se versionan como texto:
+
+- `src/data/*.yaml`: mapas, eventos y base de datos.
+- `src/scripts/*.rb`: los scripts, uno por fichero, en el orden de `_scripts.yaml`.
+
+Los `Data/*.rxdata` que lee el motor se generan y no están en el repositorio. Hace falta Ruby 3 o posterior.
+
+```bash
+tools/pack
+```
+
+Si se edita el proyecto con el editor de RPG Maker XP, hay que volcar los cambios a `src/` antes de hacer commit:
+
+```bash
+tools/unpack
+```
+
+La auditoría del proyecto y el plan de trabajo están en `docs/`.

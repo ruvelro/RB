@@ -1,0 +1,1393 @@
+---
+-
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Rio marmitaco
+  id: 1
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 20
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Ciudad1
+  id: 2
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 15
+    x: 127
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 16
+    x: 230
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 17
+    x: 355
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 18
+    x: 494
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Ciudad2
+  id: 3
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 19
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Cofres nv. 1
+  id: 4
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 33
+    x: 249
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 1
+    x: 336
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: agua1
+  id: 5
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 2
+    x: 105
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 3
+    x: 242
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 3
+    x: 398
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 2
+    x: 535
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: agua2
+  id: 6
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 3
+    x: 183
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 3
+    x: 339
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 4
+    x: 476
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: agua3
+  id: 7
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 4
+    x: 124
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 3
+    x: 261
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 2
+    x: 398
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 4
+    x: 516
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: agua4
+  id: 8
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 5
+    x: 219
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 5
+    x: 421
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: bicha agua
+  id: 9
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 6
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Cofres nv.2
+  id: 10
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 7
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Zingo*2
+  id: 11
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 8
+    x: 246
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 8
+    x: 394
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Zingo*4
+  id: 12
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 8
+    x: 98
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 8
+    x: 246
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 8
+    x: 394
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 8
+    x: 542
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: tierra1
+  id: 13
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 9
+    x: 161
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 9
+    x: 267
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 9
+    x: 373
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 9
+    x: 479
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: tierra2
+  id: 14
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 9
+    x: 73
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 10
+    x: 223
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 10
+    x: 417
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 9
+    x: 567
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: tierra3
+  id: 15
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 11
+    x: 120
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 10
+    x: 320
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 11
+    x: 520
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: tierra4
+  id: 16
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 320
+    enemy_id: 12
+    x: 440
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 312
+    enemy_id: 11
+    x: 136
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: bicha tierra
+  id: 17
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 13
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: cofres nv.3
+  id: 18
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 14
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: aletorio 1
+  id: 19
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 22
+    x: 268
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 23
+    x: 388
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: aleatorio 1-2
+  id: 20
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 23
+    x: 273
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 24
+    x: 372
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: aleatorio 1-3
+  id: 21
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 24
+    x: 200
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 23
+    x: 299
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 22
+    x: 419
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Ghas
+  id: 22
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 320
+    enemy_id: 25
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Bicha de fuego
+  id: 23
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 216
+    enemy_id: 26
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Bicha oscura
+  id: 24
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 168
+    enemy_id: 27
+    x: 264
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Bicha de Burns
+  id: 25
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 320
+    enemy_id: 28
+    x: 312
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters:
+      - KE PASA NEEEEEEEEENG
+      indent: 0
+      code: 101
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: true
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Bicha de Neng
+  id: 26
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 29
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Bicha del speed
+  id: 27
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 30
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: cura
+  id: 28
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 32
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: monja
+  id: 29
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 31
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Gargola
+  id: 30
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 33
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: zombie
+  id: 31
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 34
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters:
+      - "¡TALANTE!"
+      indent: 0
+      code: 101
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 1
+      turn_valid: true
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 2
+      enemy_valid: false
+    span: 0
+  name: Super ZP
+  id: 32
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 306
+    enemy_id: 35
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: true
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 2
+  name: Cura raro
+  id: 33
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 31
+    x: 320
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: armagedon
+  id: 34
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 33
+    x: 77
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 32
+    x: 186
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 31
+    x: 278
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 32
+    x: 370
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 31
+    x: 462
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 33
+    x: 563
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Fuego1
+  id: 35
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 36
+    x: 248
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 37
+    x: 412
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Fuego2
+  id: 36
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 36
+    x: 92
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 37
+    x: 251
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 36
+    x: 410
+    immortal: false
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 304
+    enemy_id: 37
+    x: 569
+    immortal: false
+- __class: RPG::Troop
+  pages:
+  - __class: RPG::Troop::Page
+    list:
+    - __class: RPG::EventCommand
+      parameters: []
+      indent: 0
+      code: 0
+    condition:
+      __class: RPG::Troop::Page::Condition
+      actor_id: 1
+      turn_a: 0
+      turn_valid: false
+      enemy_hp: 50
+      switch_valid: false
+      switch_id: 1
+      enemy_index: 0
+      actor_valid: false
+      actor_hp: 50
+      turn_b: 0
+      enemy_valid: false
+    span: 0
+  name: Fuego3
+  id: 37
+  members:
+  - __class: RPG::Troop::Member
+    hidden: false
+    "y": 320
+    enemy_id: 38
+    x: 320
+    immortal: false

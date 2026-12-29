@@ -1,17 +1,14 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Nada se normaliza: los scripts de RGSS llevan CRLF y deben conservarse byte a byte.
+* -text
 
-# Custom for Visual Studio
-*.cs     diff=csharp
+*.yaml  diff
+*.rb    diff=ruby
+*.md    diff=markdown
 
-# Standard to msysgit
-*.doc	 diff=astextplain
-*.DOC	 diff=astextplain
-*.docx diff=astextplain
-*.DOCX diff=astextplain
-*.dot  diff=astextplain
-*.DOT  diff=astextplain
-*.pdf  diff=astextplain
-*.PDF	 diff=astextplain
-*.rtf	 diff=astextplain
-*.RTF	 diff=astextplain
+*.rxdata binary
+*.png binary
+*.jpg binary
+*.bmp binary
+*.ogg binary
+*.mid binary
+*.mp3 binary

@@ -1,0 +1,22 @@
+#!/usr/bin/env ruby
+# Data/*.rxdata  ->  src/data/*.yaml  y  src/scripts/*.rb
+# Uso: tools/unpack [carpeta_Data] [carpeta_src]
+require 'fileutils'
+require_relative 'rxdata'
+root = File.expand_path('..', __dir__)
+data = ARGV[0] || File.join(root, 'Data')
+src  = ARGV[1] || File.join(root, 'src')
+FileUtils.mkdir_p(File.join(src, 'data'))
+files = Dir[File.join(data, '*.rxdata')].sort
+abort "No hay .rxdata en #{data}" if files.empty?
+files.each do |f|
+  name = File.basename(f, '.rxdata')
+  if name == 'Scripts'
+    FileUtils.rm_f(Dir[File.join(src, 'scripts', '*.rb')])
+    n = RXData.unpack_scripts(f, File.join(src, 'scripts'))
+    puts "Scripts: #{n} scripts"
+  else
+    File.write(File.join(src, 'data', "#{name}.yaml"), RXData.to_yaml(RXData.load_file(f)))
+  end
+end
+puts "#{files.size} ficheros -> #{src}"

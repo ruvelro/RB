@@ -1,0 +1,22 @@
+---
+-
+- __class: RPG::CommonEvent
+  name: Apocalipsis
+  list:
+  - __class: RPG::EventCommand
+    parameters:
+    - -1
+    - 52
+    indent: 0
+    code: 207
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 353
+  - __class: RPG::EventCommand
+    parameters: []
+    indent: 0
+    code: 0
+  trigger: 0
+  switch_id: 1
+  id: 1

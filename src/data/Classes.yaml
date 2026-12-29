@@ -1,0 +1,591 @@
+---
+-
+- __class: RPG::Class
+  name: Luchador
+  armor_set:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  - 34
+  - 35
+  learnings:
+  - __class: RPG::Class::Learning
+    level: 15
+    skill_id: 6
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 57
+  - __class: RPG::Class::Learning
+    level: 9
+    skill_id: 58
+  - __class: RPG::Class::Learning
+    level: 3
+    skill_id: 59
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 67
+  - __class: RPG::Class::Learning
+    level: 5
+    skill_id: 69
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 79
+  weapon_set:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 33
+  - 34
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  position: 0
+  id: 1
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+- __class: RPG::Class
+  name: Lancero
+  armor_set:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  - 34
+  - 35
+  learnings:
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 1
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 2
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 3
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 25
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 26
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 27
+  weapon_set:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 33
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  position: 0
+  id: 2
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+- __class: RPG::Class
+  name: Mercenario
+  armor_set:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  - 34
+  - 35
+  learnings:
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 7
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 8
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 9
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 10
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 11
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 12
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 13
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 14
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 15
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 16
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 17
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 18
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 19
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 20
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 21
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 22
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 23
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 24
+  weapon_set:
+  - 9
+  - 10
+  - 11
+  - 12
+  - 33
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  position: 0
+  id: 3
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+- __class: RPG::Class
+  name: Ladrón
+  armor_set:
+  - 1
+  - 5
+  - 6
+  - 7
+  - 8
+  - 17
+  - 18
+  - 19
+  - 20
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  - 34
+  - 35
+  learnings:
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 69
+  - __class: RPG::Class::Learning
+    level: 9
+    skill_id: 70
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 71
+  - __class: RPG::Class::Learning
+    level: 5
+    skill_id: 72
+  weapon_set:
+  - 13
+  - 14
+  - 15
+  - 16
+  - 33
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  position: 1
+  id: 4
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+- __class: RPG::Class
+  name: Arquero
+  armor_set:
+  - 1
+  - 5
+  - 6
+  - 7
+  - 8
+  - 17
+  - 18
+  - 19
+  - 20
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  - 34
+  - 35
+  learnings:
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 5
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 28
+  - __class: RPG::Class::Learning
+    level: 10
+    skill_id: 29
+  - __class: RPG::Class::Learning
+    level: 20
+    skill_id: 30
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 70
+  - __class: RPG::Class::Learning
+    level: 15
+    skill_id: 77
+  weapon_set:
+  - 17
+  - 18
+  - 19
+  - 20
+  - 33
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  position: 1
+  id: 5
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+- __class: RPG::Class
+  name: Pistolero
+  armor_set:
+  - 1
+  - 5
+  - 6
+  - 7
+  - 8
+  - 17
+  - 18
+  - 19
+  - 20
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  - 34
+  - 35
+  learnings:
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 77
+  - __class: RPG::Class::Learning
+    level: 9
+    skill_id: 78
+  - __class: RPG::Class::Learning
+    level: 17
+    skill_id: 79
+  - __class: RPG::Class::Learning
+    level: 25
+    skill_id: 80
+  weapon_set:
+  - 21
+  - 22
+  - 23
+  - 24
+  - 33
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  position: 1
+  id: 6
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+- __class: RPG::Class
+  name: Acólito
+  armor_set:
+  - 1
+  - 9
+  - 10
+  - 11
+  - 12
+  - 21
+  - 22
+  - 23
+  - 24
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  - 34
+  - 35
+  learnings:
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 1
+  - __class: RPG::Class::Learning
+    level: 13
+    skill_id: 2
+  - __class: RPG::Class::Learning
+    level: 29
+    skill_id: 3
+  - __class: RPG::Class::Learning
+    level: 5
+    skill_id: 4
+  - __class: RPG::Class::Learning
+    level: 21
+    skill_id: 5
+  - __class: RPG::Class::Learning
+    level: 25
+    skill_id: 6
+  - __class: RPG::Class::Learning
+    level: 17
+    skill_id: 53
+  - __class: RPG::Class::Learning
+    level: 9
+    skill_id: 54
+  weapon_set:
+  - 25
+  - 26
+  - 27
+  - 28
+  - 33
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  position: 2
+  id: 7
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+- __class: RPG::Class
+  name: Mago
+  armor_set:
+  - 1
+  - 9
+  - 10
+  - 11
+  - 12
+  - 21
+  - 22
+  - 23
+  - 24
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  - 34
+  - 35
+  learnings:
+  - __class: RPG::Class::Learning
+    level: 1
+    skill_id: 7
+  - __class: RPG::Class::Learning
+    level: 13
+    skill_id: 11
+  - __class: RPG::Class::Learning
+    level: 29
+    skill_id: 15
+  - __class: RPG::Class::Learning
+    level: 5
+    skill_id: 36
+  - __class: RPG::Class::Learning
+    level: 21
+    skill_id: 38
+  - __class: RPG::Class::Learning
+    level: 25
+    skill_id: 42
+  - __class: RPG::Class::Learning
+    level: 9
+    skill_id: 46
+  - __class: RPG::Class::Learning
+    level: 17
+    skill_id: 52
+  weapon_set:
+  - 29
+  - 30
+  - 31
+  - 32
+  - 33
+  state_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  position: 2
+  id: 8
+  element_ranks:
+    __table:
+    - 1
+    - 17
+    - 1
+    - 1
+    data:
+    - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3

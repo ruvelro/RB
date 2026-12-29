@@ -1,0 +1,2183 @@
+---
+__class: RPG::Map
+bgm:
+  __class: RPG::AudioFile
+  volume: 100
+  name: DR_GS2_TropicalParadise
+  pitch: 100
+tileset_id: 5
+events:
+  5:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Quieres montar un trío? "
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 0
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - Ostis qué feo eres. Mejor no.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - Vaisos de ¡AHHHH SI! de aquí.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: true
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 192-Down04
+        pattern: 0
+        tile_id: 0
+        direction: 6
+        blend_type: 0
+        character_hue: 330
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV005
+    "y": 32
+    x: 36
+    id: 5
+  11:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'En esta playa hay algo raro '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - que no se qué es...
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 119-Civilian19
+        pattern: 0
+        tile_id: 0
+        direction: 8
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV011
+    "y": 28
+    x: 19
+    id: 11
+  6:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Quieres pasar un buen rato a"
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - cambio de 500 gil?
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 0
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 9
+        - 5
+        - 10
+        indent: 1
+        code: 225
+      - __class: RPG::EventCommand
+        parameters:
+        - __color:
+          - 0
+          - 0
+          - 0
+          - 255
+        - 20
+        indent: 1
+        code: 224
+      - __class: RPG::EventCommand
+        parameters:
+        - OHHHHH sí. Qué bien. Espero
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - verte pronto.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        indent: 1
+        code: 314
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 0
+        - 500
+        indent: 1
+        code: 125
+      - __class: RPG::EventCommand
+        parameters:
+        - Recuperaste toda la vida.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Marcha de aquí o llamo al '
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - chulo.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 140-Dancer01
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV006
+    "y": 33
+    x: 5
+    id: 6
+  1:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Me estoy poniendo rojo? "
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 0
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - Por no levantarme...
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - Espero que sea verdad.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: true
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 192-Down04
+        pattern: 2
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 330
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV001
+    "y": 27
+    x: 6
+    id: 1
+  12:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 1
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 3
+      step_anime: false
+      move_frequency: 6
+      always_on_top: true
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 165-Small07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV012
+    "y": 12
+    x: 12
+    id: 12
+  7:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Quieres pasar un buen rato a"
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - cambio de 500 gil?
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 0
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 9
+        - 5
+        - 10
+        indent: 1
+        code: 225
+      - __class: RPG::EventCommand
+        parameters:
+        - __color:
+          - 0
+          - 0
+          - 0
+          - 255
+        - 20
+        indent: 1
+        code: 224
+      - __class: RPG::EventCommand
+        parameters:
+        - OHHHHH sí. Qué bien. Espero
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - verte pronto.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        indent: 1
+        code: 314
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 0
+        - 500
+        indent: 1
+        code: 125
+      - __class: RPG::EventCommand
+        parameters:
+        - Recuperaste toda la vida.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Marcha de aquí o llamo al '
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - chulo.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 140-Dancer01
+        pattern: 3
+        tile_id: 0
+        direction: 6
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV007
+    "y": 27
+    x: 5
+    id: 7
+  2:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Aquí se esta muy bien. tengo '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - el agua por los co...
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - "¡AHHHHHHHHH! ¿QUÉ ES ESO?"
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - MAMÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁAÁÁÁÁ
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - __class: RPG::MoveRoute
+          list:
+          - &1
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 1
+          - &2
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 1
+          - &3
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 1
+          - &4
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 1
+          - &5
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 1
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: true
+          repeat: false
+        indent: 0
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *1
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *2
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *3
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *4
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *5
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - -1
+        - __class: RPG::MoveRoute
+          list:
+          - &6
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 19
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: false
+        indent: 0
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *6
+        indent: 0
+        code: 509
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 210
+      - __class: RPG::EventCommand
+        parameters:
+        - 22
+        - false
+        - true
+        indent: 0
+        code: 301
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 601
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Isaac: Mmm. Qué estatua mas '
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - rara.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - -1
+        - __class: RPG::MoveRoute
+          list:
+          - &7
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 16
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: false
+        indent: 1
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *7
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - 11
+        - __class: RPG::MoveRoute
+          list:
+          - &8
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &9
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &10
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &11
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &12
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &13
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &14
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &15
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &16
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &17
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &18
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: true
+          repeat: false
+        indent: 1
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *8
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *9
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *10
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *11
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *12
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *13
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *14
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *15
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *16
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *17
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *18
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - 10
+        - __class: RPG::MoveRoute
+          list:
+          - &19
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &20
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &21
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &22
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &23
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &24
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &25
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &26
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &27
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &28
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &29
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: true
+          repeat: false
+        indent: 1
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *19
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *20
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *21
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *22
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *23
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *24
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *25
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *26
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *27
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *28
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *29
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 210
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Padre: ¡¡HIJO!! ¿Estás bien?'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Gracias Isaac, por favor, '
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - acompañanos a nuestra casa.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 39
+        - 12
+        - 10
+        - 0
+        - 0
+        indent: 1
+        code: 201
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 603
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Isaac: Mmm. Qué estatua mas '
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - rara.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - -1
+        - __class: RPG::MoveRoute
+          list:
+          - &30
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 16
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: false
+        indent: 1
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *30
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - 11
+        - __class: RPG::MoveRoute
+          list:
+          - &31
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &32
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &33
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &34
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &35
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &36
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &37
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &38
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &39
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &40
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &41
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: true
+          repeat: false
+        indent: 1
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *31
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *32
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *33
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *34
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *35
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *36
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *37
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *38
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *39
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *40
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *41
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - 10
+        - __class: RPG::MoveRoute
+          list:
+          - &42
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &43
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &44
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &45
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &46
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &47
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &48
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &49
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &50
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &51
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - &52
+            __class: RPG::MoveCommand
+            parameters: []
+            code: 4
+          - __class: RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: true
+          repeat: false
+        indent: 1
+        code: 209
+      - __class: RPG::EventCommand
+        parameters:
+        - *42
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *43
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *44
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *45
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *46
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *47
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *48
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *49
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *50
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *51
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters:
+        - *52
+        indent: 1
+        code: 509
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 210
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Padre: ¡¡HIJO!! ¿Estás bien?'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Eres una puta mierda de '
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'soldado. Puedes venir a '
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - nuestra a recuperarten
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 39
+        - 12
+        - 10
+        - 0
+        - 0
+        indent: 1
+        code: 201
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 604
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 126-Noble01
+        pattern: 0
+        tile_id: 0
+        direction: 8
+        blend_type: 0
+        character_hue: 340
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV002
+    "y": 16
+    x: 18
+    id: 2
+  13:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 1
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 3
+      step_anime: false
+      move_frequency: 6
+      always_on_top: true
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 165-Small07
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV013
+    "y": 11
+    x: 29
+    id: 13
+  8:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Quieres pasar un buen rato a"
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - cambio de 500 gil?
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 0
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 9
+        - 5
+        - 10
+        indent: 1
+        code: 225
+      - __class: RPG::EventCommand
+        parameters:
+        - __color:
+          - 0
+          - 0
+          - 0
+          - 255
+        - 20
+        indent: 1
+        code: 224
+      - __class: RPG::EventCommand
+        parameters:
+        - OHHHHH sí. Qué bien. Espero
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - verte pronto.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        indent: 1
+        code: 314
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 0
+        - 500
+        indent: 1
+        code: 125
+      - __class: RPG::EventCommand
+        parameters:
+        - Recuperaste toda la vida.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Marcha de aquí o llamo al '
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - chulo.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 140-Dancer01
+        pattern: 3
+        tile_id: 0
+        direction: 6
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV008
+    "y": 34
+    x: 16
+    id: 8
+  3:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Qué cojones hace aquí una '
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - estatua, encima fea.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: true
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 062-Aquatic04
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV003
+    "y": 10
+    x: 18
+    id: 3
+  14:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 1
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 3
+      step_anime: false
+      move_frequency: 6
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 168-Small10
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV014
+    "y": 46
+    x: 22
+    id: 14
+  9:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Quieres pasar un buen rato a"
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - cambio de 500 gil?
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 0
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 9
+        - 5
+        - 10
+        indent: 1
+        code: 225
+      - __class: RPG::EventCommand
+        parameters:
+        - __color:
+          - 0
+          - 0
+          - 0
+          - 255
+        - 20
+        indent: 1
+        code: 224
+      - __class: RPG::EventCommand
+        parameters:
+        - OHHHHH si. Que bien. Espero
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - verte pronto
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        indent: 1
+        code: 314
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 0
+        - 500
+        indent: 1
+        code: 125
+      - __class: RPG::EventCommand
+        parameters:
+        - Recuperaste toda la vida
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Marcha de aqui o llamo al '
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - chulo
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 140-Dancer01
+        pattern: 0
+        tile_id: 0
+        direction: 8
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV009
+    "y": 33
+    x: 36
+    id: 9
+  4:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - AHHHHHH SI AHHHHHH AHHHHHHH
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Oye tu, ¿te quieres juntar?
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 0
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Jo, si eres un tío. '
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Mariconadas las justas.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 0
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - Tú te lo pierdes.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: true
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 192-Down04
+        pattern: 1
+        tile_id: 0
+        direction: 4
+        blend_type: 0
+        character_hue: 330
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV004
+    "y": 34
+    x: 17
+    id: 4
+  15:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      move_type: 1
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 3
+      step_anime: false
+      move_frequency: 6
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 168-Small10
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV015
+    "y": 43
+    x: 11
+    id: 15
+  10:
+    __class: RPG::Event
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Puedes controlar a nuestro "
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - hijo?
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 127-Noble02
+        pattern: 0
+        tile_id: 0
+        direction: 8
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    name: EV010
+    "y": 28
+    x: 17
+    id: 10
+bgs:
+  __class: RPG::AudioFile
+  volume: 80
+  name: ''
+  pitch: 100
+autoplay_bgm: true
+data:
+  __table:
+  - 3
+  - 40
+  - 50
+  - 3
+  data:
+  - - 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192
+    - 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192
+    - 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192
+    - 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192
+    - 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192 192
+    - 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220 220
+    - 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144
+    - 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144
+    - 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144
+    - 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96
+    - 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124 124
+    - 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48
+    - 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48
+    - 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48 48
+    - 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76 76
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385 385
+    - 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308 308
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+    - 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288 288
+  - - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  - - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 484 485 486 487 0 0 0 484 485 486 487 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 492 493 494 495 0 0 0 492 493 494 495 0 484 485 486 487 0 0 0 484 485 486 487 0 0 0 0 0 0 0 0 0 484 485 486 487 0 0 0
+    - 0 500 501 502 503 0 0 0 500 501 502 503 0 492 493 494 495 0 0 0 492 493 494 495 0 0 0 0 0 0 0 0 0 492 493 494 495 0 0 0
+    - 0 508 509 510 511 0 0 0 508 509 510 511 0 500 501 502 503 0 0 0 500 501 502 503 0 0 0 0 0 0 0 0 0 500 501 502 503 0 0 0
+    - 0 516 517 518 519 0 0 0 516 517 518 519 0 508 509 510 511 0 0 0 508 509 510 511 0 0 0 0 0 0 0 0 0 508 509 510 511 0 0 0
+    - 0 0 0 0 484 485 486 487 0 0 0 0 0 516 517 518 519 0 0 0 516 517 518 519 0 0 0 0 0 0 0 0 0 516 517 518 519 0 0 0
+    - 0 0 0 0 492 493 494 495 0 0 0 0 0 0 0 0 0 484 485 486 487 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 500 501 502 503 0 0 0 0 0 0 0 0 0 492 493 494 495 0 0 0 0 0 484 485 486 487 0 0 0 0 0 0 0 0 0 0
+    - 0 0 0 0 508 509 510 511 0 0 0 0 0 0 0 0 0 500 501 502 503 0 0 0 0 0 492 493 494 495 0 0 0 0 0 0 484 485 486 487
+    - 0 0 0 0 516 517 518 519 0 0 0 0 484 485 486 487 0 508 509 510 511 0 0 0 0 0 500 501 502 503 0 0 0 0 0 0 492 493 494 495
+    - 0 484 485 486 487 0 0 0 0 0 0 0 492 493 494 495 0 516 517 518 519 0 0 0 0 0 508 509 510 511 0 0 0 0 0 0 500 501 502 503
+    - 0 492 493 494 495 0 0 0 0 0 0 0 500 501 502 503 0 0 0 0 0 0 0 0 0 0 516 517 518 519 0 0 0 0 0 0 508 509 510 511
+    - 0 500 501 502 503 0 0 0 0 0 0 0 508 509 510 511 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 516 517 518 519
+autoplay_bgs: false
+height: 50
+encounter_step: 30
+width: 40
+encounter_list: []
