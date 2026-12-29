@@ -1631,6 +1631,26 @@
     condition_turn_a: 0
     condition_level: 1
     skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 4
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 29
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 3
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 30
+    condition_level: 1
   element_ranks:
     __table:
     - 1
@@ -1681,6 +1701,26 @@
     condition_turn_a: 0
     condition_level: 1
     skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 4
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 46
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 3
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 48
+    condition_level: 1
   element_ranks:
     __table:
     - 1
@@ -1731,6 +1771,26 @@
     condition_turn_a: 0
     condition_level: 1
     skill_id: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 3
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 39
+    condition_level: 1
+  - __class: RPG::Enemy::Action
+    basic: 0
+    condition_hp: 100
+    rating: 4
+    condition_turn_b: 1
+    kind: 1
+    condition_switch_id: 0
+    condition_turn_a: 0
+    skill_id: 58
+    condition_level: 1
   element_ranks:
     __table:
     - 1
@@ -2096,13 +2156,13 @@
   animation1_id: 0
   name: Goblin
   mdef: 120
-  gold: 2000
+  gold: 350
   weapon_id: 0
   int: 120
   maxsp: 500
   treasure_prob: 100
   pdef: 120
-  exp: 1000
+  exp: 250
   agi: 120
   maxhp: 2000
   armor_id: 0
@@ -2146,13 +2206,13 @@
   animation1_id: 0
   name: Perro Tricabazo
   mdef: 120
-  gold: 2000
+  gold: 350
   weapon_id: 0
   int: 120
   maxsp: 500
   treasure_prob: 100
   pdef: 120
-  exp: 1000
+  exp: 250
   agi: 120
   maxhp: 2000
   armor_id: 0
@@ -2196,13 +2256,13 @@
   animation1_id: 0
   name: Dragón
   mdef: 130
-  gold: 2000
+  gold: 700
   weapon_id: 0
   int: 130
   maxsp: 500
   treasure_prob: 100
   pdef: 130
-  exp: 1000
+  exp: 500
   agi: 130
   maxhp: 4000
   armor_id: 0

@@ -85,7 +85,7 @@
   element_set: []
   hit: 100
   animation2_id: 17
-  description: Recupera una gran cantidad de PV a todo el grupo
+  description: Recupera PV a todo el grupo
   str_f: 0
   id: 3
   sp_cost: 320

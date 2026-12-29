@@ -206,7 +206,7 @@
   hit: 100
   animation2_id: 21
   parameter_type: 0
-  description: Cura una pequeña cantidad de PV/PM
+  description: Recupera 1000 PV y 1000 PM
   id: 7
   variance: 0
   recover_hp: 1000
@@ -267,7 +267,7 @@
   hit: 100
   animation2_id: 25
   parameter_type: 0
-  description: Revive a un aliado caído
+  description: Revive a un aliado caído con 200 PV
   id: 9
   variance: 0
   recover_hp: 200
@@ -298,7 +298,7 @@
   hit: 100
   animation2_id: 26
   parameter_type: 0
-  description: Revive a un aliado caído con el 100% de su vida
+  description: Revive a un aliado caído con 500 PV
   id: 10
   variance: 0
   recover_hp: 500

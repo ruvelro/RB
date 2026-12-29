@@ -76,3 +76,22 @@ Las filas marcadas con ❓ en `CORRECCIONES_TEXTOS.md` no se han tocado:
 - **Variables reutilizadas:** la torre sigue usando las variables 2 y 4 para otra cosa y se ponen a cero al entrar (`Map010/EV007`).
 - **Los 207 fuegos, las 56 antorchas y los eventos del final:** son gráficos que aparecen con un interruptor; en RPG Maker XP eso solo se puede hacer con un evento por casilla. Se quedan.
 - **Tiendas duplicadas y cristales con texto distinto:** siguen siendo eventos separados.
+
+## Fase 6 — Base de datos
+
+### Hecho (`tools/migrations/fase6_base_de_datos.rb`)
+- **Equipo de depuración:** vaciadas las armaduras 33–35 «Speed» (999 en todo) y quitadas de las clases. No se podían conseguir.
+- **Espada Speed:** se conserva, porque el cofre de la torre que la da avisa de lo que es. Cambia la descripción «Espada para probar el juego».
+- **Descripciones:** Poción Regenerativa, Ala y Cola de Fénix y Cura ++ dicen lo que hacen.
+- **Escudos:** el de bronce (53/47) era mejor que el Caos (42/39), así que comprar uno superior bajaba la defensa. Hierro, Acero y Caos siguen ahora la misma escala que los yelmos (66/58, 82/73, 103/91). El de bronce no cambia: es el que llevan puesto al empezar.
+- **Cueva de Fuego:** Goblin y Perro Tricabazo dan 250 de experiencia y 350 de oro; el Dragón, 500 y 700. Antes daban 1000 y 2000 cada uno, como un jefe.
+- **Bichas especiales:** Sombra usa Oscuridad + y ++; Burns, Debilidad ++ y Maldición ++; Neng, Confusión y Patada en el culo. Antes solo atacaban.
+
+### Sin probar en partida
+Los tres últimos puntos cambian la dificultad. Están razonados sobre los números, no jugados: si la Bicha de Fuego o las especiales se hacen cuesta arriba, son lo primero que hay que revisar.
+
+### No hecho (decisión tuya)
+- **Felix, Gema y Aeris:** siguen en la base de datos sin unirse nunca.
+- **27 objetos sin forma de conseguirse:** 11 objetos (Mega Éter y diez «objetos de evento»), 9 armas (todas las Caos y la Escopeta) y 7 armaduras. Ni se borran ni se colocan.
+- **Enemigos de la torre:** monjas, curas, gárgolas, zombis y Súper ZP siguen sabiendo solo atacar, y dan 1000 / 2000 cada uno.
+- **Precios y costes:** «Cura» a 80 PM, Poción Regenerativa a 300.

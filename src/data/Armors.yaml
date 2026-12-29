@@ -21,12 +21,12 @@
   eva: 0
   int_plus: 0
   icon_name: '009-Shield01'
-  mdef: 25
+  mdef: 58
   name: Escudo Hierro
   auto_state_id: 0
   price: 970
   agi_plus: 0
-  pdef: 27
+  pdef: 66
   guard_state_set: []
   kind: 0
   dex_plus: 0
@@ -38,12 +38,12 @@
   eva: 0
   int_plus: 0
   icon_name: '009-Shield01'
-  mdef: 31
+  mdef: 73
   name: Escudo Acero
   auto_state_id: 0
   price: 2400
   agi_plus: 0
-  pdef: 34
+  pdef: 82
   guard_state_set: []
   kind: 0
   dex_plus: 0
@@ -55,12 +55,12 @@
   eva: 0
   int_plus: 0
   icon_name: '009-Shield01'
-  mdef: 39
+  mdef: 91
   name: Escudo Caos
   auto_state_id: 0
   price: 6000
   agi_plus: 0
-  pdef: 42
+  pdef: 103
   guard_state_set: []
   kind: 0
   dex_plus: 0
@@ -549,53 +549,53 @@
   str_plus: 0
   id: 32
 - __class: RPG::Armor
-  eva: 100
-  int_plus: 999
-  icon_name: '009-Shield01'
-  mdef: 999
-  name: Speed
+  eva: 0
+  int_plus: 0
+  icon_name: ''
+  mdef: 0
+  name: ''
   auto_state_id: 0
-  price: 390
-  agi_plus: 999
-  pdef: 999
+  price: 0
+  agi_plus: 0
+  pdef: 0
   guard_state_set: []
   kind: 2
-  dex_plus: 999
+  dex_plus: 0
   guard_element_set: []
-  description: Da Speed
-  str_plus: 999
+  description: ''
+  str_plus: 0
   id: 33
 - __class: RPG::Armor
-  int_plus: 999
-  eva: 100
-  name: Speed
-  mdef: 999
-  icon_name: '009-Shield01'
-  agi_plus: 999
-  price: 390
+  int_plus: 0
+  eva: 0
+  name: ''
+  mdef: 0
+  icon_name: ''
+  agi_plus: 0
+  price: 0
   auto_state_id: 0
-  pdef: 999
+  pdef: 0
   guard_state_set: []
-  dex_plus: 999
+  dex_plus: 0
   kind: 1
   guard_element_set: []
   id: 34
-  str_plus: 999
-  description: Da Speed
+  str_plus: 0
+  description: ''
 - __class: RPG::Armor
-  int_plus: 999
-  eva: 100
-  name: Speed
-  mdef: 999
-  icon_name: '009-Shield01'
-  agi_plus: 999
-  price: 390
+  int_plus: 0
+  eva: 0
+  name: ''
+  mdef: 0
+  icon_name: ''
+  agi_plus: 0
+  price: 0
   auto_state_id: 0
-  pdef: 999
+  pdef: 0
   guard_state_set: []
-  dex_plus: 999
+  dex_plus: 0
   kind: 3
   guard_element_set: []
   id: 35
-  str_plus: 999
-  description: Da Speed
+  str_plus: 0
+  description: ''

@@ -579,7 +579,7 @@
 - __class: RPG::Weapon
   animation1_id: 0
   int_plus: 999
-  name: Speed
+  name: Espada Speed
   icon_name: 001-Weapon01
   mdef: 999
   minus_state_set: []
@@ -592,7 +592,7 @@
   element_set: []
   animation2_id: 7
   id: 33
-  description: Espada para probar el juego
+  description: Con ella el juego deja de ser un reto
   str_plus: 999
 - __class: RPG::Weapon
   animation1_id: 0
