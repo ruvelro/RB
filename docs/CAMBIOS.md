@@ -110,3 +110,16 @@ Los tres últimos puntos cambian la dificultad. Están razonados sobre los núme
 - **RTP:** el juego sigue dependiendo de gráficos y música de Enterbrain. Sustituirlos por recursos libres es rehacer el apartado visual.
 - **`LICENSE`:** no hay. Elegir licencia te toca a ti y a los otros dos autores.
 - **Fuente:** sigue siendo Lucida Console, que no es libre ni viene en Linux o macOS.
+
+## Fase 8 — Final, README y empaquetado
+
+### Hecho
+- **Final** (`tools/migrations/fase8_final.rb`): tras el «Continuará», el juego pasa a los créditos y de ahí al título. Antes mostraba la pantalla de Game Over, como si se hubiera perdido.
+- **Casa de Dios:** tiene música propia (`034-Heaven01`) y al entrar se apaga el sonido ambiente de la torre. Antes seguía sonando la música de la torre.
+- **README en español**, con aviso de contenido, versiones y cómo jugar.
+- **Flujo `build`:** al crear una etiqueta `v*` genera un zip del juego sin motor. No se ha ejecutado nunca.
+
+### No hecho
+- **Probar el juego.** Nada de lo cambiado en las fases 3 a 8 se ha visto en marcha. Antes de publicar una versión hay que jugarlo entero.
+- **mkxp-z:** ni instalado ni probado. El zip no lleva motor.
+- **Publicar una versión** (etiqueta, descarga en GitHub).

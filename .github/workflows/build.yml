@@ -1,0 +1,28 @@
+name: build
+# Empaqueta el juego (datos generados + recursos) en un zip. No incluye motor:
+# hace falta RPG Maker XP o mkxp-z para ejecutarlo. Ver README.
+on:
+  push:
+    tags: ['v*', '!v1.0-2007']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - run: tools/lint
+      - run: tools/pack
+      - name: Reunir los ficheros del juego
+        run: |
+          mkdir -p dist/RB
+          cp -r Data Graphics Audio Game.ini README.md CREDITS.md dist/RB/
+          [ -f Game.rxproj ] && cp Game.rxproj dist/RB/ || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: la-rebelion-de-las-bichas-${{ github.ref_name }}
+          path: dist

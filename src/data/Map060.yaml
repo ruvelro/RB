@@ -3,7 +3,7 @@ __class: RPG::Map
 bgm:
   __class: RPG::AudioFile
   volume: 100
-  name: ''
+  name: 034-Heaven01
   pitch: 100
 events:
   5:
@@ -947,7 +947,7 @@ bgs:
   volume: 80
   name: ''
   pitch: 100
-autoplay_bgm: false
+autoplay_bgm: true
 data:
   __table:
   - 3

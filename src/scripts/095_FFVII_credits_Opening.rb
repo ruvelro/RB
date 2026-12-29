@@ -20,6 +20,8 @@ class FFVII_Credits # - Setting the class
    @sprite2.x =   321
    @sprite2.y = - 60
 # - Plays the Background Music (Obviously!)
+   Audio.bgs_stop
+   Audio.me_stop
    Audio.bgm_play("Audio/BGM/012-Theme01", 100, 100)
    @sprite3 = Window3.new # - Main Scripter
    @sprite3.x = - 200

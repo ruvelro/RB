@@ -2967,9 +2967,10 @@ events:
         indent: 0
         code: 401
       - __class: RPG::EventCommand
-        parameters: []
+        parameters:
+        - "$scene = FFVII_Credits.new"
         indent: 0
-        code: 353
+        code: 355
       - __class: RPG::EventCommand
         parameters: []
         indent: 0

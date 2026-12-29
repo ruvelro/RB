@@ -1,15 +1,30 @@
-# RB
-"La rebelion de las bichas", a RPGMaker Game
+# La Rebelión de las Bichas
 
-Rise of the bichas (or RB for friends) is an RPG created by RW Labs (ruvelro, edkalrio and fegarur). The game itself is quite complicated to understand, but it could be catalogued as a humor / satire.
+*La Rebelión de las Bichas* (RB para los amigos) es un RPG de humor hecho con RPG Maker XP por RW Labs (ruvelro, edkalrio y fegarur) entre 2006 y 2007. Fue seguramente el primer proyecto del grupo y superó las 3000 descargas.
 
-The main character is Isaac. At the beginning of the game he is on the banks of Marmitaco river when it starts to rain. After going to his house and see strange things, he arrives to a city where he had not been before. There, along with a group of adventurers, he travels to the world of Xon with the purpose of killing the Bichas, led by the Speed Bicha, to maintain the integrity of their world.
+El protagonista es Isaac. Está a la orilla del río Marmitaco cuando rompe a llover; vuelve a su choza, ve cosas raras y acaba en una ciudad que no conocía. Allí se une a un grupo de aventureros y viaja al mundo de Xon para acabar con las Bichas, lideradas por la Bicha del Speed.
 
-Enter the world of Xon under the identity of Isaac and test your warrior and language skills in this 'great' game with more than 3000 downloads!
+Página original: http://rvdeveloper.com/ · http://www.lunaticgeek.com
 
-The game dates from 2006-2007 and it is probably the first project carried out by RW Labs. After 8 years on the net, we will finally publish all the game source code to run in Game Maker XP.
+## Aviso de contenido
 
-Main Page: http://rvdeveloper.com/ - http://www.lunaticgeek.com
+Es un juego de humor adolescente de 2007 y se nota: lenguaje soez constante, bromas sexuales, de drogas y de religión, y chistes que hoy no se escribirían. Los textos se han corregido de ortografía, no de tono.
+
+## Versiones
+
+- **`v1.0-2007`** (etiqueta): el juego tal como se publicó, con el ejecutable de Windows.
+- **`remaster`** (rama): la versión revisada. Fallos corregidos, textos repasados, eventos rehechos y sin la música de otros juegos. El detalle de cada cambio está en [docs/CAMBIOS.md](docs/CAMBIOS.md) y el análisis de partida en [docs/AUDITORIA.md](docs/AUDITORIA.md).
+
+La rama `remaster` no se ha jugado de principio a fin: los cambios están comprobados con `tools/lint`, no con una partida.
+
+## Cómo jugar
+
+La rama `remaster` no incluye motor. Primero hay que generar los datos (`tools/pack`, ver más abajo) y después abrir la carpeta con una de estas dos opciones:
+
+- **RPG Maker XP** (Windows): abrir `Game.rxproj` y pulsar F12.
+- **[mkxp-z](https://github.com/mkxp-z/mkxp-z)** (Windows, macOS, Linux): copiar su ejecutable en la carpeta del juego. Sin probar todavía; el menú en anillo y la batalla son los scripts con más riesgo de fallar.
+
+No hace falta instalar el RTP: los recursos que usa el juego están en el repositorio. Sí hace falta la fuente Lucida Console. `Game.ini` apunta a `RGSS100J.dll`, que ya no está en el repositorio: con RPG Maker XP hay que poner en `Library` la DLL de tu instalación. Créditos y licencias, en [CREDITS.md](CREDITS.md).
 
 ## Desarrollo (rama `remaster`)
 
@@ -39,3 +54,7 @@ tools/lint
 ```
 
 La auditoría del proyecto y el plan de trabajo están en `docs/`.
+
+Para preparar una versión, el flujo `build` de GitHub Actions (al crear una etiqueta `v*` o a mano) genera un zip con `Data/`, `Graphics/` y `Audio/`.
+
+Los cambios hechos sobre los datos están guardados como migraciones en `tools/migrations/`: cada una dice qué cambia y por qué, y falla si el dato ya no es el que esperaba.
