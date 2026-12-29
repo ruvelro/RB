@@ -2291,12 +2291,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Debo destruir la torre del '
+        - Debo destruir la Torre del
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - speed
+        - Speed.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2952,7 +2952,7 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - 'ISAAC: ¡OH NO! ¿QUE ES ESO?'
+        - 'ISAAC: ¡OH, NO! ¿QUÉ ES ESO?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2967,7 +2967,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'ISAAC: ¿DONDE VA?'
+        - 'ISAAC: ¿ADÓNDE VA?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2982,12 +2982,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "        CONTINUARA"
+        - CONTINUARÁ
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - "          ......"
+        - "......"
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2997,12 +2997,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - " LA REBELION DE LAS BICHAS 2"
+        - LA REBELIÓN DE LAS BICHAS 2
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "            RB2: "
+        - 'RB2:'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3012,7 +3012,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "   LA ABDUCIÓN DE LOS UFOS"
+        - LA ABDUCCIÓN DE LOS OVNIS
         indent: 0
         code: 401
       - __class: RPG::EventCommand

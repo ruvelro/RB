@@ -13,12 +13,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -139,12 +139,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -264,17 +264,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Yo no soy una monja y te lo '
+        - Yo no soy una monja y te lo
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'demostraré haciendo algo '
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - especial para tí
+        - demostraré haciendo …para ti.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -575,12 +570,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -700,12 +695,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -825,12 +820,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1018,22 +1013,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Has visto a mis amigas,
+        - "¿Has visto a mis amigas?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'teníamos que hacer una '
+        - Teníamos que hacer una
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - fiesta.... no me contestas,
+        - fiesta… ¿No me contestas?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - te haré hablar
+        - Te haré hablar.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1340,12 +1335,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1465,12 +1460,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1590,12 +1585,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1910,12 +1905,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2035,12 +2030,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2160,7 +2155,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - la habitación de las monjas..
+        - La habitación de las monjas…
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2219,12 +2214,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2494,12 +2489,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2619,12 +2614,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'cerrado, alguna monja tendrá '
+        - Cerrado. Alguna monja tendrá
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - la llave
+        - la llave.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2722,12 +2717,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2856,7 +2851,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Pero tu no eres una monja
+        - Pero tú no eres una monja.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2982,12 +2977,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo de puta me has '
+        - "¡Hijo de puta, me has"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - despertado
+        - despertado!
         indent: 0
         code: 401
       - __class: RPG::EventCommand

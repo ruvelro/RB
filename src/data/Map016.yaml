@@ -14,17 +14,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Aqui yace Cristo Rey
+        - Aquí yace Cristo Rey,
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Muerto por defender a la '
+        - muerto por defender a la
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - legion Española de los rojos
+        - Legión Española de los rojos.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

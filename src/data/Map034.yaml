@@ -1004,7 +1004,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Usa el boton accion para '
+        - Usa el botón de acción para
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1024,17 +1024,17 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Cuando pierdas uno, '
+        - Cuando pierdas uno,
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'dificilmente lo podrás '
+        - difícilmente lo podrás
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - recuperar
+        - recuperar.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -3774,7 +3774,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Encuentras Gran poción.
+        - Obtienes una Gran Poción.
         indent: 0
         code: 101
       - __class: RPG::EventCommand

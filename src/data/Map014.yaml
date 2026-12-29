@@ -113,7 +113,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Encontraste gran pocion
+        - Obtienes una Gran Poción.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -231,12 +231,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Joder, ya no saben que'
+        - 'Isaac: Joder, ya no saben qué'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - invertarse para traer a gente
+        - inventarse para traer a gente.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -296,7 +296,7 @@ events:
         code: 314
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Nadia, ¿donde estamos?'
+        - 'Isaac: Nadia, ¿dónde estamos?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -554,7 +554,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Yuffie: Vamos a explorar'
+        - 'Yuffie: Vamos a explorar.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -732,27 +732,27 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Tranquila que te doy '
+        - 'Isaac: Tranquila, que te doy'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - una ostia. ¿Qué eres tu?
+        - una hostia. ¿Qué eres tú?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Yo soy una corneja que he '
+        - Yo soy una corneja que ha
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'escapado de la torre del '
+        - escapado de la Torre del
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - SPEED. Tienes que ayudarme.
+        - Speed. Tienes que ayudarme.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -787,12 +787,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Corneja: No, quiero pediros '
+        - 'Corneja: No, …que me ayudéis,'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - que me ayudeis, por favor.
+        - por favor.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1038,7 +1038,7 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Ven aqui cornejita...'
+        - 'Isaac: Ven aquí, cornejita…'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1150,27 +1150,27 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'que nos podria ayudar a '
+        - que nos podría ayudar a
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - llegar a la torre del speed?
+        - llegar a la Torre del Speed?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Jo, Nadia, ¿no la has '
+        - 'Isaac: Jo, Nadia, ¿No la has'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - visto? era una repelente,
+        - visto? Era una repelente,
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'me daba nauseas. Bah, ya '
+        - me daba náuseas. Bah, ya
         indent: 0
         code: 401
       - __class: RPG::EventCommand

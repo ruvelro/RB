@@ -144,22 +144,22 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: ¡Que bien se duerme'
+        - 'Isaac: ¡Qué bien se duerme'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'a la orilla del rio Marmitaco! '
+        - a la orilla del río Marmitaco!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'MOSQUIS!!!! Que tarde se ha '
+        - "¡¡MOSQUIS!! Qué tarde se ha"
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - puesto. Devería volver.
+        - puesto. Debería volver.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -415,7 +415,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Voi a comer un poco
+        - Voy a comer un poco.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

@@ -5,7 +5,7 @@
 class Scene_Save < Scene_File
 # ------------------------------------
  def initialize
-    super("Elige un Archivo para guardar la partida")
+    super("Elige un archivo para guardar la partida")
   end
 # ------------------------------------  
   def on_decision(filename)

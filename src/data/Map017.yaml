@@ -15,7 +15,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Pareceis cansados....
+        - Parecéis cansados…
         indent: 0
         code: 101
       - __class: RPG::EventCommand

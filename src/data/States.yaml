@@ -341,7 +341,7 @@
   minus_state_set: []
   atk_rate: 100
   zero_hp: false
-  name: 'Reducción   '
+  name: Reducción
   str_rate: 100
   battle_only: true
   slip_damage: false

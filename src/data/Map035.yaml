@@ -13,12 +13,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿CÓMO OSAIS MOLESTAR EN MI "
+        - "¿CÓMO OSÁIS MOLESTAR EN MI"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'CUEVA? YO OS ENSEÑARÉ LO QUE '
+        - CUEVA? YO OS ENSEÑARÉ LO QUE
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -28,17 +28,17 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Te vamos a dar de '
+        - 'Isaac: …de hostias hasta en el'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'ostias hasta en el carnet de '
+        - carné de identidad, eso si lo
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - identidad, eso si lo tienes.
+        - tienes.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -219,7 +219,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'adento y mirando para abajo '
+        - adentro y mirando para abajo
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -229,27 +229,22 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Ritz: Vamos a rezar un Padre '
+        - 'Ritz: Vamos a rezar un'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Nuestro por el.
+        - padrenuestro por él.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Garet: Y luego sacaremos la '
+        - 'Garet: Y luego sacaremos la'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'tumba para que la gente pueda '
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 'rezar tambien. '
+        - tumba …también.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

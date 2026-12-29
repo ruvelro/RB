@@ -736,7 +736,7 @@
       turn_b: 0
       enemy_valid: false
     span: 0
-  name: aletorio 1
+  name: aleatorio 1
   id: 19
   members:
   - __class: RPG::Troop::Member

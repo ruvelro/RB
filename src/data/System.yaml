@@ -88,7 +88,7 @@ words:
   armor2: Cabeza
   equip: Equipo
   hp: PV
-  pdef: 'Def. Física  '
+  pdef: Def. Física
   attack: Ataque
   agi: Agilidad
   armor1: Escudo
@@ -96,7 +96,7 @@ words:
   item: Objeto
   dex: Destreza
   armor4: Accesorio
-  weapon: Armas
+  weapon: Arma
   guard: Defensa
 switches:
 -
@@ -120,7 +120,7 @@ switches:
 - Cofre 08
 - Cofre 09
 - Cofre 10
-- Decision fin del mundo
+- Decisión fin del mundo
 - Decisión salvar el mundo
 - Rescate
 - Fin bicha
@@ -199,7 +199,7 @@ elements:
 - Bestia
 - Demonio
 - Volador
-- 'Espíritu Maligno   '
+- Espíritu Maligno
 - Ángel
 start_y: 13
 battler_hue: 0

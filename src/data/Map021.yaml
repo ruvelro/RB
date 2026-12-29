@@ -14,27 +14,27 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Orvan: Yo ya he explorado '
+        - 'Orvan: Yo ya he explorado'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - esta cueva. No hay nada raro
+        - 'esta cueva. No hay nada raro:'
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - la bicha esta con una chica
+        - la bicha está con una chica
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - intentando...
+        - intentando…
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Zurko: Orvan, no digas eso!'
+        - "¡Orvan, no digas eso!"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -89,27 +89,27 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Zurko: Yo ya he explorado '
+        - 'Zurko: Yo ya he explorado'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - esta cueva. No hay nada raro
+        - 'esta cueva. No hay nada raro:'
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - la bicha esta con una chica
+        - la bicha está con una chica
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - intentando...
+        - intentando…
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Orvan: Zurko, no digas eso!'
+        - "¡Zurko, no digas eso!"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -169,7 +169,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - - Si
+        - - Sí
           - 'No'
         - 2
         indent: 0
@@ -177,7 +177,7 @@ events:
       - __class: RPG::EventCommand
         parameters:
         - 0
-        - Si
+        - Sí
         indent: 0
         code: 402
       - __class: RPG::EventCommand

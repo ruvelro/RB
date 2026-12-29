@@ -456,12 +456,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Inserten 200 gil y les curare.
+        - Inserten 200 gil y les curaré.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - - Si
+        - - Sí
           - 'No'
         - 2
         indent: 0
@@ -469,7 +469,7 @@ events:
       - __class: RPG::EventCommand
         parameters:
         - 0
-        - Si
+        - Sí
         indent: 0
         code: 402
       - __class: RPG::EventCommand
@@ -511,7 +511,7 @@ events:
         code: 411
       - __class: RPG::EventCommand
         parameters:
-        - No tienes dinero
+        - No tienes dinero.
         indent: 2
         code: 101
       - __class: RPG::EventCommand

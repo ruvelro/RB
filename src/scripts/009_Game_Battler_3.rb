@@ -88,7 +88,7 @@ class Game_Battler
     # Al haber un error
     else
       # Al intentar dañar, opciones de ataque fallido
-      self.damage = "Fallo!"
+      self.damage = "¡Fallo!"
       # Vaciar Flag de ataque critico
       self.critical = false
     end
@@ -186,14 +186,14 @@ class Game_Battler
         self.damage = ""
         # Cuando no se cambia de estado
         unless @state_changed
-          # Al dañar, Poner "Fallo!"
-          self.damage = "Fallo!"
+          # Al dañar, Poner "¡Fallo!"
+          self.damage = "¡Fallo!"
         end
       end
     # En caso de error
     else
-      # Al dañar, Poner "Fallo!"
-      self.damage = "Fallo!"
+      # Al dañar, Poner "¡Fallo!"
+      self.damage = "¡Fallo!"
     end
     # Cuando no esta en batalla
     unless $game_temp.in_battle
@@ -302,14 +302,14 @@ class Game_Battler
           # Cuando no cambias de estado
           unless @state_changed
             # Al dañar, ataque fallido
-            self.damage = "Fallo!"
+            self.damage = "¡Fallo!"
           end
         end
       end
     # Si falla
     else
       # Al dañar, ataque fallido
-      self.damage = "Fallo!"
+      self.damage = "¡Fallo!"
     end
     # Cuando no esta en batalla
     unless $game_temp.in_battle

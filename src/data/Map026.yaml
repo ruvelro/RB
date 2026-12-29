@@ -14,7 +14,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿CÓMO OSAIS MOLESTAR EN MI "
+        - "¿CÓMO OSÁIS MOLESTAR EN MI"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -24,7 +24,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'YO OS ENSEÑARÉ LO QUE ES '
+        - YO OS ENSEÑARÉ LO QUE ES
         indent: 0
         code: 401
       - __class: RPG::EventCommand

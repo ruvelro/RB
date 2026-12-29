@@ -134,22 +134,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: OH NO, la tormenta a '
+        - 'Isaac: ¡OH, NO! La tormenta ha'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'alterado el cauce del rio '
+        - alterado el cauce del río
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Marmitaco. Tenemos que salir '
+        - Marmitaco. Tengo que salir
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - de aqui.
+        - de aquí.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -414,7 +414,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'El puente esá roto, hay que '
+        - El puente está roto, hay que
         indent: 0
         code: 101
       - __class: RPG::EventCommand

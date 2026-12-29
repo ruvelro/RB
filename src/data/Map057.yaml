@@ -310,22 +310,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'salva al mundo de la bicha '
+        - Salva al mundo de la Bicha
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'del speed y destruye toda '
+        - del Speed y destruye toda
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - la droga de la torre
+        - la droga de la torre,
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - cueste lo que cueste
+        - cueste lo que cueste.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

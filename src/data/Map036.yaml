@@ -162,7 +162,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - A que así no sabes quién soy.
+        - "¿A que así no sabes quién soy?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand

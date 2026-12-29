@@ -453,7 +453,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Y NO ME CONOCES, INSENSATO.
+        - "¿Y NO ME CONOCES, INSENSATO?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -463,7 +463,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'YO HICE EL MUNDO Y TE HICE A '
+        - YO HICE EL MUNDO Y TE HICE A
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -483,29 +483,34 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - YO SOY EL MAS IMPORTANTE
+        - YO SOY EL MÁS IMPORTANTE.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Cómo coño me has creado,
+        - "¿Cómo coño me vas a haber"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'yo ni te conozco, yo estaba en '
+        - creado? Yo ni te conozco. Yo
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - la Torre del Speed rescatando
+        - estaba en la Torre del Speed
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - cornejas y me secuestras.
+        - rescatando cornejas y me
         indent: 0
         code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - secuestras.
+        indent: 0
+        code: 101
       - __class: RPG::EventCommand
         parameters:
         - "¡¡¡PERO QUÉ COJONES DICES!!!"
@@ -533,17 +538,17 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Me quieres decir que soy un '
+        - "¿Me quieres decir que soy un"
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'personaje de no se qué bicha '
+        - personaje de no sé qué bicha
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - rara.
+        - rara?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -702,37 +707,37 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - TRANQUILOS FEGARUR Y EL PADRINO
+        - TRANQUILOS, [nombres], LO
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - LO TENGO CONTROLADO
+        - TENGO CONTROLADO.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - SERÁS CABRÓN, TE DIGO QUE SOY
+        - SERÁS CABRÓN, TE DIGO QUE
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'UN SER SUPERIOR A TÍ, NO ME '
+        - "…SUPERIOR A TI, NO ME PUEDES"
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - PUEDES HACER NADA Y PARA QUE
+        - HACER NADA Y PARA QUE VEAS MI
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'VEAS MI INFINITO PODER TE '
+        - INFINITO PODER TE
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'CONVERTIRÉ EN UN CERDO ASÍ '
+        - CONVERTIRÉ EN UN CERDO. ASÍ
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -742,7 +747,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - HACEDOR
+        - HACEDOR.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -760,22 +765,22 @@ events:
         code: 322
       - __class: RPG::EventCommand
         parameters:
-        - oinc oinc oinc...
+        - Oinc, oinc, oinc…
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - ESTAS ARREPENTIDO, ASÍ QUE
+        - ESTÁS ARREPENTIDO, ASÍ QUE
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'TE DEVOLVERÉ A LA FORMA QUE '
+        - TE DEVOLVERÉ A LA FORMA QUE
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'TE ASIGNÉ CUANDO HICE EL '
+        - TE ASIGNÉ CUANDO HICE EL
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -820,12 +825,12 @@ events:
         code: 322
       - __class: RPG::EventCommand
         parameters:
-        - Grandioso Dios yo te alabo,
+        - Grandioso Dios, yo te alabo.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - siempre te rendiré culto
+        - Siempre te rendiré culto.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

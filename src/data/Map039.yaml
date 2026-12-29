@@ -135,7 +135,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Recibes 10000 gil
+        - Obtienes 10 000 gil.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -771,7 +771,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Jo, tío! Tengo frío. Ese "
+        - "¡Jo, tío! Tengo frío. Ese"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -781,7 +781,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - aviar. ¡QUE CABRÓN!
+        - aviar. ¡QUÉ CABRÓN!
         indent: 0
         code: 401
       - __class: RPG::EventCommand

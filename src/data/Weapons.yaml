@@ -178,7 +178,7 @@
   element_set: []
   animation2_id: 9
   id: 10
-  description: Hacha fabricado en hierro
+  description: Hacha fabricada en hierro
   str_plus: 0
 - __class: RPG::Weapon
   animation1_id: 0
@@ -196,7 +196,7 @@
   element_set: []
   animation2_id: 9
   id: 11
-  description: Hacha fabricado con el mejor acero
+  description: Hacha fabricada con el mejor acero
   str_plus: 0
 - __class: RPG::Weapon
   animation1_id: 0
@@ -214,7 +214,7 @@
   element_set: []
   animation2_id: 9
   id: 12
-  description: El hacha más poderoso
+  description: El hacha más poderosa
   str_plus: 0
 - __class: RPG::Weapon
   int_plus: 0
@@ -376,7 +376,7 @@
   atk: 115
   animation2_id: 12
   str_plus: 0
-  description: Buen arma de largo alcance
+  description: Buena arma de largo alcance
   id: 21
 - __class: RPG::Weapon
   animation1_id: 0
@@ -412,12 +412,12 @@
   element_set: []
   animation2_id: 12
   id: 23
-  description: Uno de los mejores y más poderosos armas
+  description: Una de las mejores y más poderosas armas
   str_plus: 0
 - __class: RPG::Weapon
   animation1_id: 0
   int_plus: 0
-  name: Revolver Caos
+  name: Revólver Caos
   icon_name: 006-Weapon06
   mdef: 0
   minus_state_set: []
@@ -430,7 +430,7 @@
   element_set: []
   animation2_id: 12
   id: 24
-  description: El mejor arma de largo alcance
+  description: La mejor arma de largo alcance
   str_plus: 0
 - __class: RPG::Weapon
   int_plus: 0

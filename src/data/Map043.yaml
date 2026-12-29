@@ -68,12 +68,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Se te han gastado las '
+        - Se te han gastado las
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - oportunidades
+        - oportunidades.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -187,7 +187,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Joder era una puta rata
+        - Joder, era una puta rata.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -361,7 +361,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Me deja pasar buen hombre?"
+        - "¿Me deja pasar, buen hombre?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -608,12 +608,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Pareces exausto, si me la '
+        - Pareces exhausto. Si me la
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'metes por el culo te dará '
+        - metes por el culo te dará
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -869,7 +869,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - SERA PUTA, SE HA IDO
+        - SERÁ PUTA, SE HA IDO.
         indent: 0
         code: 101
       - __class: RPG::EventCommand

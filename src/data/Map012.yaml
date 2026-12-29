@@ -1486,7 +1486,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Quieres guardar
+        - "¿Quieres guardar?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand

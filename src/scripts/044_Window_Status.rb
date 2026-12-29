@@ -37,7 +37,7 @@ class Window_Status < Window_Base
     draw_actor_parameter(@actor, 96, 368, 5)
     draw_actor_parameter(@actor, 96, 400, 6)
     self.contents.font.color = system_color
-    self.contents.draw_text(320, 48, 80, 32, "Exp.")
+    self.contents.draw_text(320, 48, 80, 32, "EXP")
     self.contents.draw_text(320, 80, 80, 32, "Siguiente")
     self.contents.font.color = normal_color
     self.contents.draw_text(320 + 80, 48, 84, 32, @actor.exp_s, 2)

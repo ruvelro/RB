@@ -3,7 +3,7 @@
 - __class: RPG::Armor
   int_plus: 0
   eva: 0
-  name: Escudo bronce
+  name: Escudo Bronce
   mdef: 47
   icon_name: '009-Shield01'
   agi_plus: 0
@@ -16,7 +16,7 @@
   guard_element_set: []
   id: 1
   str_plus: 0
-  description: Da Speed
+  description: Escudo fabricado en bronce
 - __class: RPG::Armor
   eva: 0
   int_plus: 0
@@ -56,7 +56,7 @@
   int_plus: 0
   icon_name: '009-Shield01'
   mdef: 39
-  name: Escud Caos
+  name: Escudo Caos
   auto_state_id: 0
   price: 6000
   agi_plus: 0
@@ -192,7 +192,7 @@
   int_plus: 0
   icon_name: 011-Head02
   mdef: 97
-  name: Sombrero Seinto
+  name: Sombrero Santo
   auto_state_id: 0
   price: 3900
   agi_plus: 0
@@ -252,7 +252,7 @@
   kind: 2
   dex_plus: 0
   guard_element_set: []
-  description: Armadurada fabricada con el mejor acero
+  description: Armadura fabricada con el mejor acero
   str_plus: 0
   id: 15
 - __class: RPG::Armor
@@ -371,7 +371,7 @@
   kind: 2
   dex_plus: 0
   guard_element_set: []
-  description: 'Ofrece buena protección contra los golpes '
+  description: Ofrece buena protección contra los golpes
   str_plus: 0
   id: 22
 - __class: RPG::Armor
@@ -396,7 +396,7 @@
   int_plus: 0
   icon_name: 015-Body03
   mdef: 144
-  name: Túnica Seinto
+  name: Túnica Santa
   auto_state_id: 0
   price: 6800
   agi_plus: 0
@@ -456,7 +456,7 @@
   kind: 3
   dex_plus: 0
   guard_element_set: []
-  description: Aumenta en gran modo la agilidad
+  description: Aumenta en gran medida la agilidad
   str_plus: 0
   id: 27
 - __class: RPG::Armor

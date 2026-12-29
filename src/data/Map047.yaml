@@ -142,17 +142,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Te espero en la azotea, si '
+        - Te espero en la azotea, …si
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'consigues llegar pequeño '
+        - consigues llegar, pequeño
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - bastardo hijo de puta
+        - bastardo hijo de puta.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

@@ -19,12 +19,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'de ruvelro, que fue '
+        - de ruvelro, que fue
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'asesinado al encender la '
+        - asesinado al encender la
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -85,12 +85,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Mi nardo exala su perfume...
+        - Mi nardo exhala su perfume…
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - cnt,1-7
+        - "(Ct 1,12)"
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -149,7 +149,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - jonki pur?
+        - yonki pur?
         indent: 0
         code: 401
       - __class: RPG::EventCommand

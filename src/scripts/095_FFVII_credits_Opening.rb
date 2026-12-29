@@ -447,9 +447,9 @@ class Window15 < Window_Base
    self.contents.font.name = "Tahoma"
    self.contents.font.size = 28
    self.opacity = 0
-   self.contents.draw_text(0, 0, 433, 33, "Testers: Fegarur Y El padrino")
+   self.contents.draw_text(0, 0, 433, 33, "Testers: Fegarur y El Padrino")
    self.contents.font.size = 24
-   self.contents.draw_text(0, 20, 433, 33, "Proximo juego: La Rebelión de las Bichas 2")
+   self.contents.draw_text(0, 20, 433, 33, "Próximo juego: La Rebelión de las Bichas 2")
    self.contents.draw_text(0, 40, 433, 33, "Ruvelro")
  end
 end

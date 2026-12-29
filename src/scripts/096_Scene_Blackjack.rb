@@ -402,13 +402,13 @@ end
 
 def win
 $game_party.gain_gold(@currentbet*2)
-@help_window.set_text("¡Tú Ganas!")
+@help_window.set_text("¡Tú ganas!")
 delay(3)
 $scene = Scene_Blackjack.new
 end
 
 def lose
-@help_window.set_text("¡Tú Pierdes!")
+@help_window.set_text("¡Tú pierdes!")
 delay(3)
 $scene = Scene_Blackjack.new
 end
@@ -477,7 +477,7 @@ total = 0)
 
 self.contents.clear
 
-self.contents.draw_text(32, 320, 128, 32, "Tu Mano: " + @total.to_s)
+self.contents.draw_text(32, 320, 128, 32, "Tu mano: " + @total.to_s)
 
 graphic
 end

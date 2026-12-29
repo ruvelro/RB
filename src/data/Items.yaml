@@ -65,7 +65,7 @@
   consumable: true
   icon_name: 021-Potion01
   minus_state_set: []
-  name: Super Poción
+  name: Superpoción
   mdef_f: 0
   common_event_id: 0
   recover_hp_rate: 0
@@ -125,7 +125,7 @@
   consumable: true
   icon_name: 022-Potion02
   minus_state_set: []
-  name: Super Éter
+  name: Superéter
   mdef_f: 0
   common_event_id: 0
   recover_hp_rate: 0
@@ -519,7 +519,7 @@
   hit: 100
   parameter_type: 1
   animation2_id: 0
-  description: Aumenta el HP máximo en 50
+  description: Aumenta los PV máximos en 50
   id: 17
   variance: 0
   recover_hp: 0
@@ -550,7 +550,7 @@
   parameter_type: 2
   hit: 100
   id: 18
-  description: Incrementa el SP máximo en 50
+  description: Aumenta los PM máximos en 50
   recover_hp: 0
   variance: 0
 - __class: RPG::Item
@@ -678,7 +678,7 @@
   animation1_id: 0
   minus_state_set: []
   icon_name: '029-Key01'
-  name: LLave de una puerta
+  name: Llave de una puerta
   mdef_f: 0
   recover_hp_rate: 0
   common_event_id: 0
@@ -706,7 +706,7 @@
 - __class: RPG::Item
   animation1_id: 0
   consumable: true
-  name: LLave de...
+  name: Llave de...
   icon_name: '029-Key01'
   minus_state_set: []
   common_event_id: 0
@@ -730,7 +730,7 @@
   parameter_type: 0
   hit: 100
   id: 24
-  description: Ítem de evento
+  description: Objeto de evento
   recover_hp: 0
   variance: 0
 - __class: RPG::Item

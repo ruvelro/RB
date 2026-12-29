@@ -155,7 +155,7 @@ class Scene_Battle
     end
     if @active_battler.is_a?(Game_Enemy) and
        @active_battler.current_action.basic == 2
-      @help_window.set_text("Escape", 1)
+      @help_window.set_text("Huir", 1)
       @active_battler.escape
       return
     end
@@ -296,7 +296,7 @@ class Scene_Battle
   def update_phase4_step4
     for target in @target_battlers
       target.animation_id = @animation2_id
-      target.animation_hit = (target.damage != "Fallo!")
+      target.animation_hit = (target.damage != "¡Fallo!")
     end
     @wait_count = 8
     @phase4_step = 5

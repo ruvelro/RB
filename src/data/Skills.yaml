@@ -880,7 +880,7 @@
   - 8
   hit: 100
   animation2_id: 48
-  description: Causa daño elemento oscuro a un enemigo
+  description: Causa daño de elemento oscuro a un enemigo
   str_f: 0
   id: 28
   sp_cost: 80
@@ -944,7 +944,7 @@
   hit: 100
   id: 30
   str_f: 0
-  description: Causa daño elemento oscuro a todos los enemigos
+  description: Causa daño de elemento oscuro a todos los enemigos
   variance: 15
   sp_cost: 320
 - __class: RPG::Skill
@@ -1375,7 +1375,7 @@
   hit: 100
   animation2_id: 58
   str_f: 0
-  description: Provoca parálisis en todo los enemigos
+  description: Provoca parálisis en todos los enemigos
   id: 44
   variance: 15
   sp_cost: 110
@@ -1561,7 +1561,7 @@
   hit: 100
   animation2_id: 61
   str_f: 0
-  description: Disminuye lavelocidad de todos los enemigos
+  description: Disminuye la velocidad de todos los enemigos
   id: 50
   variance: 15
   sp_cost: 65
@@ -1778,7 +1778,7 @@
   hit: 100
   animation2_id: 67
   id: 57
-  description: " Ataque más efectivo en los No Creyentes"
+  description: Ataque más efectivo en los No Creyentes
   str_f: 100
   sp_cost: 100
   variance: 15
@@ -1870,7 +1870,7 @@
   animation2_id: 70
   hit: 100
   str_f: 100
-  description: Inflinge una gran cantidad de daño
+  description: Inflige una gran cantidad de daño
   id: 60
   variance: 15
   sp_cost: 300
@@ -1908,7 +1908,7 @@
 - __class: RPG::Skill
   animation1_id: 1
   int_f: 0
-  name: Manta de ostias
+  name: Manta de hostias
   icon_name: 050-Skill07
   eva_f: 100
   minus_state_set: []
@@ -1993,7 +1993,7 @@
   animation2_id: 74
   hit: 100
   str_f: 100
-  description: Inflinge gran cantidad de daño
+  description: Inflige gran cantidad de daño
   id: 64
   variance: 15
   sp_cost: 300
@@ -2086,7 +2086,7 @@
   hit: 100
   animation2_id: 77
   id: 67
-  description: Causa mayor daño a Monstruos de tipo máquina
+  description: Causa mayor daño a monstruos de tipo máquina
   str_f: 100
   sp_cost: 200
   variance: 15
@@ -2126,7 +2126,7 @@
   minus_state_set: []
   eva_f: 100
   icon_name: 050-Skill07
-  name: Moco Rebenido
+  name: Moco Revenido
   mdef_f: 0
   common_event_id: 0
   agi_f: 0
@@ -2178,7 +2178,7 @@
   hit: 100
   animation2_id: 80
   id: 70
-  description: Inflinge mayor cantidad de daño a los reptiles
+  description: Inflige mayor cantidad de daño a los reptiles
   str_f: 100
   sp_cost: 150
   variance: 15
@@ -2362,7 +2362,7 @@
   animation2_id: 86
   hit: 100
   str_f: 100
-  description: Inflinge una gran cantidad de daño
+  description: Inflige una gran cantidad de daño
   id: 76
   variance: 15
   sp_cost: 300
@@ -2485,7 +2485,7 @@
   animation2_id: 90
   hit: 100
   str_f: 100
-  description: Inflinge una gran cantidad de daño
+  description: Inflige una gran cantidad de daño
   id: 80
   variance: 15
   sp_cost: 300

@@ -692,12 +692,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Qué haces en la bodega,
+        - "¿Qué haces en la bodega?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - estás muerto canijo
+        - Estás muerto, canijo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -931,7 +931,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - bicha del speed
+        - Bicha del Speed
         indent: 0
         code: 401
       - __class: RPG::EventCommand

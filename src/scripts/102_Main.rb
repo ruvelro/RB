@@ -20,5 +20,5 @@ rescue Errno::ENOENT
 # 例外 Errno::ENOENT を補足
 # ファイルがオープンできなかった場合、メッセージを表示して終了する
 filename = $!.message.sub("No such file or directory - ", "")
-print("File #{filename} was not found.")
+print("No se encontró el fichero #{filename}.")
 end

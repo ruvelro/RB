@@ -32,7 +32,7 @@ class Window_BattleStatus < Window_Base
       draw_actor_sp(actor, actor_x, 64, 120)
       if @level_up_flags[i]
         self.contents.font.color = normal_color
-        self.contents.draw_text(actor_x, 96, 120, 32, "¡Sube Nivel!")
+        self.contents.draw_text(actor_x, 96, 120, 32, "¡Sube de nivel!")
       else
         draw_actor_state(actor, actor_x, 96)
       end

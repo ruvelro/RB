@@ -317,7 +317,7 @@
   weapon_id: 0
   gold: 5000
   mdef: 100
-  name: Bicha Agua
+  name: Bicha de Agua
   int: 100
   treasure_prob: 100
   maxsp: 500
@@ -414,7 +414,7 @@
   str: 100
   eva: 20
   animation1_id: 0
-  name: Mimo2
+  name: Mimo Mayor
   mdef: 150
   gold: 500
   weapon_id: 0
@@ -587,7 +587,7 @@
   weapon_id: 0
   gold: 250
   mdef: 110
-  name: Arbol
+  name: Árbol
   int: 110
   treasure_prob: 100
   maxsp: 500
@@ -637,7 +637,7 @@
   weapon_id: 0
   gold: 250
   mdef: 125
-  name: Livelula
+  name: Libélula
   int: 125
   treasure_prob: 100
   maxsp: 500
@@ -757,7 +757,7 @@
   weapon_id: 0
   gold: 1200
   mdef: 175
-  name: Bicha tierra
+  name: Bicha de Tierra
   int: 125
   treasure_prob: 100
   maxsp: 500
@@ -847,7 +847,7 @@
   weapon_id: 0
   gold: 500
   mdef: 150
-  name: Mimo3
+  name: Mimo Supremo
   int: 100
   treasure_prob: 35
   maxsp: 500
@@ -1127,7 +1127,7 @@
   weapon_id: 0
   gold: 350
   mdef: 100
-  name: 'Skeleton '
+  name: Esqueleto
   int: 60
   treasure_prob: 30
   maxsp: 500
@@ -1517,7 +1517,7 @@
   weapon_id: 0
   gold: 999
   mdef: 175
-  name: Bicha fuego
+  name: Bicha de Fuego
   int: 125
   treasure_prob: 100
   maxsp: 500
@@ -1747,7 +1747,7 @@
   weapon_id: 0
   gold: 0
   mdef: 150
-  name: Bicha del speed
+  name: Bicha del Speed
   int: 150
   treasure_prob: 100
   maxsp: 500
@@ -1947,7 +1947,7 @@
   weapon_id: 0
   gold: 2000
   mdef: 150
-  name: Gargola
+  name: Gárgola
   int: 150
   treasure_prob: 100
   maxsp: 500
@@ -1997,7 +1997,7 @@
   weapon_id: 0
   gold: 2222
   mdef: 150
-  name: Zombie
+  name: Zombi
   int: 150
   treasure_prob: 100
   maxsp: 500
@@ -2047,7 +2047,7 @@
   weapon_id: 0
   gold: 6969
   mdef: 150
-  name: Super ZP
+  name: Súper ZP
   int: 150
   treasure_prob: 100
   maxsp: 500
@@ -2094,7 +2094,7 @@
   str: 120
   eva: 0
   animation1_id: 0
-  name: goblin
+  name: Goblin
   mdef: 120
   gold: 2000
   weapon_id: 0
@@ -2144,7 +2144,7 @@
   str: 120
   eva: 0
   animation1_id: 0
-  name: perro tricabazo
+  name: Perro Tricabazo
   mdef: 120
   gold: 2000
   weapon_id: 0
@@ -2194,7 +2194,7 @@
   str: 130
   eva: 0
   animation1_id: 0
-  name: Dragon
+  name: Dragón
   mdef: 130
   gold: 2000
   weapon_id: 0

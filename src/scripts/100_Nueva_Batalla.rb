@@ -32,7 +32,7 @@ def refresh(actor, last_lv, up_hp, up_sp, up_str, up_dex, up_agi, up_int)
  self.contents.font.color = system_color
  self.contents.font.name = "Arial"
  self.contents.font.size = 14
- self.contents.draw_text( 0,   0, 160, 24, "¡SUBE DE NIVEL!")
+ self.contents.draw_text( 0,   0, 160, 24, "¡Sube de nivel!")
  self.contents.font.size = 18
  self.contents.draw_text( 0,  28, 160, 24, $data_system.words.hp)
  self.contents.draw_text( 0,  50, 160, 24, $data_system.words.sp)
@@ -41,7 +41,7 @@ def refresh(actor, last_lv, up_hp, up_sp, up_str, up_dex, up_agi, up_int)
  self.contents.draw_text( 0,  94,  80, 24, $data_system.words.dex)
  self.contents.draw_text( 0, 116,  80, 24, $data_system.words.agi)
  self.contents.draw_text( 0, 138,  80, 24, $data_system.words.int)
- self.contents.draw_text(92,   0, 128, 24, "¨")
+ self.contents.draw_text(92,   0, 128, 24, "→")
  self.contents.draw_text(76,  28, 128, 24, "=")
  self.contents.draw_text(76,  50, 128, 24, "=")
  self.contents.draw_text(76,  72, 128, 24, "=")

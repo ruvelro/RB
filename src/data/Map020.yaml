@@ -249,12 +249,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Encontraste 1 pocion
+        - Obtienes una Poción
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - regenerativa
+        - Regenerativa.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

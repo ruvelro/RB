@@ -243,17 +243,17 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'COMÓ SE DIRÍA: LE / LA VOY A '
+        - "¿CÓMO SE DIRÍA? LE / LA VOY A"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'DAR DOS OSTIAS CUANDO LE / LA '
+        - DAR DOS HOSTIAS CUANDO LA VEA
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'VEA CON MI NOVIO. '
+        - CON MI NOVIO.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

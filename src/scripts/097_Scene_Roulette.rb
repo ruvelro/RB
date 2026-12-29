@@ -63,7 +63,7 @@ def update
 end
 
 def update_bet
-  @help_window.set_text("¿A qué apuestas?")
+  @help_window.set_text("¿Cuánto apuestas?")
   if Input.trigger?(Input::B)
     $game_system.se_play($data_system.cancel_se)
     @bet_window.index = 5
@@ -283,7 +283,7 @@ def win
   $game_party.gain_gold(@prize)
   @currentbet = 0
   @money_window.refresh(@currentbet)
-  @help_window.set_text("El número ganador es... "+@num.to_s+", TÚ GANAS... ¿Juegas otra vez?")
+  @help_window.set_text("El número ganador es... "+@num.to_s+". ¡Tú ganas! ¿Juegas otra vez?")
   delay(1)
   playagain
 end
@@ -291,7 +291,7 @@ end
 def lose
   @currentbet = 0
   @money_window.refresh(@currentbet)    
-  @help_window.set_text("El número ganador es... "+@num.to_s+", TÚ PIERDES... ¿Juegas otra vez?")
+  @help_window.set_text("El número ganador es... "+@num.to_s+". Tú pierdes. ¿Juegas otra vez?")
   delay(1)
   playagain
 end

@@ -13,7 +13,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿¿Empezar el viaje??"
+        - "¿Empezar el viaje?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -117,7 +117,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿¿Empezar el viaje??"
+        - "¿Empezar el viaje?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -291,12 +291,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Garet: No se quien eres, '
+        - 'Garet: No sé quién eres,'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - pero ocupa tu sitio
+        - pero ocupa tu sitio.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -394,7 +394,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿¿Empezar el viaje??"
+        - "¿Empezar el viaje?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -497,12 +497,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Yuffie: No se quien eres, '
+        - 'Yuffie: No sé quién eres,'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - pero ocupa tu sitio
+        - pero ocupa tu sitio.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -760,12 +760,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Nadia: No se quien eres, '
+        - 'Nadia: No sé quién eres,'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - pero ocupa tu sitio
+        - pero ocupa tu sitio.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -864,7 +864,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿¿Empezar el viaje??"
+        - "¿Empezar el viaje?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -966,42 +966,37 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Ya estamos todos. '
+        - Ya estamos todos.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - "¿Tu quien eres?"
+        - "¿Tú quién eres?"
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Me llamo Isaac. Vengo porque '
+        - Me llamo Isaac. …están
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'estan pasando cosas muy raras '
+        - pasando… en el campo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - en el campo.
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - 'Garet: Tu no te enteras de '
+        - 'Garet: Tú no te enteras de'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'nada o que te pasa. La bicha '
+        - nada, ¿o qué te pasa? La Bicha
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - del speed pretende llenar
+        - del Speed pretende llenar
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1011,7 +1006,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Nadia: Estamos aqui para '
+        - 'Nadia: Estamos aquí para'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1021,17 +1016,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Yuffie: Pero solo somos tres '
+        - 'Yuffie: …necesitamos a otro'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'y para viajar a Xon '
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - necesitamos a otro mas.
+        - más.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1046,7 +1036,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'está la bicha del speed, pero '
+        - 'está la Bicha del Speed, pero '
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1071,17 +1061,17 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Por probar que tal nos va no '
+        - Por probar qué tal nos va no
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'perdemos nada. Ademas, no '
+        - perdemos nada. Además, no
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'tenemos otra opción asi que '
+        - tenemos otra opción, así que
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1091,12 +1081,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Garet: Pues unamonos cuanto '
+        - 'Garet: Pues unámonos cuanto'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'antes para iniciar el viaje. '
+        - antes para iniciar el viaje.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1106,12 +1096,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Garet, Nadia y Yuffie se '
+        - Garet, Nadia y Yuffie se
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - unieron al equipo
+        - unieron al equipo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1129,12 +1119,12 @@ events:
         code: 106
       - __class: RPG::EventCommand
         parameters:
-        - 'Nadia: ¿Que ha sido eso?'
+        - 'Nadia: ¿Qué ha sido eso?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Vayamos a ver'
+        - 'Isaac: Vayamos a ver.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

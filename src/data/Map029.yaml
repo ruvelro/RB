@@ -436,17 +436,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Aqui yace Federico Branigans.
+        - Aquí yace… Se ruega que no se
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Se ruega que no se saque de '
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - aquí esta tumba.
+        - saque de aquí esta tumba.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

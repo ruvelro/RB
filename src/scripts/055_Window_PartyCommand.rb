@@ -10,7 +10,7 @@ class Window_PartyCommand < Window_Selectable
         self.contents.font.name = $fontface
     self.contents.font.size = $fontsize
     self.back_opacity = 160
-    @commands = ["Combatir", "Escapar"]
+    @commands = ["Combatir", "Huir"]
     @item_max = 2
     @column_max = 2
     draw_item(0, normal_color)

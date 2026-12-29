@@ -33,3 +33,25 @@ Nada de esto se ha probado todavía ejecutando el juego: son cambios comprobados
 - `Map040/EV008`: el cofre de las Espadas Speed sigue ahí; avisa de lo que es.
 - `Map040/EV001`: desactivaría el guardado en la torre, pero nunca se ejecuta. Se deja como está: en la torre se puede guardar desde el menú.
 - `Map005/EV009`: el mendigo da 200 netos; coincide con «toma el doble de lo recibido».
+
+## Fase 4 — Textos
+
+### Hecho
+- **Diálogos:** aplicadas 166 de las 175 sustituciones literales de [CORRECCIONES_TEXTOS.md](CORRECCIONES_TEXTOS.md) de forma automática (250 cuadros) y el resto a mano (`tools/migrations/fase4_textos.rb`, `fase4b_textos.rb`, `fase4c_textos.rb`).
+- **Acertijo de `Map033`:** queda con un solo hueco («LE / LA VOY A DAR DOS HOSTIAS CUANDO LA VEA CON MI NOVIO»). «LE» es ahora la respuesta correcta de verdad.
+- **Vocabulario unificado:** «Bicha del Speed», «Torre del Speed», «Bicha de Agua / de Tierra / de Fuego», «Rey Matusalén», «Sí / No», «hostia».
+- **Base de datos:** nombres y descripciones de habilidades, objetos, armas, armaduras y enemigos; espacios sobrantes; términos del sistema.
+- **Nombres de mapa:** tildes, espacios, «Cueva bicha tierra final» (el 35 se llamaba como la de agua), «Cueva bicha fuego P3b» (el 19 repetía nombre).
+- **Scripts:** «¡Fallo!», «Huir» en los tres sitios, «¡Sube de nivel!», «EXP», «En posesión», «Pantalla completa», textos del casino y de los créditos, la flecha rota de la subida de nivel, `×` en las tiendas.
+
+### Pendiente (decisión tuya)
+Las filas marcadas con ❓ en `CORRECCIONES_TEXTOS.md` no se han tocado:
+- **Moneda:** siguen conviviendo «gil», «monedas» y «Ansia».
+- **Localismos y frases dudosas:** «Ja te pudras», «Pos», «coguta terronera», «Vaisos», «La Visi», «¿Qué es esto uno?», «Qué susto más caja», «Es un pudiendo y no», «Té bueno», «UN UFO».
+- **Nombres:** «Federico Branigans» / «Obranigans»; «Fegarur y El Padrino» / «Fegarur y El Padrino»; armas «Espada Bronce» o «Espada de Bronce»; «Perro Tricabazo»; habilidades con nombres a medio traducir (*Regu*, *Sanda*, *Akusu*…), «Blink», «Sidewinder».
+- **Descripciones que no coinciden con el efecto** (Poción Regenerativa, Cola de Fénix, Cura ++, Anillo Agua): van en la fase 6.
+
+### No hecho
+- **Nombre de quien habla en todos los cuadros:** hay que saber quién dice cada frase; no se puede deducir de los datos.
+- **Fuente libre y proporcional:** sigue Lucida Console (más Tahoma y Arial en menús). Cambiarla obliga a recolocar todos los diálogos, que están partidos a 30 caracteres.
+- **Módulo único de vocabulario para los scripts** y el «CRITICAL» que dibuja el motor.

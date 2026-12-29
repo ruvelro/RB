@@ -13,7 +13,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Encontraste pocion x1
+        - Obtienes una Poción.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -231,22 +231,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Hay que ver como se ha '
+        - 'Isaac: Hay que ver cómo se ha'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'puesto en un momento. '
+        - puesto en un momento.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Sera mejor que descanse.
+        - Será mejor que descanse.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¿Que es eso de ahi?"
+        - "¿Qué es eso de ahí?"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -256,7 +256,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Voy a ver
+        - Voy a ver.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -337,12 +337,12 @@ events:
         code: 301
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: !!!QUE ERA ESO¡¡¡'
+        - 'Isaac: ¡¡¡QUÉ ERA ESO!!!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Mmm algo pasa.'
+        - 'Isaac: Mmm… algo pasa.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -455,7 +455,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Como llueve
+        - Cómo llueve…
         indent: 0
         code: 101
       - __class: RPG::EventCommand

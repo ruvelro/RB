@@ -143,12 +143,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Nuerte y destrucción a los
+        - Muerte y destrucción a los
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - herejes
+        - herejes.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

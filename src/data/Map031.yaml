@@ -245,12 +245,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'CÓMO SE DIRÍA: LE / LO TIENES '
+        - "¿CÓMO SE DIRÍA? LE / LO TIENES"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'QUE ACERTAR: '
+        - QUE ACERTAR.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

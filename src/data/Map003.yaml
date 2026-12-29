@@ -15,17 +15,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Norte: A la alberca '
+        - 'Norte: a la alberca'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Este:  A las Bichas raras'
+        - 'Este:  a las bichas raras'
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Sur:   Al puerto (cerrado)'
+        - 'Sur:   al puerto (cerrado)'
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -283,7 +283,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Pos eso seria irreal.
+        - Pos eso sería irreal.
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -572,7 +572,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - PERO ERES TONTO, EN COBOS NO
+        - "¿PERO ERES TONTO? EN COBOS NO"
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -825,7 +825,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Esta cerrado
+        - Está cerrado.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -884,7 +884,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Tomoko: A ti que te importa.'
+        - 'Tomoko: ¿A ti qué te importa?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -894,7 +894,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Tomoko: ¿Y a mi qué?'
+        - 'Tomoko: ¿Y a mí qué?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -909,22 +909,22 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Tomoko: Estás en Cobos. '
+        - 'Tomoko: Estás en Cobos. ¿Te'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - "¿Te cuento un secreto? Tengo "
+        - cuento un secreto? Tengo
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'planeado quemar este pueblo, '
+        - "…quemar este pueblo. ¿Te"
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¿Te apuntas?"
+        - apuntas?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -957,12 +957,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'COBOS! ESTE ES EL PUEBLO DE '
+        - COBOS! ESTE ES EL PUEBLO DE
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - MI COLEGA RUVELRO, VAS A COBRAR.
+        - MI COLEGA RUVELRO. VAS A COBRAR.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1443,27 +1443,27 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Tomoko: AHHHH, Qué daño me '
+        - 'Tomoko: ¡AHHHH, qué daño me'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'has hecho. Me voy a cagar en '
+        - has hecho! Me voy a cagar en
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Cobos. '
+        - Cobos.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: ¡A QUE TE GANAS OTRAS '
+        - 'Isaac: ¡A QUE TE GANAS OTRAS'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 2 OSTIAS!
+        - 2 HOSTIAS!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1488,12 +1488,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Mmm... "Benito Camela" '
+        - 'Isaac: Mmm… "Benito Camela".'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Tengo una idea. Te vas a '
+        - Tengo una idea. Te vas a
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1503,12 +1503,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Vamos a quemar '
+        - "¿Vamos a quemar"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - '"Benito Camela"'
+        - '"Benito Camela"?'
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1619,17 +1619,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Tomoko: NOOOO "Benito Camela"'
+        - 'Tomoko: ¡NOOOO, "Benito'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - ''
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - Esta te la guardo...
+        - Camela"! Esta te la guardo...
         indent: 0
         code: 401
       - __class: RPG::EventCommand

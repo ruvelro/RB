@@ -229,7 +229,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Banzo: Ey tu, ¿quieres una '
+        - 'Banzo: Ey, tú, ¿quieres una'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -252,7 +252,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Ok, Son 1000000 de monedas
+        - Ok, son 1 000 000 de monedas.
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -300,7 +300,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - No seras maricón, ¿¿no??
+        - No serás maricón, ¿no?
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -589,7 +589,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Keko: Oye, cuál es la mia...'
+        - 'Keko: Oye, ¿cuál es la mía…?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -808,12 +808,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Galorna: Joder con las gemelas'
+        - 'Galorna: Joder con las gemelas.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Tienen buen azote, ¿ehhh?
+        - Tienen buen azote, ¿eh?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -869,7 +869,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Ilvara: WOW! Qué facil es '
+        - 'Ilvara: ¡Guau! Qué fácil es'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -988,7 +988,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Monela: Esta yeli no va a '
+        - 'Monela: Esta Yeli no va a'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1259,12 +1259,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Anka: Esque quiero tanto a '
+        - 'Anka: Es que quiero tanto a'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Farko...
+        - Farko…
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1319,12 +1319,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Yeli: Caguen todo, '
+        - 'Yeli: Cawen todo,'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - he perdido todo mi dinero
+        - he perdido todo mi dinero.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

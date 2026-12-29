@@ -1243,12 +1243,12 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Buf, esto me va a '
+        - 'Isaac: Buf, esto me va a'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - costar quemarlo .
+        - costar quemarlo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

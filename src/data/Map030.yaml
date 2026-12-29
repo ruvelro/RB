@@ -13,12 +13,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Ritz: Hola, muy buenas.¿Qué '
+        - 'Ritz: Hola, muy buenas. ¿Qué'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'haceis vosotros aquí? '
+        - hacéis vosotros aquí?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -58,7 +58,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'ostias que te tragas 5 higos '
+        - hostias que te tragas 5 higos
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -73,12 +73,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Vale, buen royo.'
+        - 'Isaac: Vale, buen rollo.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Ritz se unio al equipo
+        - Ritz se unió al equipo.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1711,17 +1711,12 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - 'AHHHHHH! Me ha dado en los '
+        - AHHHHHH! Me ha dado en los
         indent: 2
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - morros.
-        indent: 2
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - "(-555hp)"
+        - morros. (-555 PV)
         indent: 2
         code: 401
       - __class: RPG::EventCommand

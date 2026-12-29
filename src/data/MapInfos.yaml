@@ -18,7 +18,7 @@
 38:
   __class: RPG::MapInfo
   scroll_x: 630
-  name: 'Torre de speed '
+  name: Torre del Speed
   expanded: false
   order: 41
   scroll_y: 924
@@ -26,7 +26,7 @@
 5:
   __class: RPG::MapInfo
   scroll_x: 425
-  name: 'Ciudad '
+  name: Ciudad
   expanded: false
   order: 5
   scroll_y: 604
@@ -34,7 +34,7 @@
 16:
   __class: RPG::MapInfo
   scroll_x: 320
-  name: 'Fuerte exterior '
+  name: Fuerte exterior
   expanded: false
   order: 10
   scroll_y: 240
@@ -42,7 +42,7 @@
 27:
   __class: RPG::MapInfo
   scroll_x: 320
-  name: " Cueva bicha fuego final"
+  name: Cueva bicha fuego final
   expanded: false
   order: 38
   scroll_y: 240
@@ -154,7 +154,7 @@
 1:
   __class: RPG::MapInfo
   scroll_x: 400
-  name: 'Rio '
+  name: Río
   expanded: false
   order: 1
   scroll_y: 320
@@ -186,7 +186,7 @@
 62:
   __class: RPG::MapInfo
   scroll_x: 400
-  name: 'Rio '
+  name: Río
   expanded: false
   order: 4
   scroll_y: 320
@@ -210,7 +210,7 @@
 7:
   __class: RPG::MapInfo
   scroll_x: 320
-  name: Reunion
+  name: Reunión
   expanded: false
   order: 7
   scroll_y: 240
@@ -226,7 +226,7 @@
 29:
   __class: RPG::MapInfo
   scroll_x: 526
-  name: 'Entrada Bicha tierra '
+  name: Entrada bicha tierra
   expanded: false
   order: 20
   scroll_y: 320
@@ -266,7 +266,7 @@
 35:
   __class: RPG::MapInfo
   scroll_x: 320
-  name: " Cueva bicha agua final"
+  name: Cueva bicha tierra final
   expanded: false
   order: 26
   scroll_y: 240
@@ -306,7 +306,7 @@
 8:
   __class: RPG::MapInfo
   scroll_x: 758
-  name: '"Benito Camela" '
+  name: '"Benito Camela"'
   expanded: false
   order: 30
   scroll_y: 357
@@ -314,7 +314,7 @@
 19:
   __class: RPG::MapInfo
   scroll_x: 320
-  name: Cueva bicha fuego P3
+  name: Cueva bicha fuego P3b
   expanded: true
   order: 37
   scroll_y: 240
@@ -346,7 +346,7 @@
 14:
   __class: RPG::MapInfo
   scroll_x: 425
-  name: " viaje a XON "
+  name: Viaje a Xon
   expanded: false
   order: 8
   scroll_y: 356
@@ -362,7 +362,7 @@
 3:
   __class: RPG::MapInfo
   scroll_x: 425
-  name: 'Pueblo Cobos '
+  name: Pueblo Cobos
   expanded: false
   order: 29
   scroll_y: 764
@@ -386,7 +386,7 @@
 9:
   __class: RPG::MapInfo
   scroll_x: 320
-  name: 'Alberca '
+  name: Alberca
   expanded: false
   order: 31
   scroll_y: 240
@@ -394,7 +394,7 @@
 20:
   __class: RPG::MapInfo
   scroll_x: 480
-  name: 'A por la bicha '
+  name: A por la bicha
   expanded: false
   order: 13
   scroll_y: 320
@@ -410,7 +410,7 @@
 59:
   __class: RPG::MapInfo
   scroll_x: 425
-  name: 'Torre de speed '
+  name: Torre del Speed
   expanded: false
   order: 61
   scroll_y: 1020
@@ -426,7 +426,7 @@
 37:
   __class: RPG::MapInfo
   scroll_x: 425
-  name: 'Hacia la playa '
+  name: Hacia la playa
   expanded: false
   order: 27
   scroll_y: 1114
@@ -434,7 +434,7 @@
 4:
   __class: RPG::MapInfo
   scroll_x: 400
-  name: 'Rio '
+  name: Río
   expanded: true
   order: 3
   scroll_y: 320
@@ -442,7 +442,7 @@
 15:
   __class: RPG::MapInfo
   scroll_x: 1174
-  name: 'Cienaga '
+  name: Ciénaga
   expanded: false
   order: 9
   scroll_y: 924
@@ -450,7 +450,7 @@
 26:
   __class: RPG::MapInfo
   scroll_x: 320
-  name: " Cueva bicha agua final"
+  name: Cueva bicha agua final
   expanded: false
   order: 19
   scroll_y: 240

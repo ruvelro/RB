@@ -54,7 +54,7 @@ events:
         code: 338
       - __class: RPG::EventCommand
         parameters:
-        - Pierdes 10 pv
+        - Pierdes 10 PV.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -75,7 +75,7 @@ events:
         code: 106
       - __class: RPG::EventCommand
         parameters:
-        - Joder, ya no morderá mas.
+        - Joder, ya no morderá más.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -293,47 +293,47 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Oye, ¿Que es eso?'
+        - 'Isaac: Oye, ¿qué es eso?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Narda: Esto es una mula-yeli'
+        - 'Narda: Esto es una mula Yeli,'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Una especie en peligro de '
+        - una especie en peligro de
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - extincion que solo sabe deir
+        - extinción que solo sabe decir
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - '"Cawen todo"'
+        - '"Cawen todo".'
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Narda: Oye, mira a ver si '
+        - 'Narda: Oye, mira a ver si'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'encuentras a Tago B, Que se '
+        - encuentras a Tago B, que se
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - fue hace un rato con la cabra de
+        - fue hace un rato con la cabra
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - la legión y no a vuelto.
+        - de la Legión y no ha vuelto.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -387,22 +387,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Narda: Oye, mira a ver si '
+        - 'Narda: Oye, mira a ver si'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'encuentras a Tago B, que se '
+        - encuentras a Tago B, que se
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - fue hace un rato con la cabra de
+        - fue hace un rato con la cabra
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - la legión y no a vuelto.
+        - de la legión y no a vuelto.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -723,17 +723,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Por fin a salvo. '
+        - 'Isaac: Por fin a salvo.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - "¿donde estoy?"
+        - "¿Dónde estoy?"
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - No habia estado aqui antes.
+        - No había estado aquí antes.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -743,12 +743,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Deberia echar un '
+        - 'Isaac: Debería echar un'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - vistazo a ver que pasa.
+        - vistazo a ver qué pasa.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -851,12 +851,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Garet: AQUI VIENEN'
+        - 'Garet: ¡AQUÍ VIENEN!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Nadia: Isaac, no nos falles'
+        - 'Nadia: Isaac, no nos falles.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -866,7 +866,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Yuffie: Isaac, se dice LOS'
+        - 'Yuffie: Isaac, se dice LOS.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -885,7 +885,7 @@ events:
         code: 301
       - __class: RPG::EventCommand
         parameters:
-        - 'Nadia: esto no se acaba. '
+        - 'Nadia: Esto no se acaba.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1283,7 +1283,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Encontraste pocion x2
+        - Obtienes 2 Pociones.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1446,12 +1446,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Rapido, la reunion va a '
+        - Rápido, la reunión va a
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - empezar en la biblioteca
+        - empezar en la biblioteca.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1584,12 +1584,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Zoofilia
+        - zoofilia.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Oye, ¿Quieres que haga'
+        - 'Isaac: Oye, ¿quieres que haga'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1599,17 +1599,17 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Tago B: Anda, deja el '
+        - 'Tago B: Anda, deja el'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - cachondeo que llamo a Chuki y
+        - cachondeo, que llamo a Chuki y
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - te mata
+        - te mata.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1729,12 +1729,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Encontraste pocion '
+        - Obtienes una
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - regenerativa x1
+        - Poción Regenerativa.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1897,22 +1897,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Por favor dame 200 monedas '
+        - Por favor, dame 200 monedas
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - para, para...
+        - para, para…
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - A TI NO TE INTERESA PARA QUE
+        - "¡A TI NO TE INTERESA PARA QUÉ!"
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - - Si
+        - - Sí
           - 'No'
         - 2
         indent: 0
@@ -1920,17 +1920,17 @@ events:
       - __class: RPG::EventCommand
         parameters:
         - 0
-        - Si
+        - Sí
         indent: 0
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - 'Gracias por tu generosidad. '
+        - Gracias por tu generosidad.
         indent: 1
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - toma el doble de lo recibido
+        - Toma el doble de lo recibido.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
@@ -1957,9 +1957,14 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Pobre te robó 200 monedas
+        - El pobre te ha robado 200
         indent: 1
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - monedas.
+        indent: 1
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 1
@@ -1977,7 +1982,7 @@ events:
         code: 404
       - __class: RPG::EventCommand
         parameters:
-        - ADIOS, Me voy a pillar SPEED
+        - ADIÓS, me voy a pillar SPEED.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2355,7 +2360,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Ahhh, ahora esta mejor
+        - Ahhh, ahora está mejor.
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2410,12 +2415,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Mirale a este cabrón, este '
+        - 'Mírale a este cabrón: este'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'se ha muerto por '
+        - se ha muerto por
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2480,7 +2485,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Cerrado por el momento
+        - Cerrado por el momento.
         indent: 0
         code: 101
       - __class: RPG::EventCommand

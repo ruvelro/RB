@@ -29,7 +29,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: ¿quién eres tu?'
+        - 'Isaac: ¿Quién eres tú?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -90,12 +90,12 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - 'SOY LA BICHA DE FUEGO, '
+        - SOY LA BICHA DE FUEGO,
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - GILIPOLLAS
+        - GILIPOLLAS.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

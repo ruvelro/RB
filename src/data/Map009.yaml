@@ -78,7 +78,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Esta vacio
+        - Está vacío.
         indent: 0
         code: 101
       - __class: RPG::EventCommand

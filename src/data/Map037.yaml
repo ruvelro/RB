@@ -33,7 +33,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Ostis qué feo eres. Mejor no.
+        - Ostis, qué feo eres. Mejor no.
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -110,12 +110,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'En esta playa hay algo raro '
+        - En esta playa …que no sé qué
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - que no se qué es...
+        - es…
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -240,7 +240,7 @@ events:
         code: 125
       - __class: RPG::EventCommand
         parameters:
-        - Recuperaste toda la vida.
+        - "…la vida.."
         indent: 2
         code: 101
       - __class: RPG::EventCommand
@@ -559,7 +559,7 @@ events:
         code: 125
       - __class: RPG::EventCommand
         parameters:
-        - Recuperaste toda la vida.
+        - "…la vida.."
         indent: 2
         code: 101
       - __class: RPG::EventCommand
@@ -662,12 +662,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Aquí se esta muy bien. tengo '
+        - Aquí se está muy bien. Tengo
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - el agua por los co...
+        - el agua por los co…
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -677,7 +677,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - MAMÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁAÁÁÁÁ
+        - MAMÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁ
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -775,7 +775,7 @@ events:
         code: 601
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Mmm. Qué estatua mas '
+        - 'Isaac: Mmm. Qué estatua más'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -1037,12 +1037,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Gracias Isaac, por favor, '
+        - Gracias, Isaac. Por favor,
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - acompañanos a nuestra casa.
+        - acompáñanos a nuestra casa.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
@@ -1065,7 +1065,7 @@ events:
         code: 603
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: Mmm. Qué estatua mas '
+        - 'Isaac: Mmm. Qué estatua más'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -1327,17 +1327,17 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Eres una puta mierda de '
+        - Eres una puta mierda de
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'soldado. Puedes venir a '
+        - soldado. Puedes venir a
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - nuestra a recuperarten
+        - nuestra casa a recuperarte.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
@@ -1529,7 +1529,7 @@ events:
         code: 125
       - __class: RPG::EventCommand
         parameters:
-        - Recuperaste toda la vida.
+        - "…la vida.."
         indent: 2
         code: 101
       - __class: RPG::EventCommand
@@ -1790,12 +1790,12 @@ events:
         code: 224
       - __class: RPG::EventCommand
         parameters:
-        - OHHHHH si. Que bien. Espero
+        - OHHHHH, sí. Qué bien. Espero
         indent: 2
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - verte pronto
+        - verte pronto.
         indent: 2
         code: 401
       - __class: RPG::EventCommand
@@ -1812,7 +1812,7 @@ events:
         code: 125
       - __class: RPG::EventCommand
         parameters:
-        - Recuperaste toda la vida
+        - "…la vida."
         indent: 2
         code: 101
       - __class: RPG::EventCommand
@@ -1848,12 +1848,12 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - 'Marcha de aqui o llamo al '
+        - Marcha de aquí o llamo al
         indent: 1
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - chulo
+        - chulo.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
@@ -1922,7 +1922,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Oye tu, ¿te quieres juntar?
+        - Oye, tú, ¿te quieres juntar?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
