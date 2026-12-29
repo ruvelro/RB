@@ -96,6 +96,13 @@ class Scene_Menu
       @window_location.back_opacity = @window_opacity[1]
       end
    #End of Show Player Location
+
+   # Dinero: el anillo sustituyó al menú de serie y lo dejó sin él
+   @gold_window = Window_Gold.new
+   @gold_window.x = @window_position[0]
+   @gold_window.y = 480 - 64 - @window_position[1]
+   @gold_window.opacity = @window_opacity[0]
+   @gold_window.back_opacity = @window_opacity[1]
    
    # ƒXƒvƒ‰ƒCƒgƒZƒbƒg‚ðì¬
    @spriteset = Spriteset_Map.new
@@ -149,6 +156,7 @@ class Scene_Menu
    if @show_location_window==true 
    @window_location.dispose
    end
+   @gold_window.dispose
    @command_window.dispose
    @status_window.dispose
  end

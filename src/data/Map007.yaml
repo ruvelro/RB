@@ -966,160 +966,153 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 6
-        - -1
-        - 4
-        indent: 0
-        code: 111
-      - __class: RPG::EventCommand
-        parameters:
         - 'Ya estamos todos. '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - "¿Tu quien eres?"
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Me llamo Isaac. Vengo porque '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'estan pasando cosas muy raras '
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - en el campo.
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Garet: Tu no te enteras de '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'nada o que te pasa. La bicha '
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - del speed pretende llenar
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - el mundo de speed.
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Nadia: Estamos aqui para '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - evitarlo.
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Yuffie: Pero solo somos tres '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'y para viajar a Xon '
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - necesitamos a otro mas.
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Isaac: ¿XON?'
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'Garet: Xon es el mundo donde '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'está la bicha del speed, pero '
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'para llegar a ella hay que '
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - derrotar a las demás bichas.
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Isaac: Yo soy un buen '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - guerrero.
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Por probar que tal nos va no '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'perdemos nada. Ademas, no '
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'tenemos otra opción asi que '
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - vale.
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Garet: Pues unamonos cuanto '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'antes para iniciar el viaje. '
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Todos: Muy bien.'
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'Garet, Nadia y Yuffie se '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - unieron al equipo
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
@@ -1127,89 +1120,73 @@ events:
           volume: 100
           name: 050-Explosion03
           pitch: 150
-        indent: 1
+        indent: 0
         code: 250
       - __class: RPG::EventCommand
         parameters:
         - 20
-        indent: 1
+        indent: 0
         code: 106
       - __class: RPG::EventCommand
         parameters:
         - 'Nadia: ¿Que ha sido eso?'
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'Isaac: Vayamos a ver'
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'Yuffie: Luego vendremos a la '
-        indent: 1
+        indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - 'chimenea para empezar el '
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - viaje.
-        indent: 1
+        indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 0
         - 0
         - 1000
-        indent: 1
+        indent: 0
         code: 125
       - __class: RPG::EventCommand
         parameters:
         - 2
         - 0
         - 1
-        indent: 1
+        indent: 0
         code: 129
       - __class: RPG::EventCommand
         parameters:
         - 3
         - 0
         - 1
-        indent: 1
+        indent: 0
         code: 129
       - __class: RPG::EventCommand
         parameters:
         - 4
         - 0
         - 1
-        indent: 1
+        indent: 0
         code: 129
       - __class: RPG::EventCommand
         parameters:
         - 9
         - 9
         - 0
-        indent: 1
+        indent: 0
         code: 121
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 411
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 1
-        code: 0
-      - __class: RPG::EventCommand
-        parameters: []
-        indent: 0
-        code: 412
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1235,7 +1212,7 @@ events:
           code: 0
         skippable: false
         repeat: true
-      trigger: 0
+      trigger: 1
       step_anime: false
       move_frequency: 3
       always_on_top: false

@@ -116,13 +116,24 @@ module RXData
 
   def unpack_scripts(rxdata, dir)
     FileUtils.mkdir_p(dir)
+    index_path = File.join(dir, '_scripts.yaml')
+    # Un script que ya tiene fichero lo conserva (se le reconoce por su id), para
+    # que borrar o insertar uno no cambie el nombre de todos los que van detrás.
+    known = File.exist?(index_path) ? YAML.safe_load(File.read(index_path, encoding: 'UTF-8')).to_h { |e| [e['id'], e['file']] } : {}
+    taken = known.values
     index = load_file(rxdata).each_with_index.map do |(id, title, code), i|
       title = title.dup.force_encoding('UTF-8')
-      file = script_filename(i, title)
+      file = known[id]
+      unless file
+        file = script_filename(i, title)
+        file = file.sub(/\.rb\z/, "_#{id}.rb") if taken.include?(file)
+        taken << file
+      end
       File.binwrite(File.join(dir, file), Zlib::Inflate.inflate(code))
       { 'id' => id, 'title' => title, 'file' => file }
     end
-    File.write(File.join(dir, '_scripts.yaml'), YAML.dump(index))
+    (Dir[File.join(dir, '*.rb')].map { |f| File.basename(f) } - index.map { |e| e['file'] }).each { |f| File.delete(File.join(dir, f)) }
+    File.write(index_path, YAML.dump(index))
     index.size
   end
 

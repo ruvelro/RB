@@ -179,15 +179,6 @@
 - id: 74315432
   title: Window_DebugRight
   file: '059_Window_DebugRight.rb'
-- id: 33024559
-  title: "** Window_LevelUp"
-  file: 060_Window_LevelUp.rb
-- id: 7949002
-  title: "** Window_EXP"
-  file: 061_Window_EXP.rb
-- id: 60164099
-  title: "** Window_Money_Items"
-  file: 062_Window_Money_Items.rb
 - id: 15695525
   title: Arrow_Base
   file: 063_Arrow_Base.rb
@@ -224,9 +215,6 @@
 - id: 29223633
   title: Scene_Map
   file: 074_Scene_Map.rb
-- id: 95355584
-  title: Scene_Menu
-  file: 075_Scene_Menu.rb
 - id: 21041870
   title: Scene_Item
   file: 076_Scene_Item.rb
@@ -278,12 +266,6 @@
 - id: 65064231
   title: Escenas primeras
   file: '092_Escenas_primeras.rb'
-- id: 39703254
-  title: Day Night System
-  file: '093_Day_Night_System.rb'
-- id: 67902072
-  title: KCG_Module
-  file: '094_KCG_Module.rb'
 - id: 78683394
   title: FFVII credits Opening
   file: '095_FFVII_credits_Opening.rb'
@@ -293,9 +275,6 @@
 - id: 91544792
   title: Scene_Roulette
   file: '097_Scene_Roulette.rb'
-- id: 56987621
-  title: Window_Money
-  file: '098_Window_Money.rb'
 - id: 39530567
   title: Window_table3
   file: '099_Window_table3.rb'

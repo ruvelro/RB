@@ -7,7 +7,7 @@ end
 
 def main
   $game_system.bgm_memorize
-  Audio.bgm_play("Audio/BGM/001-battle01", 100, 100)
+  Audio.bgm_play("Audio/BGM/001-Battle01", 100, 100)
   @help_window = Window_Help.new
   @table_window = Window_Table3.new
   @table_window.active = false
@@ -130,11 +130,19 @@ end
 
 def update_table
   if Input.trigger?(Input::B)
+    # cancelar vuelve a las apuestas (antes saltaba a una casilla vacía)
     $game_system.se_play($data_system.cancel_se)
-    @table_window.index = 5
+    @table_window.active = false
+    @bet_window.active = true
     return
   end
   if Input.trigger?(Input::C)
+    # las casillas 2 y 5 del tablero están vacías: no se puede apostar en ellas
+    if @table_window.index == 2 or @table_window.index == 5
+      $game_system.se_play($data_system.buzzer_se)
+      return
+    end
+    $game_system.se_play($data_system.decision_se)
     
     if @table_window.index == 0
       for i in 1...19
@@ -216,6 +224,8 @@ def update_yesno
   if Input.trigger?(Input::B)
     $game_system.se_play($data_system.cancel_se)
     $scene = Scene_Map.new
+    Audio.bgm_stop
+    $game_system.bgm_restore
     return
   end
   if Input.trigger?(Input::C)

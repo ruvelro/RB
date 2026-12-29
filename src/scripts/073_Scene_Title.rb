@@ -125,11 +125,17 @@ end
 #--------------------------------------------------------------------------
 def command_fullscreen
 $game_system.se_play($data_system.decision_se)
-$showm = Win32API.new 'user32', 'keybd_event', %w(l l l l), ''
-$showm.call(18,0,0,0)
-$showm.call(13,0,0,0)
-$showm.call(13,0,2,0)
-$showm.call(18,0,2,0)
+if Graphics.respond_to?(:fullscreen=)
+  # mkxp-z y derivados
+  Graphics.fullscreen = !Graphics.fullscreen
+else
+  # RGSS original (solo Windows): simula Alt+Intro
+  showm = Win32API.new 'user32', 'keybd_event', %w(l l l l), ''
+  showm.call(18,0,0,0)
+  showm.call(13,0,0,0)
+  showm.call(13,0,2,0)
+  showm.call(18,0,2,0)
+end
 end
 #---------------------------------
 def battle_test

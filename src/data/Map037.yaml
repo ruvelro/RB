@@ -194,10 +194,17 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
+        - 7
+        - 500
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
         - 9
         - 5
         - 10
-        indent: 1
+        indent: 2
         code: 225
       - __class: RPG::EventCommand
         parameters:
@@ -207,35 +214,56 @@ events:
           - 0
           - 255
         - 20
-        indent: 1
+        indent: 2
         code: 224
       - __class: RPG::EventCommand
         parameters:
         - OHHHHH sí. Qué bien. Espero
-        indent: 1
+        indent: 2
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - verte pronto.
-        indent: 1
+        indent: 2
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 0
-        indent: 1
+        indent: 2
         code: 314
       - __class: RPG::EventCommand
         parameters:
         - 1
         - 0
         - 500
-        indent: 1
+        indent: 2
         code: 125
       - __class: RPG::EventCommand
         parameters:
         - Recuperaste toda la vida.
-        indent: 1
+        indent: 2
         code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - No tienes dinero.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
       - __class: RPG::EventCommand
         parameters: []
         indent: 1
@@ -434,7 +462,7 @@ events:
           code: 0
         skippable: false
         repeat: true
-      trigger: 3
+      trigger: 0
       step_anime: false
       move_frequency: 6
       always_on_top: true
@@ -485,10 +513,17 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
+        - 7
+        - 500
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
         - 9
         - 5
         - 10
-        indent: 1
+        indent: 2
         code: 225
       - __class: RPG::EventCommand
         parameters:
@@ -498,35 +533,56 @@ events:
           - 0
           - 255
         - 20
-        indent: 1
+        indent: 2
         code: 224
       - __class: RPG::EventCommand
         parameters:
         - OHHHHH sí. Qué bien. Espero
-        indent: 1
+        indent: 2
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - verte pronto.
-        indent: 1
+        indent: 2
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 0
-        indent: 1
+        indent: 2
         code: 314
       - __class: RPG::EventCommand
         parameters:
         - 1
         - 0
         - 500
-        indent: 1
+        indent: 2
         code: 125
       - __class: RPG::EventCommand
         parameters:
         - Recuperaste toda la vida.
-        indent: 1
+        indent: 2
         code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - No tienes dinero.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
       - __class: RPG::EventCommand
         parameters: []
         indent: 1
@@ -1377,7 +1433,7 @@ events:
           code: 0
         skippable: false
         repeat: true
-      trigger: 3
+      trigger: 0
       step_anime: false
       move_frequency: 6
       always_on_top: true
@@ -1427,10 +1483,17 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
+        - 7
+        - 500
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
         - 9
         - 5
         - 10
-        indent: 1
+        indent: 2
         code: 225
       - __class: RPG::EventCommand
         parameters:
@@ -1440,35 +1503,56 @@ events:
           - 0
           - 255
         - 20
-        indent: 1
+        indent: 2
         code: 224
       - __class: RPG::EventCommand
         parameters:
         - OHHHHH sí. Qué bien. Espero
-        indent: 1
+        indent: 2
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - verte pronto.
-        indent: 1
+        indent: 2
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 0
-        indent: 1
+        indent: 2
         code: 314
       - __class: RPG::EventCommand
         parameters:
         - 1
         - 0
         - 500
-        indent: 1
+        indent: 2
         code: 125
       - __class: RPG::EventCommand
         parameters:
         - Recuperaste toda la vida.
-        indent: 1
+        indent: 2
         code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - No tienes dinero.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
       - __class: RPG::EventCommand
         parameters: []
         indent: 1
@@ -1632,7 +1716,7 @@ events:
           code: 0
         skippable: false
         repeat: true
-      trigger: 3
+      trigger: 0
       step_anime: false
       move_frequency: 6
       graphic:
@@ -1682,10 +1766,17 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
+        - 7
+        - 500
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
         - 9
         - 5
         - 10
-        indent: 1
+        indent: 2
         code: 225
       - __class: RPG::EventCommand
         parameters:
@@ -1695,35 +1786,56 @@ events:
           - 0
           - 255
         - 20
-        indent: 1
+        indent: 2
         code: 224
       - __class: RPG::EventCommand
         parameters:
         - OHHHHH si. Que bien. Espero
-        indent: 1
+        indent: 2
         code: 101
       - __class: RPG::EventCommand
         parameters:
         - verte pronto
-        indent: 1
+        indent: 2
         code: 401
       - __class: RPG::EventCommand
         parameters:
         - 0
-        indent: 1
+        indent: 2
         code: 314
       - __class: RPG::EventCommand
         parameters:
         - 1
         - 0
         - 500
-        indent: 1
+        indent: 2
         code: 125
       - __class: RPG::EventCommand
         parameters:
         - Recuperaste toda la vida
-        indent: 1
+        indent: 2
         code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - No tienes dinero.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
       - __class: RPG::EventCommand
         parameters: []
         indent: 1
@@ -1933,7 +2045,7 @@ events:
           code: 0
         skippable: false
         repeat: true
-      trigger: 3
+      trigger: 0
       step_anime: false
       move_frequency: 6
       graphic:

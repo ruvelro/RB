@@ -62,6 +62,12 @@ events:
         indent: 0
         code: 122
       - __class: RPG::EventCommand
+        parameters:
+        - A
+        - 0
+        indent: 0
+        code: 123
+      - __class: RPG::EventCommand
         parameters: []
         indent: 0
         code: 0
@@ -117,9 +123,9 @@ events:
         switch1_id: 1
         switch1_valid: false
         variable_value: 5
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 2
-        variable_valid: true
+        variable_valid: false
         switch2_id: 1
       move_route:
         __class: RPG::MoveRoute
@@ -193,6 +199,12 @@ events:
         indent: 0
         code: 122
       - __class: RPG::EventCommand
+        parameters:
+        - A
+        - 0
+        indent: 0
+        code: 123
+      - __class: RPG::EventCommand
         parameters: []
         indent: 0
         code: 0
@@ -247,9 +259,9 @@ events:
         switch1_id: 1
         switch1_valid: false
         variable_value: 6
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 2
-        variable_valid: true
+        variable_valid: false
         switch2_id: 1
       direction_fix: false
       move_route:
@@ -679,6 +691,12 @@ events:
         indent: 0
         code: 122
       - __class: RPG::EventCommand
+        parameters:
+        - A
+        - 0
+        indent: 0
+        code: 123
+      - __class: RPG::EventCommand
         parameters: []
         indent: 0
         code: 0
@@ -733,9 +751,9 @@ events:
         switch1_id: 1
         switch1_valid: false
         variable_value: 4
-        self_switch_valid: false
+        self_switch_valid: true
         variable_id: 2
-        variable_valid: true
+        variable_valid: false
         switch2_id: 1
       move_route:
         __class: RPG::MoveRoute

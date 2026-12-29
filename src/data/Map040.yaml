@@ -35,9 +35,11 @@ events:
         indent: 0
         code: 122
       - __class: RPG::EventCommand
-        parameters: []
+        parameters:
+        - A
+        - 0
         indent: 0
-        code: 116
+        code: 123
       - __class: RPG::EventCommand
         parameters:
         - 3
@@ -128,6 +130,49 @@ events:
       walk_anime: true
       move_speed: 3
       through: true
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: true
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
     name: EV005
     "y": 6
     x: 14
@@ -1484,9 +1529,11 @@ events:
         indent: 0
         code: 301
       - __class: RPG::EventCommand
-        parameters: []
+        parameters:
+        - A
+        - 0
         indent: 0
-        code: 116
+        code: 123
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -1518,6 +1565,49 @@ events:
         __class: RPG::Event::Page::Graphic
         opacity: 255
         character_name: superzp1np
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      always_on_top: false
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      move_type: 0
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: true
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      direction_fix: false
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
         pattern: 0
         tile_id: 0
         direction: 2

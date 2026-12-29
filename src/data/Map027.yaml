@@ -245,6 +245,11 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
+        - 1
+        indent: 0
+        code: 134
+      - __class: RPG::EventCommand
+        parameters:
         - 0
         - 10
         - 16

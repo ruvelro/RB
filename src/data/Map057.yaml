@@ -1004,9 +1004,9 @@ events:
       - __class: RPG::EventCommand
         parameters:
         - 0
-        - 20
+        - 58
         - 10
-        - 14
+        - 12
         - 0
         - 0
         indent: 0

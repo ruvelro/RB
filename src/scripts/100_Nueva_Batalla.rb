@@ -3,99 +3,6 @@
 #------------------------------------------------------------------------------
 # Compiled By : MakirouAru
 #==============================================================================
-# ¥£¥ XRXS_BP 3. Ÿ—˜ŽžHP‰ñ•œ ver.1.01 ¥£¥
-# by fukuyama, ÷‰ë Ý“y
-
-# Battle_End_Recovery
-#
-# í“¬Œã‚Ì‰ñ•œˆ—ƒ‚ƒWƒ…[ƒ‹
-#
-# Request: stay
-# Script: fukuyama
-# Test: ƒmƒRƒmŽq
-#
-# URL: http://www4.big.or.jp/~fukuyama/rgss/Battle_End_Recovery.txt
-#
-
-module Battle_End_Recovery
-
-module Scene_Battle_Module
-
- # ‰ñ•œ—¦•Ï”‚ÌID
- @@recovery_rate_variable_id = nil
-
- # ‰ñ•œ—¦‚ÌŽæ“¾
- def battle_end_recovery_rate
-   if @@recovery_rate_variable_id.nil?
-     @@recovery_rate_variable_id =
-       $data_system.variables.index 'í“¬Œã‚Ì‰ñ•œ—¦'
-     if @@recovery_rate_variable_id.nil?
-       @@recovery_rate_variable_id = false
-     end
-   end
-   return 0 unless @@recovery_rate_variable_id
-   return $game_variables[@@recovery_rate_variable_id]
- end
-
- # í“¬Œã‚Ì‰ñ•œˆ—
- def battle_end_recovery
-
-   # ‰ñ•œ—¦
-   recovery_rate = battle_end_recovery_rate
-   
-   # ‰ñ•œ—¦•Ï”‚ª‚OˆÈŠO‚©‚ÂƒAƒNƒ^[‚ª¶‘¶‚µ‚Ä‚¢‚éê‡Aí“¬Œã‚Ì‰ñ•œˆ—‚ðs‚¤
-   if recovery_rate != 0 and not actor.dead?
-
-     # ƒp[ƒeƒB‚ÌƒAƒNƒ^[–ˆ‚Éƒ‹[ƒv
-     $game_party.actors.each do |actor|
-
-       # ‰ñ•œ—ÊŒvŽZ
-       recovery_hp = (actor.maxhp / 100.0 * recovery_rate).truncate
-       recovery_sp = (actor.maxsp / 100.0 * recovery_rate).truncate
-
-       # ŽÀÛ‚É‰ñ•œ
-       actor.hp += recovery_hp
-       actor.sp += recovery_sp
-
-       # ƒAƒjƒ[ƒVƒ‡ƒ“Ý’è
-       actor.damage = - recovery_hp
-       actor.damage_pop = true
-
-     end
-
-     # ƒXƒe[ƒ^ƒXƒEƒBƒ“ƒhƒE‚ðXV
-     @status_window.refresh
-
-   end
- end
-
-end # module Scene_Battle_Module
-end # module Battle_End_Recovery
-
-#------------------------------
-# í“¬ƒV[ƒ“‚ÌÄ’è‹`
-#------------------------------
-class Scene_Battle
-
-# Scene_Battle—pƒ‚ƒWƒ…[ƒ‹‚ðƒCƒ“ƒNƒ‹[ƒh
-include Battle_End_Recovery::Scene_Battle_Module
-
-# Œ³‚ÌƒtƒF[ƒY‚TŠJŽn‚É•Ê–¼‚ð‚Â‚¯‚é
-alias battle_end_recovery_original_start_phase5 start_phase5
-
-# ƒtƒF[ƒY‚TŠJŽn‚ðÄ’è‹`
-def start_phase5
-
- # í“¬Œã‚Ì‰ñ•œˆ—‚ðŒÄ‚Ño‚•
- battle_end_recovery
-
- # Œ³‚ÌƒtƒF[ƒY‚TŠJŽn‚ðŒÄ‚Ño‚•
- battle_end_recovery_original_start_phase5
-
-end
-end
-
-# Battle_End_Recovery
 # ¥£¥ XRXS_BP10. LEVEL UP!ƒEƒBƒ“ƒhƒE ¥£¥
 # by ÷‰ë Ý“y
 
@@ -179,7 +86,7 @@ attr_accessor :exp_gain_ban             # EXPŽæ“¾ˆêŽž‹ÖŽ~
 #--------------------------------------------------------------------------
 # œ ƒIƒuƒWƒFƒNƒg‰Šú‰»
 #--------------------------------------------------------------------------
-alias xrxs_bp10_initialize initialize
+alias xrxs_bp10_initialize initialize unless method_defined?(:xrxs_bp10_initialize) or private_method_defined?(:xrxs_bp10_initialize)
 def initialize
  @exp_gain_ban = false
  xrxs_bp10_initialize
@@ -187,7 +94,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒXƒe[ƒg [EXP ‚ðŠl“¾‚Å‚«‚È‚¢] ”»’è
 #--------------------------------------------------------------------------
-alias xrxs_bp10_cant_get_exp? cant_get_exp?
+alias xrxs_bp10_cant_get_exp? cant_get_exp? unless method_defined?(:xrxs_bp10_cant_get_exp?) or private_method_defined?(:xrxs_bp10_cant_get_exp?)
 def cant_get_exp?
  if @exp_gain_ban == true
    return true
@@ -203,7 +110,7 @@ class Scene_Battle
 #--------------------------------------------------------------------------
 # œ ƒAƒtƒ^[ƒoƒgƒ‹ƒtƒF[ƒYŠJŽn
 #--------------------------------------------------------------------------
-alias xrxs_bp10_start_phase5 start_phase5
+alias xrxs_bp10_start_phase5 start_phase5 unless method_defined?(:xrxs_bp10_start_phase5) or private_method_defined?(:xrxs_bp10_start_phase5)
 def start_phase5
  # EXP Šl“¾‹ÖŽ~
  for i in 0...$game_party.actors.size
@@ -232,7 +139,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒtƒŒ[ƒ€XV (ƒAƒtƒ^[ƒoƒgƒ‹ƒtƒF[ƒY)
 #--------------------------------------------------------------------------
-alias xrxs_bp10_update_phase5 update_phase5
+alias xrxs_bp10_update_phase5 update_phase5 unless method_defined?(:xrxs_bp10_update_phase5) or private_method_defined?(:xrxs_bp10_update_phase5)
 def update_phase5
  case @phase5_step
  when 1
@@ -316,7 +223,7 @@ class Game_Battler
 #--------------------------------------------------------------------------
 # œ ƒXƒŠƒbƒvƒ_ƒ[ƒW‚ÌŒø‰Ê“K—p
 #--------------------------------------------------------------------------
-alias xrxs_bp7_slip_damage_effect slip_damage_effect
+alias xrxs_bp7_slip_damage_effect slip_damage_effect unless method_defined?(:xrxs_bp7_slip_damage_effect) or private_method_defined?(:xrxs_bp7_slip_damage_effect)
 def slip_damage_effect
  # ”’l‚Ì‰Šú‰»
  slip_damage_percent = 0
@@ -426,17 +333,18 @@ def start
  end
  @cancel = false
  @stop = false
- # ‚±‚±‚©‚çƒXƒŒƒbƒh
- @cp_thread = Thread.new do
-   while @cancel != true
-
-     if @stop != true
-       self.update # XV
-       sleep(0.05)
-     end
-   end
- end
- # ‚±‚±‚Ü‚ÅƒXƒŒƒbƒh
+ # Antes era un hilo que sumaba CP cada 0,05 s. Ahora lo llama
+ # Scene_Battle#update una vez por fotograma (ver tick).
+ @cp_thread = true
+ @frames = 0
+end
+#----------------------------------------------------------------------------
+# Un fotograma de batalla. A 40 fps, cada 2 fotogramas son los 0,05 s de antes.
+#----------------------------------------------------------------------------
+def tick
+ return if @cp_thread == nil or @cancel == true or @stop == true
+ @frames += 1
+ self.update if @frames % 2 == 0
 end
 #----------------------------------------------------------------------------
 # œ CPƒJƒEƒ“ƒgƒAƒbƒv
@@ -459,10 +367,7 @@ end
 #----------------------------------------------------------------------------
 def stop
  @cancel = true
- if @cp_thread != nil then
-   @cp_thread.join
-   @cp_thread = nil
- end
+ @cp_thread = nil
 end
 end
 #==============================================================================
@@ -481,7 +386,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒXƒe[ƒg [ƒXƒŠƒbƒvƒ_ƒ[ƒW] ”»’è
 #--------------------------------------------------------------------------
-alias xrxs_bp1_slip_damage? slip_damage?
+alias xrxs_bp1_slip_damage? slip_damage? unless method_defined?(:xrxs_bp1_slip_damage?) or private_method_defined?(:xrxs_bp1_slip_damage?)
 def slip_damage?
  return false if @slip_state_update_ban
  return xrxs_bp1_slip_damage?
@@ -489,7 +394,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒXƒe[ƒgŽ©‘R‰ðœ (ƒ^[ƒ“‚²‚Æ‚ÉŒÄ‚Ño‚µ)
 #--------------------------------------------------------------------------
-alias xrxs_bp1_remove_states_auto remove_states_auto
+alias xrxs_bp1_remove_states_auto remove_states_auto unless method_defined?(:xrxs_bp1_remove_states_auto) or private_method_defined?(:xrxs_bp1_remove_states_auto)
 def remove_states_auto
  return if @slip_state_update_ban
  xrxs_bp1_remove_states_auto
@@ -502,7 +407,7 @@ class Game_Actor < Game_Battler
 #--------------------------------------------------------------------------
 # œ ƒZƒbƒgƒAƒbƒv
 #--------------------------------------------------------------------------
-alias xrxs_bp1_setup setup
+alias xrxs_bp1_setup setup unless method_defined?(:xrxs_bp1_setup) or private_method_defined?(:xrxs_bp1_setup)
 def setup(actor_id)
  xrxs_bp1_setup(actor_id)
  @hate = 100  # init-value is 100
@@ -518,7 +423,7 @@ class Game_Enemy < Game_Battler
 #--------------------------------------------------------------------------
 # œ ƒIƒuƒWƒFƒNƒg‰Šú‰»
 #--------------------------------------------------------------------------
-alias xrxs_bp1_initialize initialize
+alias xrxs_bp1_initialize initialize unless method_defined?(:xrxs_bp1_initialize) or private_method_defined?(:xrxs_bp1_initialize)
 def initialize(troop_id, member_index)
  xrxs_bp1_initialize(troop_id, member_index)
  @hate = 100  # init-value is 100
@@ -539,7 +444,7 @@ attr_accessor   :update_cp_only                   # CPƒ[ƒ^[‚Ì‚Ý‚
 #--------------------------------------------------------------------------
 # œ ƒIƒuƒWƒFƒNƒg‰Šú‰»
 #--------------------------------------------------------------------------
-alias xrxs_bp1_initialize initialize
+alias xrxs_bp1_initialize initialize unless method_defined?(:xrxs_bp1_initialize) or private_method_defined?(:xrxs_bp1_initialize)
 def initialize
  @update_cp_only = false
  xrxs_bp1_initialize
@@ -547,7 +452,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒŠƒtƒŒƒbƒVƒ…
 #--------------------------------------------------------------------------
-alias xrxs_bp1_refresh refresh
+alias xrxs_bp1_refresh refresh unless method_defined?(:xrxs_bp1_refresh) or private_method_defined?(:xrxs_bp1_refresh)
 def refresh
  if @update_cp_only == false
    xrxs_bp1_refresh
@@ -591,7 +496,12 @@ $data_system_command_up_se = ""
 # œ ƒoƒgƒ‹I—¹
 #     result : Œ‹‰Ê (0:Ÿ—˜ 1:”s–k 2:“¦‘–)
 #--------------------------------------------------------------------------
-alias xrxs_bp1_battle_end battle_end
+alias xrxs_bp1_update update unless method_defined?(:xrxs_bp1_update) or private_method_defined?(:xrxs_bp1_update)
+def update
+ @cp_thread.tick if @cp_thread != nil
+ xrxs_bp1_update
+end
+alias xrxs_bp1_battle_end battle_end unless method_defined?(:xrxs_bp1_battle_end) or private_method_defined?(:xrxs_bp1_battle_end)
 def battle_end(result)
  # CPƒJƒEƒ“ƒg’âŽ~
  @cp_thread.stop
@@ -600,7 +510,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒvƒŒƒoƒgƒ‹ƒtƒF[ƒYŠJŽn
 #--------------------------------------------------------------------------
-alias xrxs_bp1_start_phase1 start_phase1
+alias xrxs_bp1_start_phase1 start_phase1 unless method_defined?(:xrxs_bp1_start_phase1) or private_method_defined?(:xrxs_bp1_start_phase1)
 def start_phase1
  @agi_total = 0
  @cp_thread = Scene_Battle_CP.new
@@ -620,7 +530,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒp[ƒeƒBƒRƒ}ƒ“ƒhƒtƒF[ƒYŠJŽn
 #--------------------------------------------------------------------------
-alias xrxs_bp1_start_phase2 start_phase2
+alias xrxs_bp1_start_phase2 start_phase2 unless method_defined?(:xrxs_bp1_start_phase2) or private_method_defined?(:xrxs_bp1_start_phase2)
 def start_phase2
  xrxs_bp1_start_phase2
  @party_command_window.active = false
@@ -631,7 +541,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒtƒŒ[ƒ€XV (ƒp[ƒeƒBƒRƒ}ƒ“ƒhƒtƒF[ƒY)
 #--------------------------------------------------------------------------
-alias xrxs_bp1_update_phase2 update_phase2
+alias xrxs_bp1_update_phase2 update_phase2 unless method_defined?(:xrxs_bp1_update_phase2) or private_method_defined?(:xrxs_bp1_update_phase2)
 def update_phase2
  # C ƒ{ƒ^ƒ“‚ª‰Ÿ‚³‚ê‚½ê‡
  if Input.trigger?(Input::C)
@@ -709,7 +619,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒAƒNƒ^[ƒRƒ}ƒ“ƒhƒEƒBƒ“ƒhƒE‚ÌƒZƒbƒgƒAƒbƒv
 #--------------------------------------------------------------------------
-alias xrxs_bp1_phase3_setup_command_window phase3_setup_command_window
+alias xrxs_bp1_phase3_setup_command_window phase3_setup_command_window unless method_defined?(:xrxs_bp1_phase3_setup_command_window) or private_method_defined?(:xrxs_bp1_phase3_setup_command_window)
 def phase3_setup_command_window
  # Œø‰Ê‰¹‚ÌÄ¶
  Audio.se_play($data_system_command_up_se) if $data_system_command_up_se != ""
@@ -719,7 +629,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒtƒŒ[ƒ€XV (ƒAƒNƒ^[ƒRƒ}ƒ“ƒhƒtƒF[ƒY : Šî–{ƒRƒ}ƒ“ƒh)
 #--------------------------------------------------------------------------
-alias xrxs_bsp1_update_phase3_basic_command update_phase3_basic_command
+alias xrxs_bsp1_update_phase3_basic_command update_phase3_basic_command unless method_defined?(:xrxs_bsp1_update_phase3_basic_command) or private_method_defined?(:xrxs_bsp1_update_phase3_basic_command)
 def update_phase3_basic_command
  # C ƒ{ƒ^ƒ“‚ª‰Ÿ‚³‚ê‚½ê‡
  if Input.trigger?(Input::C)
@@ -746,7 +656,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒƒCƒ“ƒtƒF[ƒYŠJŽn
 #--------------------------------------------------------------------------
-alias xrxs_bp1_start_phase4 start_phase4
+alias xrxs_bp1_start_phase4 start_phase4 unless method_defined?(:xrxs_bp1_start_phase4) or private_method_defined?(:xrxs_bp1_start_phase4)
 def start_phase4
  xrxs_bp1_start_phase4
  # ƒGƒlƒ~[ƒAƒNƒVƒ‡ƒ“ì¬
@@ -764,7 +674,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒtƒŒ[ƒ€XV (ƒƒCƒ“ƒtƒF[ƒY ƒXƒeƒbƒv 1 : ƒAƒNƒVƒ‡ƒ“€”õ)
 #--------------------------------------------------------------------------
-alias xrxs_bp1_update_phase4_step1 update_phase4_step1
+alias xrxs_bp1_update_phase4_step1 update_phase4_step1 unless method_defined?(:xrxs_bp1_update_phase4_step1) or private_method_defined?(:xrxs_bp1_update_phase4_step1)
 def update_phase4_step1
  # ‰Šú‰»
  @phase4_act_continuation = 0
@@ -789,7 +699,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒtƒŒ[ƒ€XV (ƒƒCƒ“ƒtƒF[ƒY ƒXƒeƒbƒv 2 : ƒAƒNƒVƒ‡ƒ“ŠJŽn)
 #--------------------------------------------------------------------------
-alias xrxs_bp1_update_phase4_step2 update_phase4_step2
+alias xrxs_bp1_update_phase4_step2 update_phase4_step2 unless method_defined?(:xrxs_bp1_update_phase4_step2) or private_method_defined?(:xrxs_bp1_update_phase4_step2)
 def update_phase4_step2
  # ‹­§ƒAƒNƒVƒ‡ƒ“‚Å‚È‚¯‚ê‚Î
  unless @active_battler.current_action.forcing
@@ -846,7 +756,7 @@ end
 #--------------------------------------------------------------------------
 # œ Šî–{ƒAƒNƒVƒ‡ƒ“ Œ‹‰Êì¬
 #--------------------------------------------------------------------------
-alias xrxs_bp1_make_basic_action_result make_basic_action_result
+alias xrxs_bp1_make_basic_action_result make_basic_action_result unless method_defined?(:xrxs_bp1_make_basic_action_result) or private_method_defined?(:xrxs_bp1_make_basic_action_result)
 def make_basic_action_result
  # UŒ‚‚Ìê‡
  if @active_battler.current_action.basic == 0 and @phase4_act_continuation == 0
@@ -885,7 +795,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒtƒŒ[ƒ€XV (ƒƒCƒ“ƒtƒF[ƒY ƒXƒeƒbƒv 5 : ƒ_ƒ[ƒW•\Ž¦)
 #--------------------------------------------------------------------------
-alias xrxs_bp1_update_phase4_step5 update_phase4_step5
+alias xrxs_bp1_update_phase4_step5 update_phase4_step5 unless method_defined?(:xrxs_bp1_update_phase4_step5) or private_method_defined?(:xrxs_bp1_update_phase4_step5)
 def update_phase4_step5
  # ƒXƒŠƒbƒvƒ_ƒ[ƒW
  if @active_battler.hp > 0 and @active_battler.slip_damage?
@@ -897,7 +807,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒtƒŒ[ƒ€XV (ƒƒCƒ“ƒtƒF[ƒY ƒXƒeƒbƒv 6 : ƒŠƒtƒŒƒbƒVƒ…)
 #--------------------------------------------------------------------------
-alias xrxs_bp1_update_phase4_step6 update_phase4_step6
+alias xrxs_bp1_update_phase4_step6 update_phase4_step6 unless method_defined?(:xrxs_bp1_update_phase4_step6) or private_method_defined?(:xrxs_bp1_update_phase4_step6)
 def update_phase4_step6
  # CP‰ÁŽZ‚ðÄŠJ‚•‚é
    @cp_thread.stop = false
@@ -920,7 +830,7 @@ attr_accessor   :update_cp_only                   # CPƒ[ƒ^[‚Ì‚Ý‚
 #--------------------------------------------------------------------------
 # œ ƒIƒuƒWƒFƒNƒg‰Šú‰»
 #--------------------------------------------------------------------------
-alias xrxs_bp7_initialize initialize
+alias xrxs_bp7_initialize initialize unless method_defined?(:xrxs_bp7_initialize) or private_method_defined?(:xrxs_bp7_initialize)
 def initialize
  xrxs_bp7_initialize
  # «Full-View‚Ìê‡‚Í‰º“ñs‚Ì # ‚ðÁ‚µ‚Ä‚­‚¾‚³‚¢B
@@ -930,7 +840,7 @@ end
 #--------------------------------------------------------------------------
 # œ ƒŠƒtƒŒƒbƒVƒ…
 #--------------------------------------------------------------------------
-alias xrxs_bp7_refresh refresh
+alias xrxs_bp7_refresh refresh unless method_defined?(:xrxs_bp7_refresh) or private_method_defined?(:xrxs_bp7_refresh)
 def refresh
  if @update_cp_only
    xrxs_bp7_refresh
@@ -1021,28 +931,28 @@ end
 #--------------------------------------------------------------------------
 # œ –¼‘O‚Ì•`‰æ
 #--------------------------------------------------------------------------
-alias xrxs_bp7_draw_actor_name draw_actor_name
+alias xrxs_bp7_draw_actor_name draw_actor_name unless method_defined?(:xrxs_bp7_draw_actor_name) or private_method_defined?(:xrxs_bp7_draw_actor_name)
 def draw_actor_name(actor, x, y)
  xrxs_bp7_draw_actor_name(actor, x, y) if @draw_ban != true
 end
 #--------------------------------------------------------------------------
 # œ ƒXƒe[ƒg‚Ì•`‰æ
 #--------------------------------------------------------------------------
-alias xrxs_bp7_draw_actor_state draw_actor_state
+alias xrxs_bp7_draw_actor_state draw_actor_state unless method_defined?(:xrxs_bp7_draw_actor_state) or private_method_defined?(:xrxs_bp7_draw_actor_state)
 def draw_actor_state(actor, x, y, width = 120)
  xrxs_bp7_draw_actor_state(actor, x, y, width) if @draw_ban != true
 end
 #--------------------------------------------------------------------------
 # œ HP ‚Ì•`‰æ
 #--------------------------------------------------------------------------
-alias xrxs_bp7_draw_actor_hp draw_actor_hp
+alias xrxs_bp7_draw_actor_hp draw_actor_hp unless method_defined?(:xrxs_bp7_draw_actor_hp) or private_method_defined?(:xrxs_bp7_draw_actor_hp)
 def draw_actor_hp(actor, x, y, width = 144)
  xrxs_bp7_draw_actor_hp(actor, x, y, width) if @draw_ban != true
 end
 #--------------------------------------------------------------------------
 # œ SP ‚Ì•`‰æ
 #--------------------------------------------------------------------------
-alias xrxs_bp7_draw_actor_sp draw_actor_sp
+alias xrxs_bp7_draw_actor_sp draw_actor_sp unless method_defined?(:xrxs_bp7_draw_actor_sp) or private_method_defined?(:xrxs_bp7_draw_actor_sp)
 def draw_actor_sp(actor, x, y, width = 144)
  xrxs_bp7_draw_actor_sp(actor, x, y, width) if @draw_ban != true
 end

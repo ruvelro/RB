@@ -94,8 +94,13 @@ $game_system.se_play($data_system.buzzer_se)
 return
 end
 when 4
+# sin apuesta no hay partida
+if @currentbet > 0
 $game_system.se_play($data_system.decision_se)
 start_blackjack
+else
+$game_system.se_play($data_system.buzzer_se)
+end
 when 5
 $game_system.se_play($data_system.cancel_se)
 $game_party.gain_gold(@currentbet) 
@@ -283,6 +288,11 @@ def variable_init
 end
 
 def hit
+# con cinco cartas en la mesa no caben más: se planta
+if @m_hand5 != 0
+stay
+return
+end
 check_cards
 @card_used +=1
 if @m_hand3 == 0
@@ -313,29 +323,32 @@ check_win2
 end
 
 def stay
-while (@d_total<=@m_total)
+@hitstay_window.active = false
+# La banca pide hasta 17 y se planta (antes pedía mientras no superase al
+# jugador, así que el empate era imposible).
+while @d_total < 17 and @d_hand5 == 0
 check_cards
 @card_used +=1
 if @d_hand3 == 0
 @d_hand3 = @cards[@card_used]
-@d_graphic3 = @graphic[@card_used] 
-elsif @d_hand4 == 0 and @m_hand3 != 0
+@d_graphic3 = @graphic[@card_used]
+elsif @d_hand4 == 0
 @d_hand4 = @cards[@card_used]
 @d_graphic4 = @graphic[@card_used]
-elsif @d_hand5 == 0 and @m_hand4 != 0
+else
 @d_hand5 = @cards[@card_used]
 @d_graphic5 = @graphic[@card_used]
 end
-
-if @cards[@card_used] == 1
-if @d_total <=10
+if @cards[@card_used] == 1 and @d_total <= 10
 @d_ace = 1
 @d_total += 11
 else
-@d_total += 1
-end
-else
 @d_total += @cards[@card_used]
+end
+# un as que valía 11 pasa a valer 1 si la banca se pasa
+if @d_total >= 22 and @d_ace == 1
+@d_total -= 10
+@d_ace = 0
 end
 end
 check_win3
@@ -377,25 +390,13 @@ end
 end
 
 def check_win3
-if @d_total >= 22 and @d_ace == 1
-@d_total -= 10
-@d_ace = 0
-draw_real_cards 
-elsif @d_total >= 22
 draw_real_cards
+if @d_total >= 22 or @d_total < @m_total
 win
-elsif @d_total == 21
-draw_real_cards
-lose
-elsif @d_total > @m_total and @d_total <= 20
-draw_real_cards
-lose
 elsif @d_total == @m_total
-draw_real_cards
 tie
-elsif @d_total < @m_total
-draw_real_cards
-win
+else
+lose
 end
 end
 
@@ -414,9 +415,9 @@ end
 
 def tie
 $game_party.gain_gold(@currentbet)
-@help_window.set_text("Tie!")
+@help_window.set_text("¡Empate!")
 delay(3)
-$scene = Scene_Map.new
+$scene = Scene_Blackjack.new
 end
 
 def delay(seconds)

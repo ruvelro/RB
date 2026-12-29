@@ -861,7 +861,7 @@ events:
           code: 0
         skippable: false
         repeat: true
-      trigger: 3
+      trigger: 0
       step_anime: false
       move_frequency: 6
       graphic:
@@ -1084,7 +1084,7 @@ events:
           code: 0
         skippable: false
         repeat: true
-      trigger: 3
+      trigger: 0
       step_anime: false
       move_frequency: 6
       always_on_top: false

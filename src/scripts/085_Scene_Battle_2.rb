@@ -145,9 +145,6 @@ class Scene_Battle
     for enemy in $game_troop.enemies
       # エネミーが隠れ状態でない場合
       unless enemy.hidden
-        # Adición para la lista de los monstruos de Krazplay
-$game_variables[4000 + enemy.id] += 1
-
         # 獲得 EXP、ゴールドを追加
         exp += enemy.exp
         gold += enemy.gold

@@ -3,7 +3,7 @@ class Scene_First
 #-----------------------------------------------------------------
  def main
    b1 = Sprite.new
-   b1.bitmap = RPG::Cache.picture("First_Back")
+   b1.bitmap = RPG::Cache.picture("First_back")
    time = 45
    Graphics.transition(4)
    
