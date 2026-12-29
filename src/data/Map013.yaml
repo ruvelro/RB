@@ -3,7 +3,7 @@ __class: RPG::Map
 bgm:
   __class: RPG::AudioFile
   volume: 100
-  name: GoldenSun2_MarsLighthouse
+  name: 040-Dungeon06
   pitch: 100
 events:
   1:

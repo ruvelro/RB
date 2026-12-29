@@ -95,3 +95,18 @@ Los tres últimos puntos cambian la dificultad. Están razonados sobre los núme
 - **27 objetos sin forma de conseguirse:** 11 objetos (Mega Éter y diez «objetos de evento»), 9 armas (todas las Caos y la Escopeta) y 7 armaduras. Ni se borran ni se colocan.
 - **Enemigos de la torre:** monjas, curas, gárgolas, zombis y Súper ZP siguen sabiendo solo atacar, y dan 1000 / 2000 cada uno.
 - **Precios y costes:** «Cura» a 80 PM, Poción Regenerativa a 300.
+
+## Fase 7 — Recursos y licencias
+
+### Hecho
+- **Recursos sin uso:** eliminados 495 ficheros que ni los datos ni los scripts referencian. `Graphics/` + `Audio/` pasan de 36 MB a 16 MB. `tools/lint --unused` los lista; el lint avisa si vuelve a aparecer alguno.
+- **Música ajena** (`tools/migrations/fase7_musica.rb`): fuera los diez MIDI de Golden Sun, «Liberi Fatali» y la fanfarria de Final Fantasy III. En su lugar suenan pistas del RTP que ya estaban en el proyecto, elegidas por ambiente. La tabla de equivalencias está al principio de la migración.
+- **Nombres de fichero** (`fase7_nombres.rb`): nueve ficheros con espacios, mayúsculas o eñes pasan a nombres portables. El lint da error ante nombres así y ante diferencias de mayúsculas.
+- **`CREDITS.md`:** autores de los scripts de terceros, qué es del RTP y qué se ha retirado.
+
+### No hecho (decisión tuya)
+- **La música es provisional.** No he escuchado ninguna pista: está elegida por el nombre («Dungeon», «Town», «Castle»).
+- **`Battle.mp3`, `Bicha.mp3` y `menu.mp3`:** no sé de dónde salen. Siguen en el juego.
+- **RTP:** el juego sigue dependiendo de gráficos y música de Enterbrain. Sustituirlos por recursos libres es rehacer el apartado visual.
+- **`LICENSE`:** no hay. Elegir licencia te toca a ti y a los otros dos autores.
+- **Fuente:** sigue siendo Lucida Console, que no es libre ni viene en Linux o macOS.

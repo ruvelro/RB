@@ -20,7 +20,7 @@ class FFVII_Credits # - Setting the class
    @sprite2.x =   321
    @sprite2.y = - 60
 # - Plays the Background Music (Obviously!)
-   Audio.bgm_play("Audio/BGM/" + "Liberi Fatali (Orchestrated)", 100, 100)
+   Audio.bgm_play("Audio/BGM/012-Theme01", 100, 100)
    @sprite3 = Window3.new # - Main Scripter
    @sprite3.x = - 200
    @sprite3.y =   60

@@ -66,7 +66,7 @@ escape_se:
 battle_end_me:
   __class: RPG::AudioFile
   volume: 100
-  name: FF III - Victory
+  name: 001-Victory01
   pitch: 100
 _: 7829367
 start_map_id: 1
@@ -75,7 +75,7 @@ shop_se:
   volume: 80
   name: 006-System06
   pitch: 100
-gameover_name: Game over
+gameover_name: game_over
 words:
   __class: RPG::System::Words
   str: Fuerza
@@ -223,7 +223,7 @@ buzzer_se:
   volume: 80
   name: 004-System04
   pitch: 100
-windowskin_name: windowskin verde 1
+windowskin_name: windowskin_verde
 test_battlers:
 - __class: RPG::System::TestBattler
   armor4_id: 25

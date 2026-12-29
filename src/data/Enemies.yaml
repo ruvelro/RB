@@ -1729,7 +1729,7 @@
     - 1
     data:
     - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
-  battler_name: BICHA DE BURNS 02
+  battler_name: bicha_de_burns_02
 - __class: RPG::Enemy
   animation1_id: 0
   eva: 0
@@ -1799,7 +1799,7 @@
     - 1
     data:
     - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
-  battler_name: neng RPG maker
+  battler_name: neng_rpg_maker
 - __class: RPG::Enemy
   animation1_id: 0
   eva: 0
@@ -2149,7 +2149,7 @@
     - 1
     data:
     - 0 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
-  battler_name: super ZP
+  battler_name: super_zp
 - __class: RPG::Enemy
   str: 120
   eva: 0

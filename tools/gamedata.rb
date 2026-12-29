@@ -1,6 +1,9 @@
 # Acceso a src/data como estructuras planas (Hash/Array), para lint y migraciones.
 require 'yaml'
 
+# Que el resultado no dependa del idioma configurado en la máquina.
+Encoding.default_external = Encoding::UTF_8
+
 module GameData
   ROOT = File.expand_path('..', __dir__)
   SRC  = File.join(ROOT, 'src')

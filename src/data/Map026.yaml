@@ -3,7 +3,7 @@ __class: RPG::Map
 bgm:
   __class: RPG::AudioFile
   volume: 100
-  name: GoldenSun2_AquaRock
+  name: 037-Dungeon03
   pitch: 100
 tileset_id: 46
 events:

@@ -3,7 +3,7 @@ __class: RPG::Map
 bgm:
   __class: RPG::AudioFile
   volume: 100
-  name: golden_sun_overworld
+  name: 020-Field03
   pitch: 100
 events:
   5:

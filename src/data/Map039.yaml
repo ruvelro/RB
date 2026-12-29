@@ -3,7 +3,7 @@ __class: RPG::Map
 bgm:
   __class: RPG::AudioFile
   volume: 100
-  name: gs_Tolbi
+  name: 024-Town02
   pitch: 100
 tileset_id: 12
 events:

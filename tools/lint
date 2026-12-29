@@ -1,6 +1,7 @@
 #!/usr/bin/env ruby
 # Comprobaciones automáticas sobre src/. Sale con 1 si hay errores.
 # Uso: tools/lint [--strict]   (--strict convierte los avisos en errores)
+#      tools/lint --unused    (solo lista los recursos que nadie usa)
 require 'open3'
 require 'tmpdir'
 require 'rbconfig'
@@ -143,14 +144,19 @@ refs.sort.each do |(folder, name), where|
 end
 
 scripts = G.scripts_text
-unused = 0
+unused = []
 files.each do |folder, fs|
   fs.each do |base, rel|
-    next if used[folder].include?(base) || scripts.downcase.include?(base.downcase)
-    unused += File.size(File.join(G::ROOT, rel))
+    # en los scripts cuenta solo una cadena entre comillas que sea ese nombre (con o sin carpeta y extensión)
+    quoted = /["'](?:[^"'\n]*\/)?#{Regexp.escape(base)}(?:\.\w+)?["']/i
+    unused << rel unless used[folder].include?(base) || scripts =~ quoted
   end
 end
-warns << format('%.1f MB de recursos sin ninguna referencia en datos ni scripts', unused / 1e6) if unused > 100_000
+if ARGV.include?('--unused') # lista los recursos sin referencia y termina
+  puts unused.sort
+  exit
+end
+unused.sort.each { |rel| warns << "#{rel}: recurso sin ninguna referencia en datos ni scripts" }
 
 # --- 4. Interruptores --------------------------------------------------------
 (sw_set.keys | sw_read.keys).sort.each do |s|

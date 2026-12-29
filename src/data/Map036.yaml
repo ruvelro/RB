@@ -3,7 +3,7 @@ __class: RPG::Map
 bgm:
   __class: RPG::AudioFile
   volume: 100
-  name: GoldenSun_TroubleEncounter
+  name: 054-Negative03
   pitch: 100
 events:
   5:
@@ -99,7 +99,7 @@ events:
       graphic:
         __class: RPG::Event::Page::Graphic
         opacity: 255
-        character_name: Bicha de burns
+        character_name: bicha_de_burns
         pattern: 0
         tile_id: 0
         direction: 2
