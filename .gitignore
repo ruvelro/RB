@@ -6,3 +6,4 @@ Save*.rxdata
 
 .DS_Store
 Thumbs.db
+build/

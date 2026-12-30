@@ -76,17 +76,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Velisa: Lo siento,'
+        - 'Velisa: Lo siento, las'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - "…enfadadas contigo, mejor que"
+        - bichas están enfadadas
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - no vuelvas a Cobos.
+        - contigo, mejor que no vuelvas
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - a Cobos.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

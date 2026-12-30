@@ -1,0 +1,60 @@
+#!/usr/bin/env ruby
+# Ejecuta el juego dentro de mkxp-z con un «jugador» automático y deja el resultado en un registro.
+#
+#   tools/autotest/run CARPETA_MKXPZ [etapas] [segundos]
+#
+# CARPETA_MKXPZ: la carpeta descomprimida de mkxp-z (ejecutable + stdlib + scripts).
+# etapas: lista separada por comas de boot, maps, events, battles, scenes, snap (por defecto, todas menos events).
+# segundos: plazo de cada lanzamiento (por defecto 590). La etapa events se reanuda sola entre lanzamientos.
+#
+# Qué hace cada etapa, qué cubre y qué no: docs/PRUEBAS.md.
+require 'fileutils'
+require 'tmpdir'
+require 'json'
+
+root = File.expand_path('../..', __dir__)
+mkxp = ARGV[0] or abort(File.read(__FILE__)[/\A(?:#.*\n)+/])
+stages = ARGV[1] || 'boot,maps,battles,scenes'
+secs = (ARGV[2] || 590).to_i
+bin = Dir[File.join(mkxp, 'mkxp-z*')].find { |f| File.file?(f) && File.executable?(f) } or abort("no encuentro el ejecutable de mkxp-z en #{mkxp}")
+
+system('ruby', File.join(root, 'tools/pack'), exception: true)
+run = File.join(Dir.tmpdir, 'rb-autotest')
+FileUtils.mkdir_p(File.join(run, 'empty'))
+%w[Data Graphics Audio].each do |d|
+  FileUtils.rm_rf(File.join(run, d))
+  FileUtils.cp_r(File.join(root, d), run)
+end
+FileUtils.cp(File.join(root, 'Game.ini'), File.join(run, 'empty'))
+%w[stdlib scripts].each { |d| FileUtils.cp_r(File.join(mkxp, d), run) unless File.exist?(File.join(run, d)) }
+# mkxp-z lee mkxp.json de la carpeta de su ejecutable: se copia junto a las pruebas
+FileUtils.cp(bin, File.join(run, 'mkxp-z'))
+FileUtils.chmod(0o755, File.join(run, 'mkxp-z'))
+bin = File.join(run, 'mkxp-z')
+%w[harness.rb stages.rb].each { |f| FileUtils.cp(File.join(__dir__, f), run) }
+File.write(File.join(run, 'stage.txt'), stages)
+File.write(File.join(run, 'load.rb'), File.read(File.join(__dir__, 'load.rb')).gsub('@RUN@', run))
+File.write(File.join(run, 'mkxp.json'), JSON.pretty_generate(
+  'rgssVersion' => 1, 'pathCache' => false, 'gameFolder' => File.join(run, 'empty'),
+  'customScript' => File.join(run, 'load.rb'), 'vsync' => false, 'syncToRefreshrate' => false
+))
+
+log = File.join(run, 'autotest.log')
+loop do
+  File.delete(log) if File.exist?(log)
+  pid = spawn(bin, chdir: run, out: File.join(run, 'out.log'), err: %i[child out])
+  deadline = Time.now + secs
+  sleep 1 while Time.now < deadline && Process.waitpid(pid, Process::WNOHANG).nil?
+  begin
+    Process.kill('KILL', pid)
+    Process.waitpid(pid)
+  rescue Errno::ESRCH, Errno::ECHILD
+    nil
+  end
+  text = File.exist?(log) ? File.read(log) : ''
+  puts text
+  puts File.read(File.join(run, 'load.log')) if text.empty? && File.exist?(File.join(run, 'load.log'))
+  break if text.include?('=== fin') || !stages.split(',').include?('events')
+  puts '--- plazo agotado: se reanuda la etapa events ---'
+end
+puts "Registro completo y capturas en #{run}"

@@ -919,12 +919,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "…quemar este pueblo. ¿Te"
+        - planeado quemar este pueblo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - apuntas?
+        - "¿Te apuntas?"
         indent: 0
         code: 401
       - __class: RPG::EventCommand

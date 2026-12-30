@@ -58,6 +58,8 @@ G.each_list(maps: maps) do |where, list, ctx|
     p = c['parameters']
     case c['code']
     when 111 then sw_read[p[1]] << where if p[0] == 0
+    when 101, 401
+      errors << "#{where}: la línea «#{p[0]}» empieza por «…»; parece un texto cortado" if p[0].to_s.start_with?('…')
     when 121
       (p[0]..p[1]).each { |s| sw_set[s] << where }
       errors << "#{where}: cambia interruptores en bloque (#{p[0]}..#{p[1]}); cada uno debe tener un solo significado" if p[0] != p[1]
