@@ -18,7 +18,10 @@ end
 # Tres frases que la fase 4 dejó mutiladas: los «…» de la tabla de correcciones se
 # copiaron tal cual y se comieron palabras del original.
 def fix_lines(list, first, old, new)
-  return if list.each_cons(new.size).any? { |cs| cs.map { |c| c['parameters'][0] } == new } # ya aplicado
+  # Ya aplicado: la frase nueva está en la página, aunque fases posteriores la hayan
+  # repartido en otras líneas o le hayan puesto delante quién habla.
+  said = list.select { |c| [101, 401].include?(c['code']) }.map { |c| c['parameters'][0] }.join(' ')
+  return if said.include?(new.join(' '))
   i = list.index { |c| c['parameters'][0] == first } or raise "no encuentro «#{first}»"
   got = list[i, old.size].map { |c| c['parameters'][0] }
   raise "esperaba #{old.inspect}, hay #{got.inspect}" unless got == old
