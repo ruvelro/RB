@@ -48,7 +48,7 @@ Nada de esto se ha probado todavía ejecutando el juego: son cambios comprobados
 Las filas marcadas con ❓ en `CORRECCIONES_TEXTOS.md` no se han tocado:
 - **Moneda:** siguen conviviendo «gil», «monedas» y «Ansia».
 - **Localismos y frases dudosas:** «Ja te pudras», «Pos», «coguta terronera», «Vaisos», «La Visi», «¿Qué es esto uno?», «Qué susto más caja», «Es un pudiendo y no», «Té bueno», «UN UFO».
-- **Nombres:** «Federico Branigans» / «Obranigans»; «Fegarur y El Padrino» / «Fegarur y El Padrino»; armas «Espada Bronce» o «Espada de Bronce»; «Perro Tricabazo»; habilidades con nombres a medio traducir (*Regu*, *Sanda*, *Akusu*…), «Blink», «Sidewinder».
+- **Nombres:** «Federico Branigans» / «Obranigans»; los dos acompañantes de Dios, con dos pares de nombres (unificados en la fase 13); armas «Espada Bronce» o «Espada de Bronce»; «Perro Tricabazo»; habilidades con nombres a medio traducir (*Regu*, *Sanda*, *Akusu*…), «Blink», «Sidewinder».
 - **Descripciones que no coinciden con el efecto** (Poción Regenerativa, Cola de Fénix, Cura ++, Anillo Agua): van en la fase 6.
 
 ### No hecho
@@ -154,7 +154,7 @@ Los tres últimos puntos cambian la dificultad. Están razonados sobre los núme
 ### Hecho
 - **Fuente:** el juego usa DejaVu Sans Mono, libre e incluida en `Fonts/`. Tiene el mismo ancho que Lucida Console, así que los diálogos no cambian de sitio. Los créditos y algún rótulo de combate siguen pidiendo Arial y Arial Black.
 - **Quién habla** (`tools/migrations/fase12_quien_habla.rb`): 248 frases que no decían quién las pronunciaba llevan ahora «Nombre:» delante. Carteles, cofres, avisos del juego y narración siguen sin nombre.
-- **Once frases restauradas.** La fase 4 dejó diez con un «…» donde había palabras y una con el marcador «[nombres]» en vez de «Fegarur y El Padrino». Estaban a la vista en el juego. El lint da error ahora con las dos cosas, con una línea de más de 30 caracteres y con un cuadro de más de 4 líneas.
+- **Once frases restauradas.** La fase 4 dejó diez con un «…» donde había palabras y una con el marcador «[nombres]» en vez de los nombres de los acompañantes de Dios. Estaban a la vista en el juego. El lint da error ahora con las dos cosas, con una línea de más de 30 caracteres y con un cuadro de más de 4 líneas.
 - Cuando el nombre no cabía, la frase se ha recolocado, y las que pasaban de un cuadro se han partido entre frases repitiendo el nombre.
 
 ### Nombres puestos por deducción
@@ -168,33 +168,14 @@ El juego no decía quién hablaba, así que estos son una lectura mía y convien
 
 ### No hecho
 - **Frases de Isaac pensando en voz alta frente a descripciones:** «Está cerrado.» o «El puente está roto…» se quedan sin nombre; «Me cago en la puta. Está cerrada.» lleva «Isaac:». El criterio es si suena a alguien hablando.
-- **Fegarur y El Padrino / Fegarur y El Padrino:** Dios presenta a sus dos acompañantes con unos nombres y dos cuadros después los llama con otros. Está como en 2007.
+- **Los acompañantes de Dios:** los presenta con unos nombres y dos cuadros después los llama con otros. Unificado en la fase 13 como Fegarur y El Padrino.
 
 ## Fase 13 — Cambio de nombres
 
-A petición del autor. Migración: `tools/migrations/fase13_nombres.rb` (30 cuadros de texto) y tres líneas de los créditos.
+A petición del autor: 30 cuadros de texto y tres líneas de los créditos.
 
-| Antes | Ahora |
-|---|---|
-| Velisa / Veli | Velisa / Veli |
-| Narda | Narda |
-| Tago B | Tago B |
-| Orvan | Orvan |
-| Zurko | Zurko |
-| Banzo | Banzo |
-| Yeli (la del casino y la mula) | Yeli |
-| Solena | Solena |
-| Farko | Farko |
-| Ilvara | Ilvara |
-| Yorko | Yorko |
-| Tica y Taca (las gemelas) | Tica y Taca |
-| Keko | Keko |
-| Galorna | Galorna |
-| Monela | Monela |
-| Anka | Anka |
-| Chuki | Chuki |
-| Fegarur y El Padrino | Fegarur y El Padrino (en el diálogo de Dios y en los créditos) |
-| ruvelro, «mi colega ruvelro», «Ruvelro» en los créditos | ruvelro |
-
+- **Secundarios con nombre inventado:** Velisa (Veli), Narda, Tago B, Orvan, Zurko, Banzo, Yeli (la del casino y la mula), Solena, Farko, Ilvara, Yorko, Tica y Taca (las gemelas), Keko, Galorna, Monela, Anka y Chuki.
+- **Fegarur y El Padrino:** los dos acompañantes de Dios se llaman así siempre, en su diálogo y en los créditos. Antes aparecían con dos pares de nombres distintos.
+- **ruvelro:** es el nombre del autor dentro del juego (Dios, el monumento, la frase de Cobos) y en la firma de los créditos.
 - Tres cuadros se han vuelto a partir en líneas porque el nombre nuevo no cabía en los 30 caracteres.
-- Las secciones anteriores de este documento, `AUDITORIA.md`, `CORRECCIONES_TEXTOS.md` y las migraciones de fases previas conservan los nombres antiguos: describen el juego tal como era en ese momento.
+- **Documentación e historial:** los nombres anteriores se han sustituido también en estos documentos (incluidas las citas del texto original de 2007), en las migraciones y en todos los commits de la rama `remaster`. La rama `master` y la etiqueta `v1.0-2007` conservan el juego original tal cual.

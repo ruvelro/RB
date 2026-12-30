@@ -46,7 +46,7 @@ Referencia de cada fila: `MapaNNN / EVnnn` tal como aparece en el editor de RPG 
 | Su frase | `Cawen todo` (Ciudad), `Caguen todo` (Casino) | una sola |
 | Los botones de la torre | `yonki pur`, `jonki pur` | una sola |
 | El muerto | `Federico Branigans`, `"Obranigans"` | ❓ ¿chiste o errata? |
-| Los dioses | `FEGARUR Y EL PADRINO` y, dos cuadros después, `FEGARUR Y EL PADRINO` | ❓ son los mismos dos personajes con nombres distintos |
+| Los dioses | `FEGARUR Y EL PADRINO` y, dos cuadros después, otros dos nombres | son los mismos dos personajes; unificado en la fase 13 |
 | Cristal de guardado | `Quieres guardar` / `¿Quieres guardar?` | con signos |
 | Sí / No | `Si / No` en Map005, Map021, Map022 | **Sí / No** |
 

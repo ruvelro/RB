@@ -167,7 +167,7 @@ Solo existe un evento común («Apocalipsis»). Curar, guardar, abrir cofre y te
 - `100:137` dibuja `¨` donde había una flecha «→»: se ve en cada subida de nivel.
 - Tres formas de decir lo mismo: «Huir» (`100:612`), «Escapar» (`055:13`), «Escape» (`087:158`); y tres de subir nivel.
 - El signo de cantidad en las tiendas es `~` en vez de `×` (`049:44`).
-- Créditos: «El Padrino» y «Fegarur» se pisan; «Gracias» sale dos veces; «Proximo juego» sin tilde; en «Música» pone «De mi cosecha» cuando la música es de Golden Sun y Final Fantasy.
+- Créditos: dos nombres se pisan en el mismo rótulo; «Gracias» sale dos veces; «Proximo juego» sin tilde; en «Música» pone «De mi cosecha» cuando la música es de Golden Sun y Final Fantasy.
 - Fuente global Lucida Console a 25 px, monoespaciada. Más Tahoma, Arial y Arial Black. Ninguna va incluida.
 - 20 variables globales (`$fontface`, `$defaultfonttype`, `$fontname` para lo mismo).
 - Sin restos de `p` ni `print` de depuración. El modo debug no es accesible desde el juego publicado.
@@ -241,7 +241,7 @@ El README dice que se publica «all the game source code», pero sin licencia el
 
 No es un fallo técnico, pero condiciona si esto se republica y cómo.
 
-- **Personas reales con nombre**: ruvelro, Tago B, Chuki, Narda, Velisa, Yeli, Solena, Farko, Anka, Keko, Galorna, Monela, Ilvara, Yorko, Tica, Taca, Zurko, Orvan, Banzo, Tomoko, ruvelro, Fegarur. Varias en contextos sexuales o insultantes (zoofilia, proxenetismo, «las gemelas tienen buen azote»).
+- **Personas reales con nombre**: una veintena de secundarios llevaban el nombre de gente real (sustituidos por nombres inventados en la fase 13). Varias en contextos sexuales o insultantes (zoofilia, proxenetismo, «las gemelas tienen buen azote»).
 - **Un pueblo real** (Cobos) y otro reconocible bajo seudónimo, al que el protagonista quema con sus habitantes dentro.
 - Insultos homófobos usados como chiste en tres sitios (`Map037 / EV004`, `Map040 / EV008`, `Map061 / EV006`).
 - Prostitución como mecánica de curación; la droga como eje del argumento; chistes sobre monjas, curas, Zapatero y «los rojos».
