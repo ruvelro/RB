@@ -169,3 +169,32 @@ El juego no decía quién hablaba, así que estos son una lectura mía y convien
 ### No hecho
 - **Frases de Isaac pensando en voz alta frente a descripciones:** «Está cerrado.» o «El puente está roto…» se quedan sin nombre; «Me cago en la puta. Está cerrada.» lleva «Isaac:». El criterio es si suena a alguien hablando.
 - **Fegarur y El Padrino / Fegarur y El Padrino:** Dios presenta a sus dos acompañantes con unos nombres y dos cuadros después los llama con otros. Está como en 2007.
+
+## Fase 13 — Cambio de nombres
+
+A petición del autor. Migración: `tools/migrations/fase13_nombres.rb` (30 cuadros de texto) y tres líneas de los créditos.
+
+| Antes | Ahora |
+|---|---|
+| Velisa / Veli | Velisa / Veli |
+| Narda | Narda |
+| Tago B | Tago B |
+| Orvan | Orvan |
+| Zurko | Zurko |
+| Banzo | Banzo |
+| Yeli (la del casino y la mula) | Yeli |
+| Solena | Solena |
+| Farko | Farko |
+| Ilvara | Ilvara |
+| Yorko | Yorko |
+| Tica y Taca (las gemelas) | Tica y Taca |
+| Keko | Keko |
+| Galorna | Galorna |
+| Monela | Monela |
+| Anka | Anka |
+| Chuki | Chuki |
+| Fegarur y El Padrino | Fegarur y El Padrino (en el diálogo de Dios y en los créditos) |
+| ruvelro, «mi colega ruvelro», «Ruvelro» en los créditos | ruvelro |
+
+- Tres cuadros se han vuelto a partir en líneas porque el nombre nuevo no cabía en los 30 caracteres.
+- Las secciones anteriores de este documento, `AUDITORIA.md`, `CORRECCIONES_TEXTOS.md` y las migraciones de fases previas conservan los nombres antiguos: describen el juego tal como era en ese momento.

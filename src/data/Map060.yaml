@@ -552,12 +552,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - INSENSATO? YO SOY TU DIOS, EL
+        - INSENSATO? YO SOY TU DIOS,
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - RUBY.
+        - RUVELRO.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -826,17 +826,12 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - 'Dios: TRANQUILOS, FEGARUR Y'
+        - 'Dios: TRANQUILOS, FEGARUR Y EL'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - EL PADRINO, LO TENGO
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - CONTROLADO.
+        - PADRINO, LO TENGO CONTROLADO.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

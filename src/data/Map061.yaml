@@ -384,9 +384,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Taca: Yo soy la gemela 1, Taca.'
+        - 'Taca: Yo soy la gemela 1,'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Taca.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -818,12 +823,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Galorna: Joder con las gemelas.'
+        - 'Galorna: Joder con las'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Tienen buen azote, ¿eh?
+        - gemelas. Tienen buen azote,
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿eh?"
         indent: 0
         code: 401
       - __class: RPG::EventCommand

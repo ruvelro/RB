@@ -957,12 +957,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - COBOS! ESTE ES EL PUEBLO DE
+        - COBOS! ESTE ES EL PUEBLO DE MI
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - MI COLEGA RUVELRO. VAS A COBRAR.
+        - COLEGA RUVELRO. VAS A COBRAR.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

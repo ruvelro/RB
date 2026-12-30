@@ -384,8 +384,8 @@ class Window11 < Window_Base
    self.contents.font.name = "Arial Black"
    self.contents.font.size = 22
    self.opacity = 0
-   self.contents.draw_text(0, 0, 133, 33, "El Padrino")
-   self.contents.draw_text(0, 0, 143, 63, "Fegarur")
+   self.contents.draw_text(0, 0, 200, 33, "El Padrino")
+   self.contents.draw_text(0, 0, 200, 63, "Fegarur")
  end
 end
 
