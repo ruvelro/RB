@@ -463,6 +463,12 @@ events:
         indent: 0
         code: 605
       - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 10
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
         parameters: []
         indent: 0
         code: 0

@@ -62,6 +62,100 @@ events:
     - __class: RPG::Event::Page
       list:
       - __class: RPG::EventCommand
+        parameters:
+        - Material del Caos. Lo mejor
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - que hay, y se paga.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 4
+        indent: 0
+        code: 302
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 8
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 12
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 16
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 20
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 24
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 28
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 32
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 4
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 8
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 12
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 16
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 20
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 24
+        indent: 0
+        code: 605
+      - __class: RPG::EventCommand
         parameters: []
         indent: 0
         code: 0
@@ -717,22 +811,22 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - SERÁS CABRÓN, TE DIGO QUE
+        - SERÁS CABRÓN, TE DIGO QUE SOY
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - "…SUPERIOR A TI, NO ME PUEDES"
+        - UN SER SUPERIOR A TI, NO ME
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - HACER NADA Y PARA QUE VEAS MI
+        - PUEDES HACER NADA Y PARA QUE
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - INFINITO PODER TE
+        - VEAS MI INFINITO PODER TE
         indent: 0
         code: 401
       - __class: RPG::EventCommand

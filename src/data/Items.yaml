@@ -677,8 +677,8 @@
   consumable: true
   animation1_id: 0
   minus_state_set: []
-  icon_name: '029-Key01'
-  name: Llave de una puerta
+  icon_name: ''
+  name: ''
   mdef_f: 0
   recover_hp_rate: 0
   common_event_id: 0
@@ -699,15 +699,15 @@
   hit: 100
   parameter_type: 0
   animation2_id: 0
-  description: Objeto de evento
+  description: ''
   id: 23
   variance: 0
   recover_hp: 0
 - __class: RPG::Item
   animation1_id: 0
   consumable: true
-  name: Llave de...
-  icon_name: '029-Key01'
+  name: ''
+  icon_name: ''
   minus_state_set: []
   common_event_id: 0
   recover_hp_rate: 0
@@ -730,14 +730,14 @@
   parameter_type: 0
   hit: 100
   id: 24
-  description: Objeto de evento
+  description: ''
   recover_hp: 0
   variance: 0
 - __class: RPG::Item
   animation1_id: 0
   consumable: true
-  name: Llave de una cárcel
-  icon_name: '029-Key01'
+  name: ''
+  icon_name: ''
   minus_state_set: []
   common_event_id: 0
   recover_hp_rate: 0
@@ -760,14 +760,14 @@
   parameter_type: 0
   hit: 100
   id: 25
-  description: Objeto de evento
+  description: ''
   recover_hp: 0
   variance: 0
 - __class: RPG::Item
   animation1_id: 0
   consumable: true
-  name: Bolsa de cuero
-  icon_name: 032-Item01
+  name: ''
+  icon_name: ''
   minus_state_set: []
   common_event_id: 0
   recover_hp_rate: 0
@@ -790,15 +790,15 @@
   parameter_type: 0
   hit: 100
   id: 26
-  description: Objeto de evento
+  description: ''
   recover_hp: 0
   variance: 0
 - __class: RPG::Item
   consumable: true
   animation1_id: 0
   minus_state_set: []
-  icon_name: 033-Item02
-  name: Carta
+  icon_name: ''
+  name: ''
   mdef_f: 0
   recover_hp_rate: 0
   common_event_id: 0
@@ -819,15 +819,15 @@
   hit: 100
   parameter_type: 0
   animation2_id: 0
-  description: Objeto de evento
+  description: ''
   id: 27
   variance: 0
   recover_hp: 0
 - __class: RPG::Item
   animation1_id: 0
   consumable: true
-  name: Volante
-  icon_name: 037-Item06
+  name: ''
+  icon_name: ''
   minus_state_set: []
   common_event_id: 0
   recover_hp_rate: 0
@@ -850,15 +850,15 @@
   parameter_type: 0
   hit: 100
   id: 28
-  description: Objeto de evento
+  description: ''
   recover_hp: 0
   variance: 0
 - __class: RPG::Item
   consumable: true
   animation1_id: 0
   minus_state_set: []
-  icon_name: '038-Item07'
-  name: Mapa
+  icon_name: ''
+  name: ''
   mdef_f: 0
   recover_hp_rate: 0
   common_event_id: 0
@@ -879,15 +879,15 @@
   hit: 100
   parameter_type: 0
   animation2_id: 0
-  description: Objeto de evento
+  description: ''
   id: 29
   variance: 0
   recover_hp: 0
 - __class: RPG::Item
   animation1_id: 0
   consumable: true
-  name: Litografía
-  icon_name: '039-Item08'
+  name: ''
+  icon_name: ''
   minus_state_set: []
   common_event_id: 0
   recover_hp_rate: 0
@@ -910,15 +910,15 @@
   parameter_type: 0
   hit: 100
   id: 30
-  description: Objeto de evento
+  description: ''
   recover_hp: 0
   variance: 0
 - __class: RPG::Item
   consumable: true
   animation1_id: 0
   minus_state_set: []
-  icon_name: 040-Item09
-  name: Tarjeta
+  icon_name: ''
+  name: ''
   mdef_f: 0
   recover_hp_rate: 0
   common_event_id: 0
@@ -939,15 +939,15 @@
   hit: 100
   parameter_type: 0
   animation2_id: 0
-  description: Objeto de evento
+  description: ''
   id: 31
   variance: 0
   recover_hp: 0
 - __class: RPG::Item
   animation1_id: 0
   consumable: true
-  name: Frutas
-  icon_name: 041-Item10
+  name: ''
+  icon_name: ''
   minus_state_set: []
   common_event_id: 0
   recover_hp_rate: 0
@@ -970,7 +970,7 @@
   parameter_type: 0
   hit: 100
   id: 32
-  description: Objeto de evento
+  description: ''
   recover_hp: 0
   variance: 0
 - __class: RPG::Item

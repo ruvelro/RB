@@ -397,6 +397,12 @@ events:
       - __class: RPG::EventCommand
         parameters:
         - 1
+        - 23
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
         - 27
         indent: 1
         code: 605
@@ -538,6 +544,12 @@ events:
         parameters:
         - 0
         - 5
+        indent: 1
+        code: 605
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - 6
         indent: 1
         code: 605
       - __class: RPG::EventCommand
@@ -827,6 +839,4674 @@ events:
     "y": 2
     x: 12
     id: 4
+  8:
+    __class: RPG::Event
+    id: 8
+    name: Felix
+    x: 4
+    "y": 5
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Felix: Llevo desde 2007'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - esperando a que alguien entre
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - por esa puerta.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 12
+        - "$game_party.actors.size < 4"
+        indent: 0
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - - Únete al grupo
+          - Ahora no
+        - 2
+        indent: 1
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Únete al grupo
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[6]
+        indent: 2
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = true"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 0
+        - 0
+        indent: 2
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se unió al equipo.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - Ahora no
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - El grupo está completo.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿A quién sustituye Felix?"
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 7
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Gema se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[6]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 8
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Aeris se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[6]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 2
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Nadia se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[6]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 3
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Garet se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[6]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 5
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Ritz se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[6]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Felix: Pues aquí me quedo.'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 412
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 023-Gunner01
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: true
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+  9:
+    __class: RPG::Event
+    id: 9
+    name: Gema
+    x: 6
+    "y": 5
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Gema: Curo, revivo y no hago'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - preguntas. ¿Hay sitio?
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 12
+        - "$game_party.actors.size < 4"
+        indent: 0
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - - Únete al grupo
+          - Ahora no
+        - 2
+        indent: 1
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Únete al grupo
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[7]
+        indent: 2
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = true"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 0
+        - 0
+        indent: 2
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se unió al equipo.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - Ahora no
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - El grupo está completo.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿A quién sustituye Gema?"
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 6
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Felix se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[7]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 8
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Aeris se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[7]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 2
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Nadia se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[7]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 3
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Garet se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[7]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 5
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Ritz se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[7]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Gema: Pues aquí me quedo.'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 412
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 030-Cleric06
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: true
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+  10:
+    __class: RPG::Event
+    id: 10
+    name: Aeris
+    x: 8
+    "y": 5
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Aeris: Sé fuego, hielo y'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - trueno. Y aquí, criando polvo.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 12
+        - "$game_party.actors.size < 4"
+        indent: 0
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - - Únete al grupo
+          - Ahora no
+        - 2
+        indent: 1
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Únete al grupo
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[8]
+        indent: 2
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = true"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 0
+        - 0
+        indent: 2
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se unió al equipo.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - Ahora no
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - El grupo está completo.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿A quién sustituye Aeris?"
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 6
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Felix se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[8]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 7
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Gema se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[8]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 2
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Nadia se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[8]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 3
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Garet se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[8]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 5
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Ritz se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[8]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Aeris: Pues aquí me quedo.'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 412
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 040-Mage08
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: true
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+  11:
+    __class: RPG::Event
+    id: 11
+    name: Nadia
+    x: 17
+    "y": 5
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Nadia: ¿Ya me echas de menos?'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - 12
+        - "$game_party.actors.size < 4"
+        indent: 0
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - - Únete al grupo
+          - Ahora no
+        - 2
+        indent: 1
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Únete al grupo
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[2]
+        indent: 2
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = false"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 0
+        - 0
+        indent: 2
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se unió al equipo.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - Ahora no
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - El grupo está completo.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿A quién sustituye Nadia?"
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 6
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Felix se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[2]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 7
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Gema se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[2]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 8
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Aeris se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[2]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 3
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Garet se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[2]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 5
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Ritz se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[2]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Nadia: Pues aquí me quedo.'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 412
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: true
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 012-Lancer04
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 300
+      walk_anime: true
+      move_speed: 3
+      through: false
+  12:
+    __class: RPG::Event
+    id: 12
+    name: Garet
+    x: 19
+    "y": 5
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Garet: Di que sí, que aquí'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - me aburro.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 12
+        - "$game_party.actors.size < 4"
+        indent: 0
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - - Únete al grupo
+          - Ahora no
+        - 2
+        indent: 1
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Únete al grupo
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[3]
+        indent: 2
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = false"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 0
+        - 0
+        indent: 2
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se unió al equipo.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - Ahora no
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - El grupo está completo.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿A quién sustituye Garet?"
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 6
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Felix se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[3]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 7
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Gema se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[3]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 8
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Aeris se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[3]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 2
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Nadia se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[3]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 5
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Ritz se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[3]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Garet: Pues aquí me quedo.'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 412
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: true
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 013-Warrior01
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+  13:
+    __class: RPG::Event
+    id: 13
+    name: Ritz
+    x: 21
+    "y": 5
+    pages:
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: false
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: ''
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
+    - __class: RPG::Event::Page
+      list:
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Ritz: NO TE HE DADO A ELEGIR.'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Llévame.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 12
+        - "$game_party.actors.size < 4"
+        indent: 0
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - - Únete al grupo
+          - Ahora no
+        - 2
+        indent: 1
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Únete al grupo
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[5]
+        indent: 2
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = false"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 2
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 0
+        - 0
+        indent: 2
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se unió al equipo.
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - Ahora no
+        indent: 1
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 411
+      - __class: RPG::EventCommand
+        parameters:
+        - El grupo está completo.
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿A quién sustituye Ritz?"
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 6
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Felix se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 6
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 8, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[5]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Felix se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 7
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Gema se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 7
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 9, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[5]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Gema se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 8
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Aeris se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 8
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 10, 'A']] = false"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[5]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Aeris se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 2
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Nadia se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 2
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 11, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[5]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Nadia se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 4
+        - 3
+        - 0
+        indent: 1
+        code: 111
+      - __class: RPG::EventCommand
+        parameters:
+        - "¿Garet se queda en la casa?"
+        indent: 2
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - - Sí
+          - 'No'
+        - 2
+        indent: 2
+        code: 102
+      - __class: RPG::EventCommand
+        parameters:
+        - 0
+        - Sí
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters:
+        - 3
+        - 1
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 12, 'A']] = true"
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - 'true'
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a = $game_actors[5]
+        indent: 3
+        code: 355
+      - __class: RPG::EventCommand
+        parameters:
+        - a.level = [a.level, $game_actors[1].level].max
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - a.recover_all
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_self_switches[[39, 13, 'A']] = false"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - "$game_map.need_refresh = true"
+        indent: 3
+        code: 655
+      - __class: RPG::EventCommand
+        parameters:
+        - 5
+        - 0
+        - 0
+        indent: 3
+        code: 129
+      - __class: RPG::EventCommand
+        parameters:
+        - Ritz se unió al equipo.
+        indent: 3
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Garet se queda en la casa.
+        indent: 3
+        code: 401
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 115
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters:
+        - 1
+        - 'No'
+        indent: 2
+        code: 402
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 3
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 404
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 2
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 412
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Ritz: Pues aquí me quedo.'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 1
+        code: 0
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 412
+      - __class: RPG::EventCommand
+        parameters: []
+        indent: 0
+        code: 0
+      move_type: 0
+      direction_fix: false
+      condition:
+        __class: RPG::Event::Page::Condition
+        switch2_valid: false
+        self_switch_ch: A
+        switch1_id: 1
+        switch1_valid: false
+        variable_value: 0
+        self_switch_valid: true
+        variable_id: 1
+        variable_valid: false
+        switch2_id: 1
+      move_route:
+        __class: RPG::MoveRoute
+        list:
+        - __class: RPG::MoveCommand
+          parameters: []
+          code: 0
+        skippable: false
+        repeat: true
+      trigger: 0
+      step_anime: false
+      move_frequency: 3
+      always_on_top: false
+      graphic:
+        __class: RPG::Event::Page::Graphic
+        opacity: 255
+        character_name: 022-Hunter03
+        pattern: 0
+        tile_id: 0
+        direction: 2
+        blend_type: 0
+        character_hue: 0
+      walk_anime: true
+      move_speed: 3
+      through: false
 bgs:
   __class: RPG::AudioFile
   volume: 80
