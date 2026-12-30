@@ -123,3 +123,28 @@ Los tres últimos puntos cambian la dificultad. Están razonados sobre los núme
 - **Probar el juego.** Nada de lo cambiado en las fases 3 a 8 se ha visto en marcha. Antes de publicar una versión hay que jugarlo entero.
 - **mkxp-z:** ni instalado ni probado. El zip no lleva motor.
 - **Publicar una versión** (etiqueta, descarga en GitHub).
+
+## Fase 9 — Personajes y objetos que no salían
+
+### Hecho (`tools/migrations/fase9_personajes_objetos.rb`)
+- **Felix, Gema y Aeris** esperan en la Casa playera. Si hay hueco se unen; si el grupo está completo, sustituyen a un compañero, que se queda en la casa y se puede recoger de nuevo. Isaac no se cambia. Al unirse suben al nivel de Isaac.
+- **Los diálogos de esos seis personajes en la casa son nuevos**, escritos ahora: no estaban en el juego de 2007. Son pocos y cortos; cámbialos si no suenan a vosotros.
+- **Tienda de la Casa playera:** vende también la Escopeta y el Mega Éter.
+- **Tienda de la Cueva de Tierra:** vende el Sombrero Tela.
+- **Casa de Dios:** el lancero que no decía nada vende el equipo del Caos (8 armas y 6 armaduras, entre 5000 y 8500).
+- **Borrados** los diez «Objeto de evento» que ningún evento daba ni comprobaba, y sus iconos.
+- Ya no queda ningún objeto, arma o armadura imposible de conseguir.
+
+### No hecho
+- **Yuffie** se marcha en el palacio y no vuelve. No la he metido en la casa porque su salida es parte de la historia.
+- **Equipo de los nuevos:** llegan con su arma y armadura de bronce. Hay que comprarles lo demás.
+
+## Fase 10 — Pruebas en marcha con mkxp-z
+
+- El juego se ha ejecutado en el motor con un jugador automático (`tools/autotest/`). Resultados, fallos encontrados y límites en [PRUEBAS.md](PRUEBAS.md).
+- Corregidos los dos fallos que aparecieron (`tools/migrations/fase10_pruebas_en_marcha.rb`): un combate que no avanzaba y tres frases mutiladas en la fase 4.
+
+## Fase 11 — Música libre y licencia
+
+- `Battle.mp3`, `Bicha.mp3` y `menu.mp3` son ahora tres pistas CC0 de OpenGameArt (autores y enlaces en `CREDITS.md`). Elegidas por su función (combate, jefe, título); no las he escuchado.
+- Licencia MIT para el código y los datos propios (`LICENSE`). No cubre los scripts de terceros ni el RTP.
