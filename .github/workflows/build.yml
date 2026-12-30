@@ -20,7 +20,7 @@ jobs:
       - name: Reunir los ficheros del juego
         run: |
           mkdir -p dist/RB
-          cp -r Data Graphics Audio Game.ini README.md CREDITS.md dist/RB/
+          cp -r Data Graphics Audio Fonts Game.ini LICENSE README.md CREDITS.md dist/RB/
           [ -f Game.rxproj ] && cp Game.rxproj dist/RB/ || true
       - uses: actions/upload-artifact@v4
         with:

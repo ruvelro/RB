@@ -15,9 +15,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Te daré la unción de enfermos
+        - 'Monje: Te daré la unción de'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - enfermos
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 28
@@ -126,7 +131,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Nunca vencerás
+        - 'Monje: Nunca vencerás'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -306,9 +311,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Aquí no se puede pasar
+        - 'Gárgola: Aquí no se puede'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - pasar
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 30
@@ -476,7 +486,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Reúnete con tus amigos
+        - 'Isaac: Reúnete con tus amigos'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -685,12 +695,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Qué haces en la bodega?"
+        - 'Monje: ¿Qué haces en la'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Estás muerto, canijo.
+        - bodega? Estás muerto, canijo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -914,24 +924,29 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Conviértete y cree en la '
+        - 'Monje: Conviértete y cree en'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'salvación que nos promete la '
+        - la salvación que nos promete
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Bicha del Speed
+        - la Bicha del Speed
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Yo solo creo en mi hacedor
+        - 'Isaac: Yo solo creo en mi'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - hacedor
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 28

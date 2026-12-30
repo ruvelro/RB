@@ -142,7 +142,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Joder, es un yonki pur.
+        - 'Isaac: Joder, es un yonki pur.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -177,7 +177,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Este está atascado.
+        - 'Isaac: Este está atascado.'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -243,12 +243,12 @@ events:
         code: 224
       - __class: RPG::EventCommand
         parameters:
-        - 'Joder cómo me he puesto de '
+        - 'Isaac: Joder cómo me he'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - speed.
+        - puesto de speed.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

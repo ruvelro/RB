@@ -196,12 +196,17 @@
   list:
   - __class: RPG::EventCommand
     parameters:
-    - "¿Quieres pasar un buen rato a"
+    - 'Bailarina: ¿Quieres pasar un'
     indent: 0
     code: 101
   - __class: RPG::EventCommand
     parameters:
-    - cambio de 500 gil?
+    - buen rato a cambio de 500
+    indent: 0
+    code: 401
+  - __class: RPG::EventCommand
+    parameters:
+    - gil?
     indent: 0
     code: 401
   - __class: RPG::EventCommand
@@ -243,12 +248,12 @@
     code: 224
   - __class: RPG::EventCommand
     parameters:
-    - OHHHHH, sí. Qué bien. Espero
+    - 'Bailarina: OHHHHH, sí. Qué'
     indent: 2
     code: 101
   - __class: RPG::EventCommand
     parameters:
-    - verte pronto.
+    - bien. Espero verte pronto.
     indent: 2
     code: 401
   - __class: RPG::EventCommand
@@ -301,12 +306,12 @@
     code: 402
   - __class: RPG::EventCommand
     parameters:
-    - Marcha de aquí o llamo al
+    - 'Bailarina: Marcha de aquí o'
     indent: 1
     code: 101
   - __class: RPG::EventCommand
     parameters:
-    - chulo.
+    - llamo al chulo.
     indent: 1
     code: 401
   - __class: RPG::EventCommand
@@ -329,7 +334,7 @@
   list:
   - __class: RPG::EventCommand
     parameters:
-    - "¡Hijo de puta, me has"
+    - 'Monja: ¡Hijo de puta, me has'
     indent: 0
     code: 101
   - __class: RPG::EventCommand

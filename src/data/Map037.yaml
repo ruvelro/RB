@@ -15,9 +15,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Quieres montar un trío? "
+        - 'Bañista: ¿Quieres montar un'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - trío?
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - - Sí
@@ -33,9 +38,14 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Ostis, qué feo eres. Mejor no.
+        - 'Bañista: Ostis, qué feo eres.'
         indent: 1
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Mejor no.
+        indent: 1
+        code: 401
       - __class: RPG::EventCommand
         parameters: []
         indent: 1
@@ -48,9 +58,14 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Vaisos de ¡AHHHH SI! de aquí.
+        - 'Bañista: Vaisos de ¡AHHHH SI!'
         indent: 1
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - de aquí.
+        indent: 1
+        code: 401
       - __class: RPG::EventCommand
         parameters: []
         indent: 1
@@ -110,12 +125,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - En esta playa …que no sé qué
+        - 'Madre: En esta playa hay algo'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - es…
+        - raro que no sé qué es…
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -225,9 +240,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Me estoy poniendo rojo? "
+        - 'Bañista: ¿Me estoy poniendo'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - rojo?
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - - Sí
@@ -243,7 +263,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Por no levantarme...
+        - 'Bañista: Por no levantarme...'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -258,9 +278,14 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Espero que sea verdad.
+        - 'Bañista: Espero que sea'
         indent: 1
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - verdad.
+        indent: 1
+        code: 401
       - __class: RPG::EventCommand
         parameters: []
         indent: 1
@@ -426,12 +451,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Aquí se está muy bien. Tengo
+        - 'Niño: Aquí se está muy bien.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - el agua por los co…
+        - Tengo el agua por los co…
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1279,12 +1304,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Qué cojones hace aquí una '
+        - 'Isaac: Qué cojones hace aquí'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - estatua, encima fea.
+        - una estatua, encima fea.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1445,12 +1470,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - AHHHHHH SI AHHHHHH AHHHHHHH
+        - 'Bañista: AHHHHHH SI AHHHHHH'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Oye, tú, ¿te quieres juntar?
+        - AHHHHHHH Oye, tú, ¿te quieres
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - juntar?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1468,7 +1498,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - 'Jo, si eres un tío. '
+        - 'Bañista: Jo, si eres un tío. '
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -1488,7 +1518,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Tú te lo pierdes.
+        - 'Bañista: Tú te lo pierdes.'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -1600,12 +1630,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Puedes controlar a nuestro "
+        - 'Padre: ¿Puedes controlar a'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - hijo?
+        - nuestro hijo?
         indent: 0
         code: 401
       - __class: RPG::EventCommand

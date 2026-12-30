@@ -26,17 +26,21 @@ FileUtils.mkdir_p(File.join(run, 'empty'))
   FileUtils.cp_r(File.join(root, d), run)
 end
 FileUtils.cp(File.join(root, 'Game.ini'), File.join(run, 'empty'))
+FileUtils.rm_rf(File.join(run, 'empty', 'Fonts'))
+FileUtils.cp_r(File.join(root, 'Fonts'), File.join(run, 'empty')) # mkxp-z busca las fuentes en la carpeta del juego
 %w[stdlib scripts].each { |d| FileUtils.cp_r(File.join(mkxp, d), run) unless File.exist?(File.join(run, d)) }
 # mkxp-z lee mkxp.json de la carpeta de su ejecutable: se copia junto a las pruebas
 FileUtils.cp(bin, File.join(run, 'mkxp-z'))
 FileUtils.chmod(0o755, File.join(run, 'mkxp-z'))
 bin = File.join(run, 'mkxp-z')
 %w[harness.rb stages.rb].each { |f| FileUtils.cp(File.join(__dir__, f), run) }
+Dir[File.join(run, 'Save*.rxdata')].each { |f| File.delete(f) } # cada pasada empieza sin partidas guardadas
 File.write(File.join(run, 'stage.txt'), stages)
 File.write(File.join(run, 'load.rb'), File.read(File.join(__dir__, 'load.rb')).gsub('@RUN@', run))
 File.write(File.join(run, 'mkxp.json'), JSON.pretty_generate(
   'rgssVersion' => 1, 'pathCache' => false, 'gameFolder' => File.join(run, 'empty'),
-  'customScript' => File.join(run, 'load.rb'), 'vsync' => false, 'syncToRefreshrate' => false
+  'customScript' => File.join(run, 'load.rb'), 'vsync' => false, 'syncToRefreshrate' => false,
+  'fixedFramerate' => 1000, 'frameSkip' => false # sin esperar al reloj: las pruebas van todo lo rápido que dé el equipo
 ))
 
 log = File.join(run, 'autotest.log')

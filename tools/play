@@ -23,6 +23,8 @@ FileUtils.mkdir_p(File.join(run, 'vacio'))
   FileUtils.cp_r(File.join(root, d), run)
 end
 FileUtils.cp(File.join(root, 'Game.ini'), File.join(run, 'vacio'))
+FileUtils.rm_rf(File.join(run, 'vacio', 'Fonts'))
+FileUtils.cp_r(File.join(root, 'Fonts'), File.join(run, 'vacio')) # mkxp-z busca las fuentes en la carpeta del juego
 %w[stdlib scripts].each { |d| FileUtils.cp_r(File.join(mkxp, d), run) unless File.exist?(File.join(run, d)) }
 bin = File.join(run, 'mkxp-z')
 FileUtils.cp(src, bin)
@@ -42,6 +44,12 @@ File.write(File.join(run, 'jugar.rb'), <<~RUBY)
   def load_data(f) File.open(f, 'rb') { |io| Marshal.load(io) } end
   def save_data(o, f) File.open(f, 'wb') { |io| Marshal.dump(o, io) } end
   (Dir["Graphics/*"] + Dir["Audio/*"]).each { |d| System.mount(File.join(Dir.pwd, d), d) if File.directory?(d) }
+  System.mount(File.join(Dir.pwd, "vacio/Fonts"), "Fonts")
+  rb_log("fuente DejaVu Sans Mono: \#{Font.exist?("DejaVu Sans Mono")}")
+  module Kernel # los avisos del juego quedan también en jugar.log
+    alias rb_print print
+    def print(*a) rb_log("[aviso] " + a.join); rb_print(*a) end
+  end
   if File.exist?("captura.txt") # solo para comprobar que arranca: guarda una captura y sale
     module Graphics
       class << self

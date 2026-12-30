@@ -8,21 +8,20 @@ tools/autotest/run /ruta/a/mkxp-z boot,maps,battles,scenes,swap,ending,snap
 
 La etapa `events` tarda unos 25 minutos y se pide aparte (`events`, o `events,choices` para repetir solo las páginas con elecciones).
 
-## Resultado (30 de diciembre de 2026)
+## Resultado (30 de diciembre de 2026, tras la fase 12)
 
 | Etapa | Qué ejecuta | Resultado |
 |---|---|---|
 | `boot` | Portada, título, «Comenzar» y la intro hasta poder moverse | Bien |
 | `maps` | Carga de los 62 mapas con sus eventos automáticos y en paralelo | 62 de 62 |
-| `events` | Cada página de cada evento (545 ejecuciones; las elecciones, una vez por opción) y los 6 eventos comunes | 532 terminan, 9 acaban en Game Over, 4 sin terminar |
+| `events` | Cada página de cada evento (554 ejecuciones; las elecciones, una vez por opción) y los 6 eventos comunes | 546 terminan, 7 acaban en Game Over, 1 sin terminar |
 | `battles` | Las 37 tropas con el grupo al máximo; los jefes y una de cada cuatro tropas comunes, además, a nivel 35 usando habilidades; una huida | Todas terminan en victoria |
 | `scenes` | Menú en anillo, objetos, habilidades, equipo, estado, guardar, cargar, tienda, nombre, blackjack, ruleta, créditos, Game Over | Sin errores |
 | `swap` | Cambio de compañeros en la Casa playera, comprobando el grupo y quién queda en la casa | Bien |
 | `ending` | El desenlace del mapa 59 hasta los créditos | Llega a los créditos |
 
-- **Los 9 Game Over** son trampas del propio juego: `Map003/EV006` y `EV007`, `Map018/EV003`–`EV005`, `Map031/EV008` y el evento común «Apocalipsis».
-- **Los 4 sin terminar** son la ruleta y el blackjack del casino: el jugador automático sigue apostando y no sale. Las dos pantallas se abren y se juegan sin errores.
-- **Las tiendas de los mapas 6, 17 y 32** se abren bien; en la tanda completa el jugador automático no sabía salir de ellas y no se repitieron después. La pantalla de tienda se prueba aparte en `scenes`.
+- **Los 7 Game Over** son trampas del propio juego: `Map003/EV006` y `EV007` (al elegir la opción mala), `Map018/EV003`–`EV005` y los acertijos de `Map031/EV008` y `Map033/EV007`. El evento común «Apocalipsis» también acaba así.
+- **El que no termina** es el blackjack del casino: el jugador automático sigue apostando y no sale. La pantalla se abre y se juega sin errores.
 - **Los 95 scripts** cargan en Ruby 3.1 sin errores de sintaxis ni de ejecución.
 
 ## Fallos que aparecieron al ejecutarlo
@@ -36,7 +35,7 @@ La etapa `events` tarda unos 25 minutos y se pide aparte (`events`, o `events,ch
 - **Moverse por los mapas.** El jugador automático no camina: no detecta pasos cerrados, cofres inalcanzables ni teletransportes que dejan al jugador en una casilla mala.
 - **La dificultad.** Que un combate se gane con el grupo al máximo no dice nada de cómo se juega a su nivel.
 - **El sonido.** No se ha escuchado nada. Sin un SoundFont configurado (`midiSoundFont` en `mkxp.json`), mkxp-z no reproduce los MIDI.
-- **La fuente.** Lucida Console no está en macOS; las capturas salen con la fuente de reserva de mkxp-z.
+- **La fuente en Windows.** En mkxp-z se ve DejaVu Sans Mono (comprobado en capturas). En el RPG Maker XP original el juego la registra con una llamada a Windows que no se ha podido probar; si falla, se queda Lucida Console.
 
 ## mkxp-z en macOS 27
 

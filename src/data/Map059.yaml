@@ -2291,12 +2291,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Debo destruir la Torre del
+        - 'Isaac: Debo destruir la Torre'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Speed.
+        - del Speed.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -2796,12 +2796,17 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - 'Me cago en la puta, todas las '
+        - 'Isaac: Me cago en la puta,'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - cornejas a tomar por culo.
+        - todas las cornejas a tomar
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - por culo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

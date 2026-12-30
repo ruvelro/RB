@@ -13,7 +13,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -77,7 +77,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -141,7 +141,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -205,7 +205,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -338,7 +338,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¡¡¡VIVA COBOS!!!"
+        - 'Isaac: ¡¡¡VIVA COBOS!!!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -366,17 +366,17 @@ events:
         code: 132
       - __class: RPG::EventCommand
         parameters:
-        - Hijos de puta…
+        - 'Bicha del Speed: Hijos de'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Nunca acabaréis con todo el
+        - puta… Nunca acabaréis con
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - speed...
+        - todo el speed...
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -518,7 +518,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -582,7 +582,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -646,7 +646,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -710,7 +710,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -774,7 +774,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -838,7 +838,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -902,7 +902,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -966,7 +966,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1030,7 +1030,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1095,7 +1095,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1158,7 +1158,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1222,7 +1222,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1286,7 +1286,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1350,7 +1350,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1414,7 +1414,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1478,7 +1478,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1542,7 +1542,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1606,7 +1606,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1670,7 +1670,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1734,7 +1734,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1798,7 +1798,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1862,7 +1862,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1926,7 +1926,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1990,7 +1990,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2054,7 +2054,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2118,7 +2118,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2182,7 +2182,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2246,7 +2246,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2310,7 +2310,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2374,7 +2374,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2438,7 +2438,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2502,7 +2502,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2566,7 +2566,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2630,7 +2630,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2694,7 +2694,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2758,7 +2758,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2822,7 +2822,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2946,7 +2946,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3010,7 +3010,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3074,7 +3074,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3138,7 +3138,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3202,7 +3202,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3266,7 +3266,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3330,7 +3330,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3394,7 +3394,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3458,7 +3458,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3522,7 +3522,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3655,7 +3655,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3719,7 +3719,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3783,7 +3783,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3847,7 +3847,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -3911,7 +3911,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Coño, que me quemo!"
+        - 'Isaac: ¡Coño, que me quemo!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

@@ -143,7 +143,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - De aquí no pasas
+        - 'Monja: De aquí no pasas'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

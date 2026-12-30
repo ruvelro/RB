@@ -13,32 +13,32 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿CÓMO OSÁIS MOLESTAR EN MI"
+        - 'Bicha de Tierra: ¿CÓMO OSÁIS'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - CUEVA? YO OS ENSEÑARÉ LO QUE
+        - MOLESTAR EN MI CUEVA? YO OS
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - ES BUENO.
+        - ENSEÑARÉ LO QUE ES BUENO.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Isaac: …de hostias hasta en el'
+        - 'Isaac: Te vamos a dar de'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - carné de identidad, eso si lo
+        - hostias hasta en el carné de
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - tienes.
+        - identidad, eso si lo tienes.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -244,7 +244,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - tumba …también.
+        - tumba para que la gente pueda
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - rezar también.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

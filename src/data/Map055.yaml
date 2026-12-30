@@ -142,12 +142,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - El sacramento de la muerte es
+        - 'Monje: El sacramento de la'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - el más poderoso
+        - muerte es el más poderoso
         indent: 0
         code: 401
       - __class: RPG::EventCommand

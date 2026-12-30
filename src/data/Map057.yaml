@@ -310,17 +310,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Salva al mundo de la Bicha
+        - 'Corneja: Salva al mundo de la'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - del Speed y destruye toda
+        - Bicha del Speed y destruye
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - la droga de la torre,
+        - toda la droga de la torre,
         indent: 0
         code: 401
       - __class: RPG::EventCommand

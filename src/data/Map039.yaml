@@ -251,32 +251,32 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Gracias a ti nuestro hijo '
+        - 'Padre: Gracias a ti nuestro'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'está salvado. Te voy a '
+        - hijo está salvado. Te voy a
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'regalar una habilidad. '
+        - regalar una habilidad.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Pero ten en cuenta que en el '
+        - 'Padre: Pero ten en cuenta que'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'momento en que la uses, '
+        - en el momento en que la uses,
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'destruirás el mundo, así que '
+        - destruirás el mundo, así que
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -346,7 +346,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Qué deseas?"
+        - 'Padre: ¿Qué deseas?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -701,17 +701,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Gracias por salvar a nuestro '
+        - 'Madre: Gracias por salvar a'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'hijo. Te curaré de tus '
+        - nuestro hijo. Te curaré de
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - pesares.
+        - tus pesares.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -781,17 +781,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡Jo, tío! Tengo frío. Ese"
+        - 'Niño: ¡Jo, tío! Tengo frío.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - bicho me ha pegado la fiebre
+        - Ese bicho me ha pegado la
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - aviar. ¡QUÉ CABRÓN!
+        - fiebre aviar. ¡QUÉ CABRÓN!
         indent: 0
         code: 401
       - __class: RPG::EventCommand

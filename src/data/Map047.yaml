@@ -142,17 +142,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Te espero en la azotea, …si
+        - 'Bicha del Speed: Te espero en'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - consigues llegar, pequeño
+        - la azotea, si consigues
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - bastardo hijo de puta.
+        - llegar, pequeño bastardo hijo
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - de puta.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

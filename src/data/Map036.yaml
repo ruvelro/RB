@@ -13,9 +13,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Soy Burns, tú eres una mierda.
+        - 'Burns: Soy Burns, tú eres una'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - mierda.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Isaac: Pareces una coguta'
@@ -162,9 +167,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿A que así no sabes quién soy?"
+        - "???: ¿A que así no sabes"
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - quién soy?
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 26

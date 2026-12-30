@@ -104,9 +104,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Yo soy la gemela 2, Tica.
+        - 'Tica: Yo soy la gemela 2,'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - Tica.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -252,9 +257,14 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Ok, son 1 000 000 de monedas.
+        - 'Banzo: Ok, son 1 000 000 de'
         indent: 1
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - monedas.
+        indent: 1
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 7
@@ -264,7 +274,7 @@ events:
         code: 111
       - __class: RPG::EventCommand
         parameters:
-        - Bah, Vete a cagar
+        - 'Banzo: Bah, Vete a cagar'
         indent: 2
         code: 101
       - __class: RPG::EventCommand
@@ -300,7 +310,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - No serás maricón, ¿no?
+        - 'Banzo: No serás maricón, ¿no?'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -374,7 +384,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Yo soy la gemela 1, Taca.
+        - 'Taca: Yo soy la gemela 1, Taca.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

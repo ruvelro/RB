@@ -34,7 +34,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¡Orvan, no digas eso!"
+        - 'Zurko: ¡Orvan, no digas eso!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -109,7 +109,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¡Zurko, no digas eso!"
+        - 'Orvan: ¡Zurko, no digas eso!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -164,9 +164,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Inserten 200 gil y les curare.
+        - Inserten 200 gil y les
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - curaré.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - - Sí

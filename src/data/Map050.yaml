@@ -142,12 +142,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - He rezado a la bicha para
+        - 'Monja: He rezado a la bicha'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - que llegase este momento
+        - para que llegase este momento
         indent: 0
         code: 401
       - __class: RPG::EventCommand

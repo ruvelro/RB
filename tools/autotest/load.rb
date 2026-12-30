@@ -10,7 +10,8 @@ end
 require 'zlib'
 def load_data(f) File.open(f, 'rb') { |io| Marshal.load(io) } end
 def save_data(o, f) File.open(f, 'wb') { |io| Marshal.dump(o, io) } end
-(["Data", "Fonts"] + Dir["Graphics/*"] + Dir["Audio/*"]).each { |d| System.mount("@RUN@/#{d}", d) if File.directory?(d) }
+System.mount("@RUN@/empty/Fonts", "Fonts")
+(["Data"] + Dir["Graphics/*"] + Dir["Audio/*"]).each { |d| System.mount("@RUN@/#{d}", d) if File.directory?(d) }
 begin; b = Bitmap.new("Graphics/Titles/Principal"); lg("bitmap sin extension ok #{b.width}x#{b.height}"); rescue Exception => e; lg("bitmap: #{e.class} #{e.message}"); end
 begin; b = RPG::Cache.character("001-Fighter01", 0) rescue nil; rescue Exception; end
 scripts = load_data("Data/Scripts.rxdata")

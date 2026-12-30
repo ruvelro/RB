@@ -189,7 +189,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Te quiero, Yuffie.
+        - 'Princesa: Te quiero, Yuffie.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -364,12 +364,17 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¿Queréis aceptar vuestra"
+        - 'Rey Matusalén: ¿Queréis'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - misión de salvar el mundo?
+        - aceptar vuestra misión de
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - salvar el mundo?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -387,22 +392,32 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Sabía que aceptaríais. Mi
+        - 'Rey Matusalén: Sabía que'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - hija fue al sur a explorar
+        - aceptaríais. Mi hija fue al
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - pero no ha vuelto aún. Por
+        - sur a explorar pero no ha
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - favor, echad un vistazo.
+        - vuelto aún.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Rey Matusalén: Por favor,'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - echad un vistazo.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
@@ -424,22 +439,32 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Es una decisión muy sabia.
+        - 'Rey Matusalén: Es una'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Teméis por vuestra vida. Si
+        - decisión muy sabia. Teméis
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - cruzáis la puerta, nada se
+        - por vuestra vida.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - podrá cambiar.
+        - 'Rey Matusalén: Si cruzáis la'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - puerta, nada se podrá
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - cambiar.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
@@ -503,22 +528,32 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Sabía que aceptaríais. Mi
+        - 'Rey Matusalén: Sabía que'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - hija fue al sur a explorar
+        - aceptaríais. Mi hija fue al
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - pero no ha vuelto aún. Por
+        - sur a explorar pero no ha
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - favor, echad un vistazo.
+        - vuelto aún.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Rey Matusalén: Por favor,'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - echad un vistazo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -566,12 +601,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Queréis aceptar vuestra"
+        - 'Rey Matusalén: ¿Queréis'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - misión de salvar el mundo?
+        - aceptar vuestra misión de
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - salvar el mundo?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -589,22 +629,32 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Sabía que aceptaríais. Mi
+        - 'Rey Matusalén: Sabía que'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - hija fue al sur a explorar
+        - aceptaríais. Mi hija fue al
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - pero no ha vuelto aún. Por
+        - sur a explorar pero no ha
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - favor, echad un vistazo.
+        - vuelto aún.
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Rey Matusalén: Por favor,'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - echad un vistazo.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
@@ -633,22 +683,32 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Es una decisión muy sabia.
+        - 'Rey Matusalén: Es una'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Teméis por vuestra vida. Si
+        - decisión muy sabia. Teméis
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - cruzáis la puerta, nada se
+        - por vuestra vida.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - podrá cambiar.
+        - 'Rey Matusalén: Si cruzáis la'
+        indent: 1
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - puerta, nada se podrá
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - cambiar.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
@@ -725,22 +785,27 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Ya has acabado con una de las
+        - 'Rey Matusalén: Ya has acabado'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'bichas. Para poder llegar a '
+        - con una de las bichas.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'la Torre del Speed tienes '
+        - 'Rey Matusalén: Para poder'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - llegar a la Torre del Speed
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - que acabar con todas.
+        - tienes que acabar con todas.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -775,12 +840,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'pido una cosa: por favor, …de'
+        - 'pido una cosa: por favor, no'
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 30 m².
+        - os vayáis a un piso de 30 m².
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -935,7 +1000,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Te quiero, Yuna.
+        - 'Yuffie: Te quiero, Yuna.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1042,7 +1107,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Reina Farias: Gracias'
+        - 'Reina Farías: Gracias'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

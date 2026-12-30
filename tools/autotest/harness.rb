@@ -177,7 +177,10 @@ module Kernel
   def msgbox(*a) AT.log("  [msgbox] " + a.join.to_s[0, 300]) end
 end
 
-$defaultfonttype = $fontface = $fontname = Font.default_name = "Lucida Console"
+# Lo mismo que hace Main, que aquí no se ejecuta.
+$defaultfonttype = $fontface = $fontname = Font.default_name =
+  Font.exist?("DejaVu Sans Mono") ? "DejaVu Sans Mono" : "Lucida Console"
+AT.log("  fuente: #{$fontface}")
 $fontsize = 25
 AT.begin_test(:boot, 1)
 STAGE = (File.read("stage.txt").strip rescue "all")

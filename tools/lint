@@ -54,12 +54,15 @@ end
 
 G.each_list(maps: maps) do |where, list, ctx|
   codes = list.map { |c| c['code'] }
+  list.each_cons(5) { |w| errors << "#{where}: el mensaje «#{w[0]['parameters'][0]}» tiene más de 4 líneas" if w[0]['code'] == 101 && w[1..].all? { |c| c['code'] == 401 } }
   list.each do |c|
     p = c['parameters']
     case c['code']
     when 111 then sw_read[p[1]] << where if p[0] == 0
     when 101, 401
       errors << "#{where}: la línea «#{p[0]}» empieza por «…»; parece un texto cortado" if p[0].to_s.start_with?('…')
+      errors << "#{where}: «#{p[0]}» tiene un «…» pegado a la palabra siguiente o un marcador entre corchetes; parece un texto cortado" if p[0].to_s =~ /…[[:alpha:]]|\[[[:lower:]]+\]/
+      errors << "#{where}: la línea «#{p[0]}» pasa de 30 caracteres y no cabe en el cuadro" if p[0].to_s.rstrip.size > 30
     when 121
       (p[0]..p[1]).each { |s| sw_set[s] << where }
       errors << "#{where}: cambia interruptores en bloque (#{p[0]}..#{p[1]}); cada uno debe tener un solo significado" if p[0] != p[1]

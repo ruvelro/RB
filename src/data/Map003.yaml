@@ -1563,9 +1563,14 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Seguiremos con nuestro viaje.
+        - 'Isaac: Seguiremos con nuestro'
         indent: 1
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - viaje.
+        indent: 1
+        code: 401
       - __class: RPG::EventCommand
         parameters: []
         indent: 1

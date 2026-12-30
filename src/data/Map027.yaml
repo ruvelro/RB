@@ -14,17 +14,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Habéis invadido el interior '
+        - "???: Habéis invadido el"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'de la tierra. Lo pagaréis '
+        - interior de la tierra. Lo
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - caro.
+        - pagaréis caro.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -90,12 +90,12 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - SOY LA BICHA DE FUEGO,
+        - 'Bicha de Fuego: SOY LA BICHA'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - GILIPOLLAS.
+        - DE FUEGO, GILIPOLLAS.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

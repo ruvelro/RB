@@ -76,7 +76,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Va a estar vacío...
+        - 'Isaac: Va a estar vacío...'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -245,7 +245,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¿Qué es eso de ahí?"
+        - 'Isaac: ¿Qué es eso de ahí?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -369,7 +369,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡¡¡¡OH NO!!!!"
+        - 'Isaac: ¡¡¡¡OH NO!!!!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -499,7 +499,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Cómo llueve…
+        - 'Isaac: Cómo llueve…'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -553,7 +553,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Cómo llueve...
+        - 'Isaac: Cómo llueve...'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

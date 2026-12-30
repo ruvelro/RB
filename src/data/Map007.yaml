@@ -938,7 +938,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Ya estamos todos.
+        - 'Garet: Ya estamos todos.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -948,12 +948,17 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Me llamo Isaac. …están
+        - 'Isaac: Me llamo Isaac. Vengo'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - pasando… en el campo.
+        - porque están pasando cosas
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - muy raras en el campo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -988,12 +993,17 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Yuffie: …necesitamos a otro'
+        - 'Yuffie: Pero solo somos tres'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - más.
+        - y para viajar a Xon
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - necesitamos a otro más.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1033,22 +1043,22 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Por probar qué tal nos va no
+        - 'Nadia: Por probar qué tal nos'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - perdemos nada. Además, no
+        - va no perdemos nada. Además,
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - tenemos otra opción, así que
+        - no tenemos otra opción, así
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - vale.
+        - que vale.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

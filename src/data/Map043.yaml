@@ -128,9 +128,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Ven aquí bonita cornejita...
+        - 'Isaac: Ven aquí bonita'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - cornejita...
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - B
@@ -186,9 +191,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Joder, era una puta rata.
+        - 'Isaac: Joder, era una puta'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - rata.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - A
@@ -359,12 +369,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Me deja pasar, buen hombre?"
+        - 'Isaac: ¿Me deja pasar, buen'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Es un pudiendo y no.
+        - hombre?
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Monje: Es un pudiendo y no.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -611,17 +626,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Pareces exhausto. Si me la
+        - 'Conejita: Pareces exhausto.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - metes por el culo te dará
+        - Si me la metes por el culo te
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - mucho gustito
+        - dará mucho gustito
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -853,9 +868,14 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - Me he quedado de puta madre
+        - 'Isaac: Me he quedado de puta'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - madre
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 0
@@ -869,12 +889,12 @@ events:
         code: 123
       - __class: RPG::EventCommand
         parameters:
-        - El ansia viva me matará
+        - 'Isaac: El ansia viva me matará'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - SERÁ PUTA, SE HA IDO.
+        - 'Isaac: SERÁ PUTA, SE HA IDO.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -973,7 +993,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Otro puto yonki pur '
+        - 'Isaac: Otro puto yonki pur '
         indent: 0
         code: 101
       - __class: RPG::EventCommand

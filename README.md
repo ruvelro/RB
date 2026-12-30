@@ -30,7 +30,7 @@ tools/play build/mkxp-z
 
 `tools/play` existe porque en macOS 27 las compilaciones actuales de mkxp-z se cierran si se abren de la forma normal (ver [docs/PRUEBAS.md](docs/PRUEBAS.md)). Para oír la música MIDI hay que copiar un SoundFont (`.sf2`) a `build/jugar/`. En Windows y Linux está sin probar.
 
-No hace falta instalar el RTP: los recursos que usa el juego están en el repositorio. Sí hace falta la fuente Lucida Console. `Game.ini` apunta a `RGSS100J.dll`, que ya no está en el repositorio: con RPG Maker XP hay que poner en `Library` la DLL de tu instalación. Licencia MIT para lo propio ([LICENSE](LICENSE)); créditos y lo que la licencia no cubre, en [CREDITS.md](CREDITS.md).
+No hace falta instalar el RTP: los recursos que usa el juego están en el repositorio. La fuente (DejaVu Sans Mono) va en `Fonts/`. `Game.ini` apunta a `RGSS100J.dll`, que ya no está en el repositorio: con RPG Maker XP hay que poner en `Library` la DLL de tu instalación. Licencia MIT para lo propio ([LICENSE](LICENSE)); créditos y lo que la licencia no cubre, en [CREDITS.md](CREDITS.md).
 
 ## Desarrollo (rama `remaster`)
 

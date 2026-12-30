@@ -36,7 +36,7 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - AHHHHHHHHHHHHHHHHHHHHHHHH,
+        - 'Isaac: AHHHHHHHHHHHHHHHHHHHH,'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -59,7 +59,7 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Ahora verás.
+        - 'Isaac: Ahora verás.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -75,9 +75,14 @@ events:
         code: 106
       - __class: RPG::EventCommand
         parameters:
-        - Joder, ya no morderá más.
+        - 'Isaac: Joder, ya no morderá'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - más.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - A
@@ -665,7 +670,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Pobre perro
+        - 'Isaac: Pobre perro'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1153,7 +1158,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Cawen todo
+        - 'Mula Yeli: Cawen todo'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1222,7 +1227,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Oye, esta está dormida.
+        - 'Isaac: Oye, esta está dormida.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1440,12 +1445,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Rápido, la reunión va a
+        - 'Anciano: Rápido, la reunión'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - empezar en la biblioteca.
+        - va a empezar en la
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - biblioteca.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1492,7 +1502,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Date prisa
+        - 'Anciano: Date prisa'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1662,12 +1672,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Pobrecito yo refiriéndome '
+        - 'Isaac: Pobrecito yo'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - a tú.
+        - refiriéndome a tú.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1890,17 +1900,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Por favor, dame 200 monedas
+        - 'Mendigo: Por favor, dame 200'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - para, para…
+        - monedas para, para… ¡A TI NO
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¡A TI NO TE INTERESA PARA QUÉ!"
+        - TE INTERESA PARA QUÉ!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1918,12 +1928,17 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Gracias por tu generosidad.
+        - 'Mendigo: Gracias por tu'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Toma el doble de lo recibido.
+        - generosidad. Toma el doble de
+        indent: 1
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - lo recibido.
         indent: 1
         code: 401
       - __class: RPG::EventCommand
@@ -1945,9 +1960,14 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Ja te pudras en la pobreza.
+        - 'Mendigo: Ja te pudras en la'
         indent: 1
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - pobreza.
+        indent: 1
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - El pobre te ha robado 200
@@ -1975,9 +1995,14 @@ events:
         code: 404
       - __class: RPG::EventCommand
         parameters:
-        - ADIÓS, me voy a pillar SPEED.
+        - 'Mendigo: ADIÓS, me voy a'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - pillar SPEED.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 0
@@ -2327,7 +2352,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Viva España y la legión
+        - 'Cabra: Viva España y la legión'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2347,12 +2372,12 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Caaaaabraaaaaaa
+        - 'Cabra: Caaaaabraaaaaaa'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Ahhh, ahora está mejor.
+        - 'Isaac: Ahhh, ahora está mejor.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2407,22 +2432,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Mírale a este cabrón: este'
+        - 'Isaac: Mírale a este cabrón:'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - se ha muerto por
+        - este se ha muerto por
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - intoxicación de speed.
+        - intoxicación de speed. Ja te
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Ja te mueras del todo.
+        - mueras del todo.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

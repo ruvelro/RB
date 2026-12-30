@@ -270,12 +270,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Estamos asegurando el puente. '
+        - 'Guardia: Estamos asegurando'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Vuelve luego.
+        - el puente. Vuelve luego.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -503,12 +503,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Estamos asegurando el puente. '
+        - 'Guardia: Estamos asegurando'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Vuelve luego.
+        - el puente. Vuelve luego.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -735,12 +735,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Estamos asegurando el puente. '
+        - 'Guardia: Estamos asegurando'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Vuelve luego.
+        - el puente. Vuelve luego.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -888,12 +888,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Lugar precintado. No puedes '
+        - 'Guardia: Lugar precintado. No'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - pasar.
+        - puedes pasar.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

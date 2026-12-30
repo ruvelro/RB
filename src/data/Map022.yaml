@@ -123,12 +123,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'COOF COOF. TE DIRÉ UN SECRETO:'
+        - 'Moribundo: COOF COOF. TE DIRÉ'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - COGE EL CAMINO DE LA .....
+        - 'UN SECRETO: COGE EL CAMINO DE'
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - LA .....
         indent: 0
         code: 401
       - __class: RPG::EventCommand

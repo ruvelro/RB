@@ -63,12 +63,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Material del Caos. Lo mejor
+        - 'Mercader: Material del Caos.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - que hay, y se paga.
+        - Lo mejor que hay, y se paga.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -542,32 +542,42 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - "¿Quién eres tú?"
+        - 'Isaac: ¿Quién eres tú?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - "¿Y NO ME CONOCES, INSENSATO?"
+        - 'Dios: ¿Y NO ME CONOCES,'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - YO SOY TU DIOS, RUVELRO.
+        - INSENSATO? YO SOY TU DIOS, EL
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - YO HICE EL MUNDO Y TE HICE A
+        - RUBY.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - TI PARA QUE LO SALVARAS.
+        - 'Dios: YO HICE EL MUNDO Y TE'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - HICE A TI PARA QUE LO
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Y ESTOS SON FEGARUR Y EL
+        - SALVARAS.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Dios: Y ESTOS SON FEGARUR Y EL'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -582,52 +592,67 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¿Cómo coño me vas a haber"
+        - 'Isaac: ¿Cómo coño me vas a'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - creado? Yo ni te conozco. Yo
+        - haber creado? Yo ni te
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - estaba en la Torre del Speed
+        - conozco.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - rescatando cornejas y me
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - secuestras.
+        - 'Isaac: Yo estaba en la Torre'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - "¡¡¡PERO QUÉ COJONES DICES!!!"
+        - del Speed rescatando cornejas
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - y me secuestras.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Dios: ¡¡¡PERO QUÉ COJONES'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - TÚ SÓLO ERES UN JODIDO CÚMULO
+        - DICES!!!
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - DE UNOS Y CEROS COLOCADOS EN
+        - 'Dios: TÚ SÓLO ERES UN JODIDO'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - CÚMULO DE UNOS Y CEROS
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - UN PERSONAJE DE RPG MAKER.
+        - COLOCADOS EN UN PERSONAJE DE
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¡A que te hago un piro!"
+        - RPG MAKER.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Isaac: ¡A que te hago un piro!'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -801,47 +826,57 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - TRANQUILOS, [nombres], LO
+        - 'Dios: TRANQUILOS, FEGARUR Y'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - TENGO CONTROLADO.
+        - EL PADRINO, LO TENGO
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - SERÁS CABRÓN, TE DIGO QUE SOY
+        - CONTROLADO.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Dios: SERÁS CABRÓN, TE DIGO'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - UN SER SUPERIOR A TI, NO ME
+        - QUE SOY UN SER SUPERIOR A TI,
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - PUEDES HACER NADA Y PARA QUE
+        - NO ME PUEDES HACER NADA Y
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - VEAS MI INFINITO PODER TE
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - CONVERTIRÉ EN UN CERDO. ASÍ
+        - PARA QUE VEAS MI INFINITO
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'APRENDERÁS A ADORAR A TU '
+        - PODER TE CONVERTIRÉ EN UN
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - HACEDOR.
+        - CERDO.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Dios: ASÍ APRENDERÁS A ADORAR'
+        indent: 0
+        code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - A TU HACEDOR.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -859,22 +894,22 @@ events:
         code: 322
       - __class: RPG::EventCommand
         parameters:
-        - Oinc, oinc, oinc…
+        - 'Isaac: Oinc, oinc, oinc…'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - ESTÁS ARREPENTIDO, ASÍ QUE
+        - 'Dios: ESTÁS ARREPENTIDO, ASÍ'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - TE DEVOLVERÉ A LA FORMA QUE
+        - QUE TE DEVOLVERÉ A LA FORMA
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - TE ASIGNÉ CUANDO HICE EL
+        - QUE TE ASIGNÉ CUANDO HICE EL
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -919,12 +954,17 @@ events:
         code: 322
       - __class: RPG::EventCommand
         parameters:
-        - Grandioso Dios, yo te alabo.
+        - 'Isaac: Grandioso Dios, yo te'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Siempre te rendiré culto.
+        - alabo. Siempre te rendiré
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - culto.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

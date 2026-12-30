@@ -15,9 +15,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Por aquí no se puede pasar.
+        - 'Gárgola: Por aquí no se puede'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - pasar.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 30
@@ -311,7 +316,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Me cago en la puta. '
+        - 'Isaac: Me cago en la puta. '
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -415,9 +420,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Ya eres libre, vete en paz.
+        - 'Isaac: Ya eres libre, vete en'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - paz.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters: []
         indent: 0
@@ -791,12 +801,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Joder. Hay speed en el aire,
+        - 'Isaac: Joder. Hay speed en el'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - me voy a meter un poco.
+        - aire, me voy a meter un poco.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -993,9 +1003,14 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - No me cabe un gramo más.
+        - 'Isaac: No me cabe un gramo'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - más.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - -1
@@ -1025,39 +1040,44 @@ events:
         code: 314
       - __class: RPG::EventCommand
         parameters:
-        - 'Tengo más speed que Pikachu '
+        - 'Isaac: Tengo más speed que'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - en una central eléctrica.
+        - Pikachu en una central
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - ''
+        - eléctrica.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Isaac: Ja...ja... me parto la'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - ''
+        - caja con esta mierda de
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Ja...ja... me parto la caja
+        - chistes.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'con esta mierda de chistes. '
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - Esto es demasiao, voy follao.
+        - 'Isaac: Esto es demasiao, voy'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - follao.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - A
@@ -1217,12 +1237,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Joder. Hay speed en el aire,
+        - 'Isaac: Joder. Hay speed en el'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - me voy a meter un poco.
+        - aire, me voy a meter un poco.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1419,9 +1439,14 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - No me cabe un gramo más.
+        - 'Isaac: No me cabe un gramo'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - más.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - -1
@@ -1451,39 +1476,44 @@ events:
         code: 314
       - __class: RPG::EventCommand
         parameters:
-        - 'Tengo más speed que Pikachu '
+        - 'Isaac: Tengo más speed que'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - en una central eléctrica.
+        - Pikachu en una central
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - ''
+        - eléctrica.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Isaac: Ja...ja... me parto la'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - ''
+        - caja con esta mierda de
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Ja...ja... me parto la caja
+        - chistes.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'con esta mierda de chistes. '
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - Esto es demasiao, voy follao.
+        - 'Isaac: Esto es demasiao, voy'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - follao.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 2
@@ -1596,12 +1626,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Súper ZP te desea feliz '
+        - 'Súper ZP: Súper ZP te desea'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Navidad, ¡FACHA DE MIERDA!
+        - feliz Navidad, ¡FACHA DE
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - MIERDA!
         indent: 0
         code: 401
       - __class: RPG::EventCommand

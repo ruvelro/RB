@@ -1257,22 +1257,27 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - 'Pero si este pueblo está '
+        - 'Isaac: Pero si este pueblo'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - saturado de gente, QUÉ ASCO.
+        - está saturado de gente, QUÉ
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Vamos a lo que vamos.
+        - ASCO.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Isaac: Vamos a lo que vamos.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - PIRO
+        - 'Isaac: PIRO'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1283,17 +1288,12 @@ events:
         code: 207
       - __class: RPG::EventCommand
         parameters:
-        - 'NO HE DICHO CURA, HE DICHO:'
+        - 'Isaac: NO HE DICHO CURA, HE'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - ''
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - "¡¡¡PIRO!!!"
+        - 'DICHO: ¡¡¡PIRO!!!'
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1506,17 +1506,12 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - Y ahora hay que acabarlo.
+        - 'Isaac: Y ahora hay que'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - ''
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - '"BENITO CAMELA", '
+        - acabarlo. "BENITO CAMELA",
         indent: 0
         code: 401
       - __class: RPG::EventCommand

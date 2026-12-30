@@ -855,9 +855,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Qué es esto uno? JODER."
+        - 'Isaac: ¿Qué es esto uno?'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - JODER.
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 11
@@ -872,12 +877,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Qué susto más caja me he '
+        - 'Isaac: Qué susto más caja me'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - dado. ¿Qué era?
+        - he dado. ¿Qué era?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1568,12 +1573,12 @@ events:
         code: 509
       - __class: RPG::EventCommand
         parameters:
-        - AHHHHHH! Me ha dado en los
+        - 'Isaac: AHHHHHH! Me ha dado en'
         indent: 2
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - morros. (-555 PV)
+        - los morros. (-555 PV)
         indent: 2
         code: 401
       - __class: RPG::EventCommand

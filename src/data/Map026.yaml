@@ -14,22 +14,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿CÓMO OSÁIS MOLESTAR EN MI"
+        - 'Bicha de Agua: ¿CÓMO OSÁIS'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - CUEVA?
+        - MOLESTAR EN MI CUEVA? YO OS
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - YO OS ENSEÑARÉ LO QUE ES
-        indent: 0
-        code: 401
-      - __class: RPG::EventCommand
-        parameters:
-        - BUENO.
+        - ENSEÑARÉ LO QUE ES BUENO.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

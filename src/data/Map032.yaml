@@ -64,7 +64,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Qué arma prefieres?"
+        - 'Vendedor: ¿Qué arma prefieres?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -282,7 +282,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Qué objetos deseas?"
+        - 'Vendedor: ¿Qué objetos deseas?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -429,9 +429,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Qué armaduras deseas?"
+        - 'Vendedor: ¿Qué armaduras'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - deseas?
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 2

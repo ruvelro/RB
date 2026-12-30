@@ -15,7 +15,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Estás muerto, canijo.
+        - 'Monje: Estás muerto, canijo.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -126,9 +126,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Verás como acabamos mal...
+        - 'Monje: Verás como acabamos'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - mal...
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 28
@@ -305,7 +310,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Reúnete con tus amigos
+        - 'Isaac: Reúnete con tus amigos'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -580,12 +585,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Se me ha pasado el efecto del
+        - 'Isaac: Se me ha pasado el'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - speed
+        - efecto del speed
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -745,12 +750,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - El amo me recompensará cuando
+        - 'Monje: El amo me recompensará'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - le lleve tu cabeza
+        - cuando le lleve tu cabeza
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -768,9 +773,14 @@ events:
         code: 123
       - __class: RPG::EventCommand
         parameters:
-        - Tonto que no te doy nada...
+        - 'Isaac: Tonto que no te doy'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - nada...
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters: []
         indent: 0

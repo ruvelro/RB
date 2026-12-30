@@ -33,6 +33,10 @@ Ninguno de estos scripts trae licencia. En la comunidad de RPG Maker de la époc
 
 Sustituyen a tres mp3 de origen desconocido que traía la versión de 2007. Están recodificadas a 128 kbps.
 
+## Fuente
+
+DejaVu Sans Mono (`Fonts/`), de [DejaVu Fonts](https://dejavu-fonts.github.io/) 2.37. Licencia libre propia, derivada de Bitstream Vera: [Fonts/LICENSE-DejaVu.txt](Fonts/LICENSE-DejaVu.txt). Sustituye a Lucida Console, que no es libre.
+
 ## Retirado en la rama `remaster`
 
 La versión de 2007 (etiqueta `v1.0-2007`) incluía música de *Golden Sun* y *Golden Sun: La Edad Perdida* (Camelot / Nintendo) en MIDI, «Liberi Fatali» de *Final Fantasy VIII* y la fanfarria de victoria de *Final Fantasy III* (Square Enix). Aquí se han sustituido por pistas del RTP.
@@ -41,4 +45,4 @@ La versión de 2007 (etiqueta `v1.0-2007`) incluía música de *Golden Sun* y *G
 
 El código y los datos propios (herramientas de `tools/`, mapas, eventos, textos y los scripts escritos por RW Labs) están bajo la licencia MIT: ver [LICENSE](LICENSE).
 
-La licencia MIT **no cubre** lo que no es de RW Labs: los scripts de terceros de la tabla de arriba, los scripts base de RPG Maker XP, los gráficos y la música del RTP de Enterbrain ni las tres pistas CC0.
+La licencia MIT **no cubre** lo que no es de RW Labs: los scripts de terceros de la tabla de arriba, los scripts base de RPG Maker XP, los gráficos y la música del RTP de Enterbrain las tres pistas CC0 ni la fuente DejaVu.

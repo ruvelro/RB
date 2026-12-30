@@ -725,9 +725,14 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¡¡¡¡¡QUÉ HACES MAJADERO!!!!!"
+        - 'Corneja: ¡¡¡¡¡QUÉ HACES'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - MAJADERO!!!!!
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 'Isaac: Tranquila, que te doy'
@@ -740,17 +745,22 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Yo soy una corneja que ha
+        - 'Corneja: Yo soy una corneja'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - escapado de la Torre del
+        - que ha escapado de la Torre
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Speed. Tienes que ayudarme.
+        - del Speed. Tienes que
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - ayudarme.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -785,12 +795,12 @@ events:
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'Corneja: No, …que me ayudéis,'
+        - 'Corneja: No, quiero pediros'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - por favor.
+        - que me ayudéis, por favor.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

@@ -210,12 +210,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Yo no soy una monja y te lo
+        - 'Conejita: Yo no soy una monja'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - demostraré haciendo …para ti.
+        - y te lo demostraré haciendo
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - algo especial para ti.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -447,9 +452,14 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - Me he quedado de puta madre
+        - 'Isaac: Me he quedado de puta'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - madre
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 0
@@ -463,7 +473,7 @@ events:
         code: 123
       - __class: RPG::EventCommand
         parameters:
-        - Desapareció la muy puta
+        - 'Isaac: Desapareció la muy puta'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -923,17 +933,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Has visto a mis amigas?"
+        - 'Conejita: ¿Has visto a mis'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Teníamos que hacer una
+        - amigas? Teníamos que hacer
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - fiesta… ¿No me contestas?
+        - una fiesta… ¿No me contestas?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1170,9 +1180,14 @@ events:
         code: 210
       - __class: RPG::EventCommand
         parameters:
-        - Me he quedado de puta madre
+        - 'Isaac: Me he quedado de puta'
         indent: 0
         code: 101
+      - __class: RPG::EventCommand
+        parameters:
+        - madre
+        indent: 0
+        code: 401
       - __class: RPG::EventCommand
         parameters:
         - 0
@@ -1186,12 +1201,12 @@ events:
         code: 123
       - __class: RPG::EventCommand
         parameters:
-        - 'Estas son las cornejas que '
+        - 'Isaac: Estas son las cornejas'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - más me ponen
+        - que más me ponen
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -1643,7 +1658,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Hijo de puta me has '
+        - 'Monja: Hijo de puta me has '
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1653,7 +1668,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¿Por qué todas decís lo "
+        - 'Isaac: ¿Por qué todas decís lo '
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2176,7 +2191,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'A que lo adivino:'
+        - 'Isaac: A que lo adivino:'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2191,7 +2206,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - 'Hijo de puta, estaba '
+        - 'Monja: Hijo de puta, estaba '
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2206,7 +2221,7 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Venga, no me jodas
+        - 'Isaac: Venga, no me jodas'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2625,7 +2640,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Hijo de puta me has '
+        - 'Monje: Hijo de puta me has '
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -2635,12 +2650,17 @@ events:
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - Pero tú no eres una monja.
+        - 'Isaac: Pero tú no eres una'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - "¿Que no?"
+        - monja.
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - 'Monje: ¿Que no?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

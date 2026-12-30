@@ -175,7 +175,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Aquí debe de ser.
+        - 'Isaac: Aquí debe de ser.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

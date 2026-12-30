@@ -143,17 +143,17 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Bas a morir
+        - 'Monje: Bas a morir'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'VAS, es del verbo ir y se '
+        - 'Isaac: VAS, es del verbo ir y'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - escrive con V
+        - se escrive con V
         indent: 0
         code: 401
       - __class: RPG::EventCommand

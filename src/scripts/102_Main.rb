@@ -4,8 +4,19 @@
 #=================================
 
 begin
-# Font used in windows 
-$defaultfonttype = $fontface = $fontname = Font.default_name = "Lucida Console"
+# Fuente de las ventanas: DejaVu Sans Mono, que va en Fonts/ (libre y del mismo
+# ancho que Lucida Console). mkxp-z la carga sola; el RPG Maker XP original no
+# mira esa carpeta, así que se registra en Windows mientras dure el juego.
+begin
+  if RUBY_PLATFORM =~ /mswin|mingw/ && !Font.exist?("DejaVu Sans Mono")
+    add_font = Win32API.new("gdi32", "AddFontResourceA", "p", "l")
+    Dir["Fonts/*.ttf"].each { |f| add_font.call(f) }
+  end
+rescue Exception
+end
+# Si aun así no está, se queda la de 2007.
+$defaultfonttype = $fontface = $fontname = Font.default_name =
+  Font.exist?("DejaVu Sans Mono") ? "DejaVu Sans Mono" : "Lucida Console"
 
 # Tamaño de la fuente
   $fontsize = 25

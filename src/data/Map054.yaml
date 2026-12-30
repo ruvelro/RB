@@ -143,12 +143,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Muerte y destrucción a los
+        - 'Gárgola: Muerte y destrucción'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - herejes.
+        - a los herejes.
         indent: 0
         code: 401
       - __class: RPG::EventCommand

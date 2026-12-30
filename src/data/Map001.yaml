@@ -402,7 +402,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - MMM... fuegooo...
+        - 'Isaac: MMM... fuegooo...'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

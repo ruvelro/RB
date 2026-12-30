@@ -148,3 +148,24 @@ Los tres últimos puntos cambian la dificultad. Están razonados sobre los núme
 
 - `Battle.mp3`, `Bicha.mp3` y `menu.mp3` son ahora tres pistas CC0 de OpenGameArt (autores y enlaces en `CREDITS.md`). Elegidas por su función (combate, jefe, título); no las he escuchado.
 - Licencia MIT para el código y los datos propios (`LICENSE`). No cubre los scripts de terceros ni el RTP.
+
+## Fase 12 — Fuente incluida y quién habla en cada diálogo
+
+### Hecho
+- **Fuente:** el juego usa DejaVu Sans Mono, libre e incluida en `Fonts/`. Tiene el mismo ancho que Lucida Console, así que los diálogos no cambian de sitio. Los créditos y algún rótulo de combate siguen pidiendo Arial y Arial Black.
+- **Quién habla** (`tools/migrations/fase12_quien_habla.rb`): 248 frases que no decían quién las pronunciaba llevan ahora «Nombre:» delante. Carteles, cofres, avisos del juego y narración siguen sin nombre.
+- **Once frases restauradas.** La fase 4 dejó diez con un «…» donde había palabras y una con el marcador «[nombres]» en vez de «Fegarur y El Padrino». Estaban a la vista en el juego. El lint da error ahora con las dos cosas, con una línea de más de 30 caracteres y con un cuadro de más de 4 líneas.
+- Cuando el nombre no cabía, la frase se ha recolocado, y las que pasaban de un cuadro se han partido entre frases repitiendo el nombre.
+
+### Nombres puestos por deducción
+El juego no decía quién hablaba, así que estos son una lectura mía y conviene repasarlos:
+- **Reunión (mapa 7):** «Ya estamos todos. ¿Tú quién eres?» se lo he dado a Garet y «Por probar qué tal nos va…» a Nadia.
+- **Cueva de agua (mapa 21):** «¡Orvan, no digas eso!» lo dice Zurko, y al revés.
+- **Torre:** «Tonto que no te doy nada...» (mapa 44) y las frases a las cornejas («Ya eres libre, vete en paz», «Reúnete con tus amigos») son de Isaac.
+- **Personajes sin nombre propio:** Anciano, Mendigo, Guardia, Vendedor, Vendedora, Hada, Moribundo, Bañista, Niño, Padre, Madre, Conejita, Monje, Monja, Gárgola, Zombi, Voz, Mercader, Bailarina, Cabra, Mula Yeli.
+- **«???»** en tres sitios donde el personaje aún no se ha presentado: la Bicha de Fuego, la Bicha de Neng y la aparición del río.
+- **Dios** para ruvelro en su casa.
+
+### No hecho
+- **Frases de Isaac pensando en voz alta frente a descripciones:** «Está cerrado.» o «El puente está roto…» se quedan sin nombre; «Me cago en la puta. Está cerrada.» lleva «Isaac:». El criterio es si suena a alguien hablando.
+- **Fegarur y El Padrino / Fegarur y El Padrino:** Dios presenta a sus dos acompañantes con unos nombres y dos cuadros después los llama con otros. Está como en 2007.

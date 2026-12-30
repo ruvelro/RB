@@ -134,17 +134,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - Te espero en la Torre del
+        - "???: Te espero en la Torre"
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - Speed, …si consigues llegar,
+        - del Speed, si consigues
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - pequeño bastardo hijo de puta.
+        - llegar, pequeño bastardo hijo
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - de puta.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -208,7 +213,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Qué era esa cosa?"
+        - 'Isaac: ¿Qué era esa cosa?'
         indent: 0
         code: 101
       - __class: RPG::EventCommand

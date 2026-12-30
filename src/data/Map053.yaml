@@ -142,7 +142,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'Mi amo estará orgulloso '
+        - 'Monja: Mi amo estará orgulloso '
         indent: 0
         code: 101
       - __class: RPG::EventCommand

@@ -961,7 +961,7 @@
     list:
     - __class: RPG::EventCommand
       parameters:
-      - KE PASA NEEEEEEEEENG
+      - 'Neng: KE PASA NEEEEEEEEENG'
       indent: 0
       code: 101
     - __class: RPG::EventCommand
@@ -1152,7 +1152,7 @@
     list:
     - __class: RPG::EventCommand
       parameters:
-      - "¡TALANTE!"
+      - 'Súper ZP: ¡TALANTE!'
       indent: 0
       code: 101
     - __class: RPG::EventCommand

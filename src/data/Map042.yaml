@@ -144,12 +144,12 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿Para qué cojones valen los "
+        - 'Isaac: ¿Para qué cojones'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - yonki pur?
+        - valen los yonki pur?
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -183,7 +183,7 @@ events:
         code: 402
       - __class: RPG::EventCommand
         parameters:
-        - Uno menos.
+        - 'Isaac: Uno menos.'
         indent: 1
         code: 101
       - __class: RPG::EventCommand
@@ -255,12 +255,12 @@ events:
         code: 224
       - __class: RPG::EventCommand
         parameters:
-        - 'Joder cómo me he puesto de '
+        - 'Isaac: Joder cómo me he'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - speed.
+        - puesto de speed.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -438,22 +438,22 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - De este sagrado cáliz has de
+        - 'Voz: De este sagrado cáliz'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - 'beber si el poder quieres '
+        - has de beber si el poder
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - obtener.
+        - quieres obtener.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
         parameters:
-        - "¿¿Quién coño habla??"
+        - 'Isaac: ¿¿Quién coño habla??'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -467,12 +467,17 @@ events:
         code: 322
       - __class: RPG::EventCommand
         parameters:
-        - 'Joder, me he transformado '
+        - 'Isaac: Joder, me he'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
         parameters:
-        - en la Bicha de Agua.
+        - transformado en la Bicha de
+        indent: 0
+        code: 401
+      - __class: RPG::EventCommand
+        parameters:
+        - Agua.
         indent: 0
         code: 401
       - __class: RPG::EventCommand
@@ -838,7 +843,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - "¿¿Y esta manguera??"
+        - 'Isaac: ¿¿Y esta manguera??'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -978,7 +983,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - No se puede pasar.
+        - 'Zombi: No se puede pasar.'
         indent: 0
         code: 101
       - __class: RPG::EventCommand
@@ -1033,7 +1038,7 @@ events:
       list:
       - __class: RPG::EventCommand
         parameters:
-        - 'No sabía que viniera a '
+        - 'Zombi: No sabía que viniera a '
         indent: 0
         code: 101
       - __class: RPG::EventCommand
